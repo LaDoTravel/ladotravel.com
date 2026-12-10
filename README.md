@@ -1,2 +1,7 @@
 # ladotravel.com
-LaDo Travel – cẩm nang du lịch Lâm Đồng (Đà Lạt, Mũi Né, Bảo Lộc). Website tĩnh triển khai trên Cloudflare Pages.
+
+Mã nguồn web tĩnh LaDo Travel (Việt / Anh / Hàn).
+
+- Thư mục `site/` là toàn bộ web, đưa thẳng lên Cloudflare Pages (không cần build).
+- Cloudflare Pages: Build command để trống, Build output directory = `site`.
+- Mỗi lần thêm bài: thêm thư mục `site/blog/<ten-bai>/index.html`, cập nhật `site/sitemap.xml` và link trên trang chủ, rồi push lên `main`.
