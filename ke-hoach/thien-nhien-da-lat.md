@@ -27,12 +27,17 @@ Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa c
 8. [ ] Vườn quốc gia Bidoup – Núi Bà (trụ sở ở Lạc Dương cũ; phần lớn rừng thuộc xã Lạc Dương)
 8b. [ ] Đồi Thiên Phúc Đức (ngắm toàn cảnh thành phố)
 8c. [ ] Hồ Suối Vàng (thôn Đankia; có thể ghép với bài Thung Lũng Vàng)
+8d. [ ] Đồi Vô Ảnh (xã Lát cũ; vé tham khảo 50.000đ) – KIỂM TRA
+8e. [ ] Vườn dâu đường Thánh Mẫu (vườn 88, vườn chú Hùng) – có thể gộp bài "vườn dâu Đà Lạt"
+8f. [ ] Đỉnh Pinhatt (trekking săn mây) – KIỂM TRA
 
 ### Phường Lâm Viên – Đà Lạt (phường 8, 9, 12 cũ)
 9. [ ] Khu du lịch Thung lũng Tình Yêu – Đồi Mộng Mơ
 10. [ ] Khu du lịch hồ Than Thở – Delight Park
 11. [ ] Vườn hoa thành phố Đà Lạt
 11b. [ ] Hồ Xuân Hương (danh thắng quốc gia, không vé)
+11c. [ ] Vườn dâu Hiệp Lực – Biofresh (144B Vòng Lâm Viên)
+11d. [ ] Vườn dâu Hàn Quốc C&J (trong khu hồ Than Thở)
 
 ### Phường Cam Ly – Đà Lạt (phường 5, 6 cũ + Tà Nung)
 12. [ ] Cao Nguyên Hoa (đèo Tà Nung)
@@ -47,16 +52,26 @@ Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa c
 17e. [ ] YAM – ChiangMai in Dalat (Tà Nung)
 17f. [ ] Đồi Đa Phú (không vé, săn mây)
 17g. [ ] Lạc Tiên Giới (hồ, khinh khí cầu; 3,8 sao – ưu tiên thấp)
+17h. [ ] Vườn dâu Nhật B-Farm (9 An Tôn)
+17i. [ ] Đồi Du Sinh (săn mây, không vé) – KIỂM TRA
+17j. [ ] Làng Nấm Đà Lạt – KIỂM TRA địa chỉ
+17k. [ ] Happy Hill – KIỂM TRA địa chỉ
 
 ### Phường Xuân Hương – Đà Lạt (phường 1–4, 10 cũ)
 18. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (bài riêng)
 19. [ ] Khu du lịch La Phong
 19b. [ ] Đường hầm điêu khắc – Đường hầm đất sét (hồ Tuyền Lâm)
+19c. [ ] Rừng phong hồ Tuyền Lâm (ghép với bài La Phong/Tuyền Lâm)
+
+### Bài tổng hợp nên làm
+- [ ] Vườn dâu tây Đà Lạt: tổng hợp Hiệp Lực, B-Farm, Thánh Mẫu, C&J, Puppy Farm
+- [ ] Các điểm săn mây Đà Lạt: Đồi Đa Phú, Thiên Phúc Đức, Du Sinh, Pinhatt, Cầu Đất, Robin
 
 ### Phường Xuân Trường – Đà Lạt (phường 11, Xuân Thọ, Xuân Trường, Trạm Hành cũ)
 20. [ ] Đồi chè Long Đỉnh (góc khác bài Cầu Đất đã có)
 21. [ ] Cầu Đất Farm (góc khác bài Cầu Đất đã có)
 21b. [ ] Vườn hoa cẩm tú cầu Trại Mát – Xuân Thọ
+21c. [ ] Bảo tàng Trà Cầu Đất (ghép bài Cầu Đất Farm)
 
 ## SAU ĐÓ: NGOÀI ĐÀ LẠT
 
