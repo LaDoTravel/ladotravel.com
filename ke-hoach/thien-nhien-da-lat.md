@@ -14,6 +14,7 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 - [x] (theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
 - [x] Thung Lũng Vàng + hồ Suối Vàng – /blog/thung-lung-vang-ho-suoi-vang/
 - [x] Thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
+- [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/
 
 ## DANH SÁCH ĐẦY ĐỦ ĐIỂM DU LỊCH TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – cập nhật 11/12/2026
 Chấm điểm THIÊN NHIÊN (TN): 5 = cảnh tự nhiên nguyên bản (rừng, hồ, thác, núi); 4 = tự nhiên là chính, có xây dựng thêm;
@@ -31,7 +32,7 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 7 | Khu du lịch Làng Cù Lần | Lang Biang | rừng nguyên sinh, làng K'Ho | 4 | M |
 | 8 | Đồi Thiên Phúc Đức | Lang Biang | đồi, săn mây (miễn phí) | 5 | M |
 | 9 | Đỉnh Pinhatt | Lang Biang | núi, trekking | 5 | ? |
-| 10 | Mộng Đào Nguyên | Lang Biang | mai anh đào, đồi | 4 | M |
+| 10 | Mộng Đào Nguyên [x] | Lang Biang | mai anh đào, đồi | 4 | M |
 | 11 | Hồ Tuyệt Tình Cốc | Lang Biang | hồ trong mỏ đá cũ | 4 | ? |
 | 12 | Vườn thú Zoodoo | Lang Biang | vườn thú | 2 | M |
 | 13 | Langbiang Land | Lang Biang | vui chơi | 1 | M |
@@ -92,7 +93,7 @@ Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
 5. [ ] Thác Bảo Đại (Tà Nung)
 6. [ ] Các điểm săn mây Đà Lạt (bài tổng hợp)
 Nhóm 2 – thiên nhiên kết hợp cảnh quan:
-7. [ ] Mộng Đào Nguyên (mai anh đào – ĐĂNG TRƯỚC TẾT, chen lên sớm nếu tới mùa)
+7. [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/ (đăng 11/12/2026, trước mùa hoa)
 8. [ ] Cao Nguyên Hoa (rừng thông, gốc si, thác nhỏ)
 9. [ ] Hồ Xuân Hương
 10. [ ] Thung lũng Tình Yêu – Đồi Mộng Mơ
