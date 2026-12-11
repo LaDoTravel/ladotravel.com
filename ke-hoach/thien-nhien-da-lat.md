@@ -13,6 +13,35 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 - [x] Đồi chè Cầu Đất – /blog/doi-che-cau-dat/
 - [x] (theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
 
+## THỨ TỰ VIẾT (chốt 11/12/2026 – xếp theo độ đẹp của THIÊN NHIÊN THẬT, rồi mới đến nhu cầu tìm kiếm)
+Tiêu chí: cảnh tự nhiên (rừng, hồ, thác, núi, đồi) > cảnh quan nông nghiệp/hoa > tiểu cảnh nhân tạo.
+Điểm chủ yếu là tiểu cảnh check-in thì KHÔNG viết bài riêng.
+
+Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
+1. [ ] Khu du lịch Thung Lũng Vàng + hồ Suối Vàng (rừng thông, hồ, cỏ hồng)
+2. [ ] Vườn quốc gia Bidoup – Núi Bà (rừng nguyên sinh, khu dự trữ sinh quyển)
+3. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn)
+4. [ ] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang)
+5. [ ] Thác Bảo Đại (Tà Nung)
+6. [ ] Các điểm săn mây Đà Lạt (bài tổng hợp)
+Nhóm 2 – thiên nhiên kết hợp cảnh quan:
+7. [ ] Mộng Đào Nguyên (mai anh đào – ĐĂNG TRƯỚC TẾT, chen lên sớm nếu tới mùa)
+8. [ ] Cao Nguyên Hoa (rừng thông, gốc si, thác nhỏ)
+9. [ ] Hồ Xuân Hương
+10. [ ] Thung lũng Tình Yêu – Đồi Mộng Mơ
+11. [ ] Đồi chè Long Đỉnh + Cầu Đất Farm + Bảo tàng Trà
+12. [ ] Hồ Than Thở – Delight Park
+Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
+13. [ ] Làng hoa Vạn Thành
+14. [ ] Vườn hoa thành phố Đà Lạt
+15. [ ] The Florest + vườn cẩm tú cầu (Trại Mát, Xuân Thọ)
+16. [ ] Vườn dâu tây Đà Lạt (bài tổng hợp)
+17. [ ] Khu du lịch La Phong (rừng phong)
+Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
+Lạc Tiên Giới, Happy Hill, Đồi Vô Ảnh, Langbiang Land, Zoodoo, Puppy Farm, Quế Garden, Đường hầm điêu khắc,
+Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bài khác.
+
+## DANH SÁCH ĐẦY ĐỦ (tham khảo)
 ## ƯU TIÊN: TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – anh Tuấn yêu cầu tập trung viết trước
 Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa chỉ trên Google.
 
