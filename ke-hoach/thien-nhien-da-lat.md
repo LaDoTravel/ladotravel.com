@@ -12,6 +12,7 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 - [x] Cáp treo Robin – Thiền viện Trúc Lâm – hồ Tuyền Lâm – /blog/cap-treo-da-lat-thien-vien-truc-lam/
 - [x] Đồi chè Cầu Đất – /blog/doi-che-cau-dat/
 - [x] (theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
+- [x] Thung Lũng Vàng + hồ Suối Vàng – /blog/thung-lung-vang-ho-suoi-vang/
 
 ## DANH SÁCH ĐẦY ĐỦ ĐIỂM DU LỊCH TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – cập nhật 11/12/2026
 Chấm điểm THIÊN NHIÊN (TN): 5 = cảnh tự nhiên nguyên bản (rừng, hồ, thác, núi); 4 = tự nhiên là chính, có xây dựng thêm;
@@ -83,7 +84,7 @@ Tiêu chí: cảnh tự nhiên (rừng, hồ, thác, núi, đồi) > cảnh quan
 Điểm chủ yếu là tiểu cảnh check-in thì KHÔNG viết bài riêng.
 
 Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
-1. [ ] Khu du lịch Thung Lũng Vàng + hồ Suối Vàng (rừng thông, hồ, cỏ hồng)
+1. [x] Khu du lịch Thung Lũng Vàng + hồ Suối Vàng (rừng thông, hồ, cỏ hồng) – /blog/thung-lung-vang-ho-suoi-vang/
 2. [ ] Vườn quốc gia Bidoup – Núi Bà (rừng nguyên sinh, khu dự trữ sinh quyển)
 3. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn)
 4. [ ] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang)
