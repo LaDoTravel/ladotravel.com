@@ -13,32 +13,46 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 - [x] Đồi chè Cầu Đất – /blog/doi-che-cau-dat/
 - [x] (theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
 
-## A. Khu du lịch sinh thái, rừng, hồ – Đà Lạt (đang mở, 11/12/2026)
+## ƯU TIÊN: TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – anh Tuấn yêu cầu tập trung viết trước
+Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa chỉ trên Google.
+
+### Phường Lang Biang – Đà Lạt (phường 7 cũ + Lạc Dương + Lát)
 1. [ ] Khu du lịch Thung Lũng Vàng
 2. [ ] Khu du lịch Làng Cù Lần
-3. [ ] Điểm du lịch Vườn quốc gia Bidoup – Núi Bà
-4. [ ] Khu du lịch Thung lũng Tình Yêu – Đồi Mộng Mơ
-5. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (bài riêng, sâu hơn bài cáp treo)
-6. [ ] Khu du lịch hồ Than Thở – Delight Park
-7. [ ] Mộng Đào Nguyên (đăng trước Tết – mùa mai anh đào)
-8. [ ] Samten Hills – Đồi Thiền
-9. [ ] Khu du lịch La Phong
+3. [ ] Mộng Đào Nguyên (đăng trước Tết – mai anh đào)
+4. [ ] Vườn thú Zoodoo
+5. [ ] Langbiang Land
+6. [ ] Bảo tàng Sinh học Đà Lạt (đa dạng sinh học)
+7. [ ] Fresh Garden (kiểm tra lại phường khi viết)
+8. [ ] Vườn quốc gia Bidoup – Núi Bà (trụ sở ở Lạc Dương cũ; phần lớn rừng thuộc xã Lạc Dương)
 
-## B. Thác có khu du lịch – quanh Đà Lạt
-10. [ ] Thác Bảo Đại (Tà Nung)
-11. [ ] Thác Liên Khương
-12. [ ] Bài riêng thác Pongour (bài thác chung đã có, bài riêng để lên top từ khóa "thác Pongour")
+### Phường Lâm Viên – Đà Lạt (phường 8, 9, 12 cũ)
+9. [ ] Khu du lịch Thung lũng Tình Yêu – Đồi Mộng Mơ
+10. [ ] Khu du lịch hồ Than Thở – Delight Park
+11. [ ] Vườn hoa thành phố Đà Lạt
 
-## C. Vườn hoa, đồi chè, nông trại – Đà Lạt
-13. [ ] Cao Nguyên Hoa (đèo Tà Nung)
-14. [ ] Vườn hoa thành phố Đà Lạt
-15. [ ] Fresh Garden
-16. [ ] Quế Garden
-17. [ ] Đồi chè Long Đỉnh (Cầu Đất) – kiểm tra trùng bài Cầu Đất, viết góc riêng
-18. [ ] Cầu Đất Farm – như trên
-19. [ ] Puppy Farm
-20. [ ] Dalat Milk Farm
-21. [ ] Vườn dâu Biofresh (Hiệp Lực)
+### Phường Cam Ly – Đà Lạt (phường 5, 6 cũ + Tà Nung)
+12. [ ] Cao Nguyên Hoa (đèo Tà Nung)
+13. [ ] The Florest
+14. [ ] Quế Garden
+15. [ ] Puppy Farm
+16. [ ] Thác Bảo Đại (Tà Nung)
+17. [ ] Thác Cam Ly (đánh giá thấp 3,2 – viết trung thực, ưu tiên thấp)
+
+### Phường Xuân Hương – Đà Lạt (phường 1–4, 10 cũ)
+18. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (bài riêng)
+19. [ ] Khu du lịch La Phong
+
+### Phường Xuân Trường – Đà Lạt (phường 11, Xuân Thọ, Xuân Trường, Trạm Hành cũ)
+20. [ ] Đồi chè Long Đỉnh (góc khác bài Cầu Đất đã có)
+21. [ ] Cầu Đất Farm (góc khác bài Cầu Đất đã có)
+
+## SAU ĐÓ: NGOÀI ĐÀ LẠT
+
+### Gần Đà Lạt (Đức Trọng, Đơn Dương, Lâm Hà)
+- [ ] Thác Pongour (bài riêng)
+- [ ] Thác Liên Khương
+- [ ] Samten Hills – Đồi Thiền (Google ghi Đơn Dương)
 
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
 22. [ ] Khu du lịch thác Đambri (Bảo Lộc)
