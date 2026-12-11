@@ -1,24 +1,23 @@
-# Kế hoạch bài viết: điểm du lịch thiên nhiên Đà Lạt
+# Kế hoạch bài viết: điểm du lịch thiên nhiên Đà Lạt – Lâm Đồng
 
-Anh Tuấn yêu cầu (11/12/2026): lập danh sách các điểm thiên nhiên ở Đà Lạt và viết bài cho từng điểm.
-Mỗi vòng viết bài nên lấy điểm tiếp theo chưa có bài trong danh sách này. Viết xong thì đánh dấu [x] kèm đường dẫn.
+Anh Tuấn yêu cầu (11/12/2026): viết bài cho từng ĐIỂM/KHU DU LỊCH cụ thể (có tên, có cổng/vé), thiên về thiên nhiên.
+Không viết bài kiểu "khu vực chung chung". Mỗi lần làm bài lấy điểm tiếp theo chưa có bài, viết xong đánh dấu [x] kèm đường dẫn.
+Giá vé, giờ mở cửa: chỉ ghi khi đã kiểm tra nguồn mới (2025–2026), luôn ghi "tham khảo".
 
 ## Đã có bài
-- [x] Núi Langbiang – /blog/nui-langbiang-da-lat/
+- [x] Khu du lịch Langbiang – /blog/nui-langbiang-da-lat/
 - [x] Đồi chè Cầu Đất – /blog/doi-che-cau-dat/
-- [x] Săn mây Đà Lạt – /blog/san-may-da-lat/
-- [x] Thác Đà Lạt (Datanla, Prenn, Pongour) – /blog/thac-da-lat/
-- [x] Cáp treo – Thiền viện Trúc Lâm – hồ Tuyền Lâm – /blog/cap-treo-da-lat-thien-vien-truc-lam/
-- [x] Đồi cỏ hồng Đà Lạt – /blog/doi-co-hong-da-lat/ (11/12/2026)
+- [x] Thác Datanla, Prenn, Pongour – /blog/thac-da-lat/
+- [x] Cáp treo Robin – Thiền viện Trúc Lâm – hồ Tuyền Lâm – /blog/cap-treo-da-lat-thien-vien-truc-lam/
+- [x] (bài theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
 
-## Cần viết (theo thứ tự ưu tiên)
-1. [ ] Vườn quốc gia Bidoup – Núi Bà: trekking, thác Thiên Thai, rừng pơ mu cổ thụ (~1.300 năm), thông đỏ; mùa khô tháng 12–4; lá phong đổi màu sau tháng 11
-2. [ ] Hồ Tuyền Lâm (bài riêng): kayak, SUP, đập tràn, cắm trại, câu cá, leo núi Pinhatt
-3. [ ] Hồ Đankia – Suối Vàng: cách trung tâm ~12 km phía bắc, nơi bác sĩ Yersin đến năm 1893, thủy điện Ankroet, cắm trại
-4. [ ] Rừng thông Đà Lạt + hồ Than Thở – đồi thông hai mộ, cà phê rừng thông
-5. [ ] Núi Pinhatt (trekking gần hồ Tuyền Lâm)
-6. [ ] Thung lũng Vàng / thảo nguyên Masara (cắm trại)
-7. [ ] Làng Cù Lần (thôn Suối Cạn, K'Ho, rừng – suối)
-8. [ ] Hồ Đa Nhim (Đơn Dương)
-9. [ ] Đồi Đa Phú / đồi Thiên Phúc Đức (hoàng hôn, săn mây gần trung tâm)
-10. [ ] Mùa dã quỳ Đà Lạt (tháng 10–11) – viết trước mùa 2027
+## Cần viết (thứ tự ưu tiên)
+1. [ ] Khu du lịch Thung Lũng Vàng (đường Ankroet, phường Langbiang; hồ Suối Vàng/Đankia, rừng thông, đồi cỏ hồng)
+2. [ ] Khu du lịch Làng Cù Lần (ĐT722, dưới chân Langbiang; rừng nguyên sinh, xe jeep, làng K'Ho)
+3. [ ] Điểm du lịch Vườn quốc gia Bidoup – Núi Bà (tỉnh công nhận điểm du lịch năm 2024; thác Thiên Thai, rừng pơ mu, thông đỏ)
+4. [ ] Khu du lịch Thung lũng Tình Yêu – Đồi Mộng Mơ (đã hợp nhất, ~137 ha)
+5. [ ] Khu du lịch Hồ Than Thở – Đồi thông hai mộ
+6. [ ] Khu du lịch Mộng Đào Nguyên
+7. [ ] Khu du lịch sinh thái Hoa Sơn Điền Trang
+8. [ ] Khu du lịch sinh thái Madagui (Lâm Đồng, hướng Bảo Lộc)
+9. [ ] Khu du lịch thác Bobla (Di Linh)
