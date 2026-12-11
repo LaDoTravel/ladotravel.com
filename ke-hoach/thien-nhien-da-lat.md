@@ -13,6 +13,7 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 - [x] Đồi chè Cầu Đất – /blog/doi-che-cau-dat/
 - [x] (theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
 - [x] Thung Lũng Vàng + hồ Suối Vàng – /blog/thung-lung-vang-ho-suoi-vang/
+- [x] Thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
 
 ## DANH SÁCH ĐẦY ĐỦ ĐIỂM DU LỊCH TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – cập nhật 11/12/2026
 Chấm điểm THIÊN NHIÊN (TN): 5 = cảnh tự nhiên nguyên bản (rừng, hồ, thác, núi); 4 = tự nhiên là chính, có xây dựng thêm;
@@ -115,7 +116,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 - [ ] Samten Hills – Đồi Thiền (Google ghi Đơn Dương)
 
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
-22. [ ] Khu du lịch thác Đambri (Bảo Lộc)
+22. [x] Khu du lịch thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
 23. [ ] Khu du lịch sinh thái rừng Madagui
 24. [ ] Khu du lịch thác Bobla (Di Linh)
 25. [ ] Khu du lịch thác Ba Giọt (Bảo Lộc)
