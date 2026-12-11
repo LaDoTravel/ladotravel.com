@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>LaDo media</title></head><body>
+<script>
+(async function(){
+  var name = location.hash.slice(1);
+  if (!/^[a-z0-9-]+\.mp4$/.test(name) || window.parent === window) return;
+  var b = await (await fetch('/media/' + name, {cache: 'no-store'})).blob();
+  window.parent.postMessage({ladoMedia: name, blob: b}, '*');
+})();
+</script></body></html>
