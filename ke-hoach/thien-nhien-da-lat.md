@@ -13,6 +13,71 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 - [x] Đồi chè Cầu Đất – /blog/doi-che-cau-dat/
 - [x] (theo mùa) Đồi cỏ hồng – /blog/doi-co-hong-da-lat/
 
+## DANH SÁCH ĐẦY ĐỦ ĐIỂM DU LỊCH TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – cập nhật 11/12/2026
+Chấm điểm THIÊN NHIÊN (TN): 5 = cảnh tự nhiên nguyên bản (rừng, hồ, thác, núi); 4 = tự nhiên là chính, có xây dựng thêm;
+3 = cảnh quan nông nghiệp/hoa; 2 = vườn/trang trại, tiểu cảnh nhiều; 1 = chủ yếu nhân tạo, chụp ảnh.
+TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = đóng. [x] = đã có bài.
+
+| # | Điểm | Phường | Loại | TN | TT |
+|---|------|--------|------|----|----|
+| 1 | Khu du lịch Langbiang [x] | Lang Biang | núi | 5 | M |
+| 2 | Vườn quốc gia Bidoup – Núi Bà (trụ sở Lạc Dương cũ) | Lang Biang/giáp ranh | rừng nguyên sinh | 5 | ? |
+| 3 | Khu du lịch Thung Lũng Vàng | Lang Biang | rừng, hồ | 5 | M |
+| 4 | Hồ Suối Vàng | Lang Biang | hồ | 5 | M |
+| 5 | Hồ Đankia + thác 7 tầng | Lang Biang | hồ, thác | 5 | ? |
+| 6 | Thác Ankroet | Lang Biang | thác, hồ | 5 | ? |
+| 7 | Khu du lịch Làng Cù Lần | Lang Biang | rừng nguyên sinh, làng K'Ho | 4 | M |
+| 8 | Đồi Thiên Phúc Đức | Lang Biang | đồi, săn mây (miễn phí) | 5 | M |
+| 9 | Đỉnh Pinhatt | Lang Biang | núi, trekking | 5 | ? |
+| 10 | Mộng Đào Nguyên | Lang Biang | mai anh đào, đồi | 4 | M |
+| 11 | Hồ Tuyệt Tình Cốc | Lang Biang | hồ trong mỏ đá cũ | 4 | ? |
+| 12 | Vườn thú Zoodoo | Lang Biang | vườn thú | 2 | M |
+| 13 | Langbiang Land | Lang Biang | vui chơi | 1 | M |
+| 14 | Bảo tàng Sinh học | Lang Biang | trưng bày sinh học | 2 | M |
+| 15 | Fresh Garden | Lang Biang? | vườn hoa | 2 | M |
+| 16 | Đồi Vô Ảnh | Lang Biang | tiểu cảnh gương | 1 | ? |
+| 17 | Vườn dâu đường Thánh Mẫu (88, chú Hùng) | Lang Biang | vườn dâu | 2 | ? |
+| 18 | Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn) | Xuân Hương | hồ, rừng | 5 | M |
+| 19 | Thác Datanla [x] | Xuân Hương | thác | 4 | M |
+| 20 | Thác Prenn [x] | Xuân Hương | thác | 4 | M |
+| 21 | Đồi Robin – cáp treo – Thiền viện Trúc Lâm [x] | Xuân Hương | đồi, cáp treo | 4 | M |
+| 22 | Khu du lịch La Phong (rừng phong) | Xuân Hương | rừng phong, vườn | 3 | M |
+| 23 | Đường hầm điêu khắc – đất sét | Xuân Hương | công trình đất | 1 | M |
+| 24 | Vườn hoa Minh Tâm | Xuân Hương? | vườn hoa | 3 | ? |
+| 25 | Hồ Xuân Hương | Xuân Hương/Lâm Viên | hồ (miễn phí) | 4 | M |
+| 26 | Thung lũng Tình Yêu – Đồi Mộng Mơ | Lâm Viên | rừng thông, hồ + tiểu cảnh | 3 | M |
+| 27 | Hồ Than Thở – Delight Park | Lâm Viên | hồ, rừng thông + công viên ánh sáng | 3 | M |
+| 28 | Vườn hoa thành phố Đà Lạt | Lâm Viên | vườn hoa | 3 | M |
+| 29 | Vườn hoa Bích Câu | Lâm Viên | vườn hoa | 3 | ? |
+| 30 | Làng hoa Thái Phiên | Lâm Viên | làng hoa | 3 | ? |
+| 31 | Vườn dâu Hiệp Lực – Biofresh | Lâm Viên | vườn dâu | 2 | M |
+| 32 | Vườn dâu Hàn Quốc C&J (khu hồ Than Thở) | Lâm Viên | vườn dâu | 2 | ? |
+| 33 | Cao Nguyên Hoa (đèo Tà Nung) | Cam Ly | rừng thông, thác nhỏ, hoa | 4 | M |
+| 34 | Thác Bảo Đại (Tà Nung) | Cam Ly | thác | 5 | M |
+| 35 | Đồi Đa Phú | Cam Ly | đồi, săn mây (miễn phí) | 5 | M |
+| 36 | Đồi Du Sinh | Cam Ly | đồi, săn mây | 5 | ? |
+| 37 | Thác Cam Ly | Cam Ly | thác (3,2 sao, xuống cấp) | 3 | M |
+| 38 | Làng hoa Vạn Thành | Cam Ly | làng hoa | 3 | M |
+| 39 | The Florest | Cam Ly | vườn hoa lớn | 3 | M |
+| 40 | Quế Garden | Cam Ly | vườn | 2 | M |
+| 41 | Puppy Farm | Cam Ly | nông trại | 2 | M |
+| 42 | Mongo Land | Cam Ly | nông trại + tiểu cảnh | 2 | M |
+| 43 | Vườn dâu Nhật B-Farm | Cam Ly | vườn dâu | 2 | ? |
+| 44 | Làng Nấm Đà Lạt | Cam Ly? | trang trại nấm | 2 | ? |
+| 45 | Thung lũng Các Vị Thần | Cam Ly | tiểu cảnh | 1 | M |
+| 46 | YAM – ChiangMai in Dalat | Cam Ly | tiểu cảnh | 1 | ? |
+| 47 | Lạc Tiên Giới | Cam Ly | hồ + tiểu cảnh (3,8 sao) | 1 | M |
+| 48 | Happy Hill | ? | tiểu cảnh | 1 | ? |
+| 49 | Hoa Sơn Điền Trang | Cam Ly | rừng + tiểu cảnh | 3 | ? (nghi xuống cấp) |
+| 50 | Đồi chè Cầu Đất [x] | Xuân Trường | đồi chè | 3 | M |
+| 51 | Đồi chè Long Đỉnh | Xuân Trường | đồi chè | 3 | M |
+| 52 | Cầu Đất Farm + Bảo tàng Trà | Xuân Trường | đồi chè | 3 | M |
+| 53 | Vườn cẩm tú cầu Trại Mát – Xuân Thọ | Xuân Trường | hoa | 3 | M |
+| 54 | Thác Hang Cọp | Xuân Trường | thác | 5 | Đ (tạm đóng) |
+| 55 | Khu du lịch Kim Phát | ? | — | — | Đ (tạm đóng) |
+
+Bài tổng hợp: săn mây Đà Lạt (8, 9, 21, 35, 36, 50); vườn dâu Đà Lạt (17, 31, 32, 41, 43); hoa theo mùa (dã quỳ, mai anh đào, cẩm tú cầu, mimosa).
+
 ## THỨ TỰ VIẾT (chốt 11/12/2026 – xếp theo độ đẹp của THIÊN NHIÊN THẬT, rồi mới đến nhu cầu tìm kiếm)
 Tiêu chí: cảnh tự nhiên (rừng, hồ, thác, núi, đồi) > cảnh quan nông nghiệp/hoa > tiểu cảnh nhân tạo.
 Điểm chủ yếu là tiểu cảnh check-in thì KHÔNG viết bài riêng.
@@ -40,67 +105,6 @@ Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
 Lạc Tiên Giới, Happy Hill, Đồi Vô Ảnh, Langbiang Land, Zoodoo, Puppy Farm, Quế Garden, Đường hầm điêu khắc,
 Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bài khác.
-
-## DANH SÁCH ĐẦY ĐỦ (tham khảo)
-## ƯU TIÊN: TRONG ĐỊA PHẬN ĐÀ LẠT (5 phường) – anh Tuấn yêu cầu tập trung viết trước
-Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa chỉ trên Google.
-
-### Phường Lang Biang – Đà Lạt (phường 7 cũ + Lạc Dương + Lát)
-1. [ ] Khu du lịch Thung Lũng Vàng
-2. [ ] Khu du lịch Làng Cù Lần
-3. [ ] Mộng Đào Nguyên (đăng trước Tết – mai anh đào)
-4. [ ] Vườn thú Zoodoo
-5. [ ] Langbiang Land
-6. [ ] Bảo tàng Sinh học Đà Lạt (đa dạng sinh học)
-7. [ ] Fresh Garden (kiểm tra lại phường khi viết)
-8. [ ] Vườn quốc gia Bidoup – Núi Bà (trụ sở ở Lạc Dương cũ; phần lớn rừng thuộc xã Lạc Dương)
-8b. [ ] Đồi Thiên Phúc Đức (ngắm toàn cảnh thành phố)
-8c. [ ] Hồ Suối Vàng (thôn Đankia; có thể ghép với bài Thung Lũng Vàng)
-8d. [ ] Đồi Vô Ảnh (xã Lát cũ; vé tham khảo 50.000đ) – KIỂM TRA
-8e. [ ] Vườn dâu đường Thánh Mẫu (vườn 88, vườn chú Hùng) – có thể gộp bài "vườn dâu Đà Lạt"
-8f. [ ] Đỉnh Pinhatt (trekking săn mây) – KIỂM TRA
-
-### Phường Lâm Viên – Đà Lạt (phường 8, 9, 12 cũ)
-9. [ ] Khu du lịch Thung lũng Tình Yêu – Đồi Mộng Mơ
-10. [ ] Khu du lịch hồ Than Thở – Delight Park
-11. [ ] Vườn hoa thành phố Đà Lạt
-11b. [ ] Hồ Xuân Hương (danh thắng quốc gia, không vé)
-11c. [ ] Vườn dâu Hiệp Lực – Biofresh (144B Vòng Lâm Viên)
-11d. [ ] Vườn dâu Hàn Quốc C&J (trong khu hồ Than Thở)
-
-### Phường Cam Ly – Đà Lạt (phường 5, 6 cũ + Tà Nung)
-12. [ ] Cao Nguyên Hoa (đèo Tà Nung)
-13. [ ] The Florest
-14. [ ] Quế Garden
-15. [ ] Puppy Farm
-16. [ ] Thác Bảo Đại (Tà Nung)
-17. [ ] Thác Cam Ly (đánh giá thấp 3,2 – viết trung thực, ưu tiên thấp)
-17b. [ ] Làng hoa Vạn Thành
-17c. [ ] Mongo Land (Tà Nung)
-17d. [ ] Thung lũng Các Vị Thần (GOD Valley)
-17e. [ ] YAM – ChiangMai in Dalat (Tà Nung)
-17f. [ ] Đồi Đa Phú (không vé, săn mây)
-17g. [ ] Lạc Tiên Giới (hồ, khinh khí cầu; 3,8 sao – ưu tiên thấp)
-17h. [ ] Vườn dâu Nhật B-Farm (9 An Tôn)
-17i. [ ] Đồi Du Sinh (săn mây, không vé) – KIỂM TRA
-17j. [ ] Làng Nấm Đà Lạt – KIỂM TRA địa chỉ
-17k. [ ] Happy Hill – KIỂM TRA địa chỉ
-
-### Phường Xuân Hương – Đà Lạt (phường 1–4, 10 cũ)
-18. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (bài riêng)
-19. [ ] Khu du lịch La Phong
-19b. [ ] Đường hầm điêu khắc – Đường hầm đất sét (hồ Tuyền Lâm)
-19c. [ ] Rừng phong hồ Tuyền Lâm (ghép với bài La Phong/Tuyền Lâm)
-
-### Bài tổng hợp nên làm
-- [ ] Vườn dâu tây Đà Lạt: tổng hợp Hiệp Lực, B-Farm, Thánh Mẫu, C&J, Puppy Farm
-- [ ] Các điểm săn mây Đà Lạt: Đồi Đa Phú, Thiên Phúc Đức, Du Sinh, Pinhatt, Cầu Đất, Robin
-
-### Phường Xuân Trường – Đà Lạt (phường 11, Xuân Thọ, Xuân Trường, Trạm Hành cũ)
-20. [ ] Đồi chè Long Đỉnh (góc khác bài Cầu Đất đã có)
-21. [ ] Cầu Đất Farm (góc khác bài Cầu Đất đã có)
-21b. [ ] Vườn hoa cẩm tú cầu Trại Mát – Xuân Thọ
-21c. [ ] Bảo tàng Trà Cầu Đất (ghép bài Cầu Đất Farm)
 
 ## SAU ĐÓ: NGOÀI ĐÀ LẠT
 
