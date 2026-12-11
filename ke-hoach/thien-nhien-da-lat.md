@@ -25,11 +25,14 @@ Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa c
 6. [ ] Bảo tàng Sinh học Đà Lạt (đa dạng sinh học)
 7. [ ] Fresh Garden (kiểm tra lại phường khi viết)
 8. [ ] Vườn quốc gia Bidoup – Núi Bà (trụ sở ở Lạc Dương cũ; phần lớn rừng thuộc xã Lạc Dương)
+8b. [ ] Đồi Thiên Phúc Đức (ngắm toàn cảnh thành phố)
+8c. [ ] Hồ Suối Vàng (thôn Đankia; có thể ghép với bài Thung Lũng Vàng)
 
 ### Phường Lâm Viên – Đà Lạt (phường 8, 9, 12 cũ)
 9. [ ] Khu du lịch Thung lũng Tình Yêu – Đồi Mộng Mơ
 10. [ ] Khu du lịch hồ Than Thở – Delight Park
 11. [ ] Vườn hoa thành phố Đà Lạt
+11b. [ ] Hồ Xuân Hương (danh thắng quốc gia, không vé)
 
 ### Phường Cam Ly – Đà Lạt (phường 5, 6 cũ + Tà Nung)
 12. [ ] Cao Nguyên Hoa (đèo Tà Nung)
@@ -38,14 +41,22 @@ Kiểm tra Google 11/12/2026: tất cả đang mở. Phường ghi theo địa c
 15. [ ] Puppy Farm
 16. [ ] Thác Bảo Đại (Tà Nung)
 17. [ ] Thác Cam Ly (đánh giá thấp 3,2 – viết trung thực, ưu tiên thấp)
+17b. [ ] Làng hoa Vạn Thành
+17c. [ ] Mongo Land (Tà Nung)
+17d. [ ] Thung lũng Các Vị Thần (GOD Valley)
+17e. [ ] YAM – ChiangMai in Dalat (Tà Nung)
+17f. [ ] Đồi Đa Phú (không vé, săn mây)
+17g. [ ] Lạc Tiên Giới (hồ, khinh khí cầu; 3,8 sao – ưu tiên thấp)
 
 ### Phường Xuân Hương – Đà Lạt (phường 1–4, 10 cũ)
 18. [ ] Khu du lịch quốc gia hồ Tuyền Lâm (bài riêng)
 19. [ ] Khu du lịch La Phong
+19b. [ ] Đường hầm điêu khắc – Đường hầm đất sét (hồ Tuyền Lâm)
 
 ### Phường Xuân Trường – Đà Lạt (phường 11, Xuân Thọ, Xuân Trường, Trạm Hành cũ)
 20. [ ] Đồi chè Long Đỉnh (góc khác bài Cầu Đất đã có)
 21. [ ] Cầu Đất Farm (góc khác bài Cầu Đất đã có)
+21b. [ ] Vườn hoa cẩm tú cầu Trại Mát – Xuân Thọ
 
 ## SAU ĐÓ: NGOÀI ĐÀ LẠT
 
