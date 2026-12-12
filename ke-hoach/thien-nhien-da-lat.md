@@ -102,7 +102,7 @@ Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
 3. [x] Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn) – /blog/ho-tuyen-lam-da-lat/ (đăng 12/12/2026)
 4. [x] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang) – /blog/lang-cu-lan-da-lat/ (đăng 12/12/2026)
 5. [x] Đèo Tà Nung (dã quỳ, săn mây, rừng thông; nhắc Bon Tơr Nun, Làng K'Ho Cil, Mê Linh) – /blog/deo-ta-nung-da-lat/ (đăng 12/12/2026) – xã Tà Nung cũ, nay phường Cam Ly – Đà Lạt
-6. [~] Các điểm săn mây Đà Lạt – đã có bài /blog/san-may-da-lat/ (cần bổ sung); bài riêng: đồi Đa Phú /blog/doi-da-phu-da-lat/ (đăng 12/12/2026)
+6. [x] Các điểm săn mây Đà Lạt – /blog/san-may-da-lat/ (bổ sung 12/12/2026: Thiên Phúc Đức, Du Sinh, đèo Tà Nung, sửa lưu ý Pinhatt bị rào); bài riêng: đồi Đa Phú /blog/doi-da-phu-da-lat/ (đăng 12/12/2026)
 Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 7. [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/ (đăng 11/12/2026, trước mùa hoa) + bản KO /ko/blog/mong-dao-nguyen-da-lat/ + bản EN /en/blog/mong-dao-nguyen-da-lat/
 8. [x] Cao Nguyên Hoa (rừng thông, gốc si) – Tà Nung – /blog/cao-nguyen-hoa-da-lat/ (đăng 12/12/2026)
@@ -112,7 +112,7 @@ Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 11. [x] Đồi chè Long Đỉnh + Cầu Đất Farm + Bảo tàng Trà – đã có bài /blog/doi-che-cau-dat/ (11/12/2026); bổ sung mục Bảo tàng Trà Long Đỉnh ngày 12/12/2026 (tools/patch_longdinh.py)
 12. [-] Hồ Than Thở – Delight Park – KHÔNG phải điểm thiên nhiên (công viên ánh sáng, vé, show); đã soạn sẵn bài (scripts/gen_thantho.py), CHƯA đăng, để nhóm "khu vui chơi" sau
 Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
-13. [ ] Làng hoa Vạn Thành
+13. [x] Làng hoa Vạn Thành – /blog/lang-hoa-van-thanh-da-lat/ (đăng 12/12/2026; phường Cam Ly; vé chỉ ở vài vườn đón khách, nguồn mâu thuẫn → không ghi giá chắc)
 14. [ ] Vườn hoa thành phố Đà Lạt
 15. [ ] The Florest + vườn cẩm tú cầu (Trại Mát, Xuân Thọ)
 16. [ ] Vườn dâu tây Đà Lạt (bài tổng hợp)
