@@ -91,7 +91,7 @@ FAQ = [
  ('Người nước ngoài thuê xe máy ở Đà Lạt cần gì?','Việt Nam chỉ công nhận giấy phép lái xe quốc tế theo Công ước Viên 1968, mang kèm bằng lái gốc. IDP theo Công ước Geneva 1949 không có giá trị ở Việt Nam.'),
  ('Nên thuê xe số hay xe ga để đi Đà Lạt?','Xe ga dễ chạy trong thành phố; xe số rẻ hơn và xuống dốc dùng số thấp để ghìm máy, đỡ mòn phanh – hợp các cung đèo và đường lên đồi.'),
 ]
-READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),
         ('san-may-da-lat','Săn mây Đà Lạt'),('deo-ta-nung-da-lat','Đèo Tà Nung Đà Lạt'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnamtourism – Thuê xe máy Đà Lạt 2026','https://www.vietnamtourism.com/vi/thue-xe-may-a-lat-huong-dan-toan-dien-cho-du-khach'),
        ('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),

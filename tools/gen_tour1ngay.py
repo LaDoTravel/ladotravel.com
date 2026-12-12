@@ -77,7 +77,7 @@ FAQ = [
  ('Tour Đà Lạt có thác Voi còn đi được không?','Theo báo Văn Hóa (7/2026), khu danh thắng thác Voi đã ngừng hoạt động từ năm 2021, nhưng nhiều trang bán tour vẫn ghi trong lịch trình. Hãy hỏi đơn vị tour sẽ thay bằng điểm nào trước khi đặt.'),
  ('Nên đi tour ghép hay thuê xe riêng ở Đà Lạt?','Đi 1–3 người thì tour ghép rẻ hơn. Từ 4 người trở lên, thuê riêng xe 7 chỗ có tài xế (khoảng 1,2 triệu đồng/ngày) thường không đắt hơn nhiều mà chủ động giờ giấc và điểm đến.'),
 ]
-READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thac-da-lat','Thác Đà Lạt: Datanla, Prenn, Pongour'),('san-may-da-lat','Săn mây Đà Lạt'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thac-da-lat','Thác Đà Lạt: Datanla, Prenn, Pongour'),('san-may-da-lat','Săn mây Đà Lạt'),
         ('da-lat-co-gi-choi','Đà Lạt có gì chơi?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnam Booking – Tour City Đà Lạt 1 ngày (giá, bao gồm, điều kiện hủy)','https://www.vietnambooking.com/du-lich/tour-city-da-lat-1-ngay.html'),
        ('Vietnam Booking – Tour Đà Lạt 1 ngày (giá trẻ em)','https://www.vietnambooking.com/du-lich/tour-da-lat-1-ngay.html'),

@@ -75,7 +75,7 @@ FAQ = [
  ('Thuê xe tự lái ở Đà Lạt cần giấy tờ gì?','Bằng lái ô tô còn hạn, căn cước/CCCD hoặc hộ chiếu, và đặt cọc theo yêu cầu của nơi cho thuê. Nên ký hợp đồng, chụp ảnh xe và hỏi rõ bảo hiểm trước khi nhận.'),
  ('Thuê xe riêng đi Đà Lạt – Nha Trang hay Mũi Né giá bao nhiêu?','Giá tham khảo tháng 5/2026 với xe 7 chỗ: Đà Lạt – Nha Trang khoảng 2,0–2,2 triệu đồng, Đà Lạt – Mũi Né khoảng 2,1–2,3 triệu đồng một chiều, chưa gồm VAT.'),
 ]
-READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-mui-ne-5-ngay','Lịch trình Đà Lạt – Mũi Né 5 ngày'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-mui-ne-5-ngay','Lịch trình Đà Lạt – Mũi Né 5 ngày'),
         ('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm'),('o-dau-khi-di-da-lat','Ở đâu khi đi Đà Lạt?')]
 SRC = [('LocalVietnam – Thuê xe có tài xế Đà Lạt: giá và lựa chọn (5/2026)','https://localvietnam.com/?p=129087'),
        ('Muaban.net – Thuê xe tự lái Đà Lạt','https://muaban.net/o-to/cho-thue-o-to-tp-da-lat-lam-dong'),

@@ -80,7 +80,7 @@ FAQ = [
  ('Đi Đà Lạt chụp ảnh nên thuê đồ gì?','Đồi chè, đồi cỏ hợp váy maxi, váy hoa nhí và mũ cói; ga Đà Lạt, biệt thự cổ hợp đồ vintage, áo dài; mùa mai anh đào, Tết hợp áo dài, Việt phục. Đi săn mây sáng sớm nhớ mặc áo ấm bên ngoài.'),
  ('Có thuê được máy ảnh ở Đà Lạt không?','Có. Một số tiệm cho thuê máy ảnh theo ngày ở gần trung tâm; bài viết có danh sách kèm số điện thoại. Hỏi giá, tiền cọc và nhờ hướng dẫn sử dụng trước khi đi.'),
 ]
-READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('doi-che-cau-dat','Đồi chè Cầu Đất'),('mai-anh-dao-da-lat','Mai anh đào Đà Lạt'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('doi-che-cau-dat','Đồi chè Cầu Đất'),('mai-anh-dao-da-lat','Mai anh đào Đà Lạt'),
         ('ga-da-lat','Ga Đà Lạt'),('dinh-bao-dai-da-lat','Dinh Bảo Đại Đà Lạt'),('san-may-da-lat','Săn mây Đà Lạt')]
 SRC = [('Google Maps – Tiệm thuê đồ chụp ảnh khu vực Đà Lạt (xem 12/12/2026)','https://www.google.com/maps/search/thu%C3%AA+v%C3%A1y+ch%E1%BB%A5p+%E1%BA%A3nh/@11.9404,108.4383,14z'),
        ('Toplist – Cửa hàng cho thuê đầm, váy, phụ kiện du lịch tại Lâm Đồng','https://toplist.vn/top-list/cua-hang-cho-thue-dam-vay-phu-kien-du-lich-gia-re-tai-lam-dong-58689.htm'),

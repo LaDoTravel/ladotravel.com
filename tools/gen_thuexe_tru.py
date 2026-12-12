@@ -72,7 +72,7 @@ FAQ = [
  ('Thuê xe trong ngày ở Đà Lạt nên chọn loại nào?','Đi 1–2 người thì thuê xe máy theo ngày; gia đình, nhóm thì thuê xe 7 chỗ có tài xế đi city tour trọn ngày (khoảng 1,2 triệu đồng); không muốn tự lên lịch thì đi tour 1 ngày.'),
  ('Làm sao tìm nơi thuê xe uy tín ở Đà Lạt?','Chọn nơi có nhiều đánh giá tốt gần đây trên Google Maps, hỏi rõ giá trọn gói và phụ phí, chụp ảnh xe khi nhận, hỏi chính sách khi xe hỏng. Bài viết có danh sách nơi thuê kèm số điện thoại để liên hệ trực tiếp.'),
 ]
-READ = [('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
         ('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),
        ('LocalVietnam – Thuê xe có tài xế Đà Lạt (5/2026)','https://localvietnam.com/?p=129087'),
