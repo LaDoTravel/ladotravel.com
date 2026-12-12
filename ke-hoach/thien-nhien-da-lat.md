@@ -115,7 +115,7 @@ Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 13. [x] Làng hoa Vạn Thành – /blog/lang-hoa-van-thanh-da-lat/ (đăng 12/12/2026; phường Cam Ly; vé chỉ ở vài vườn đón khách, nguồn mâu thuẫn → không ghi giá chắc)
 14. [x] Vườn hoa thành phố Đà Lạt – /blog/vuon-hoa-thanh-pho-da-lat/ (đăng 12/12/2026; phường Lâm Viên; vé 100k/50k, 6:30–18:00 theo trang chính thức; sửa giá cũ 40k trong bài hồ Xuân Hương)
 15. [x] Vườn cẩm tú cầu Trại Mát (Xuân Thọ cũ, nay phường Xuân Trường – Đà Lạt) – /blog/vuon-cam-tu-cau-trai-mat-da-lat/ (đăng 12/12/2026; vé 15–20k theo trang du lịch 2025, ghi tham khảo; The Florest đã có bài riêng)
-16. [ ] Vườn dâu tây Đà Lạt (bài tổng hợp)
+16. [x] Vườn dâu tây Đà Lạt (bài tổng hợp) – đã có bài từ trước /blog/vuon-dau-tay-da-lat/ (ghi nhận 12/12/2026)
 17. [ ] Khu du lịch La Phong (rừng phong)
 Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
 Lạc Tiên Giới, Happy Hill, Đồi Vô Ảnh, Langbiang Land, Zoodoo, Puppy Farm, Quế Garden, Đường hầm điêu khắc,
@@ -132,7 +132,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
 22. [x] Khu du lịch thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
 23. [x] Khu du lịch sinh thái rừng Madagui – /blog/khu-du-lich-rung-madagui/ (đăng 12/12/2026; xã Đạ Huoai theo web chính thức; TN 4)
-24. [ ] Khu du lịch thác Bobla (Di Linh)
+24. [x] Khu du lịch thác Bobla (Di Linh) – /blog/thac-bobla-di-linh/ (đăng 12/12/2026; xã Di Linh, Liên Đầm cũ; vé 220k gồm xe điện theo nguồn 11/2025 + 2026; giờ mở cửa nguồn mâu thuẫn → không ghi)
 25. [ ] Khu du lịch thác Ba Giọt (Bảo Lộc)
 26. [ ] Đồi chè Tâm Châu (Bảo Lộc)
 27. [ ] Vườn quốc gia Cát Tiên
