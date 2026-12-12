@@ -175,6 +175,8 @@ def run():
                 open(p, 'w', encoding='utf-8').write(s)
                 n += 1
     print('đã sửa', n, 'trang')
+    import seo_tags
+    seo_tags.run()
 
 
 if __name__ == '__main__':
