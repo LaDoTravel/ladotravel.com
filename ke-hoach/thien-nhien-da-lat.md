@@ -114,7 +114,7 @@ Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 13. [x] Làng hoa Vạn Thành – /blog/lang-hoa-van-thanh-da-lat/ (đăng 12/12/2026; phường Cam Ly; vé chỉ ở vài vườn đón khách, nguồn mâu thuẫn → không ghi giá chắc)
 14. [x] Vườn hoa thành phố Đà Lạt – /blog/vuon-hoa-thanh-pho-da-lat/ (đăng 12/12/2026; phường Lâm Viên; vé 100k/50k, 6:30–18:00 theo trang chính thức; sửa giá cũ 40k trong bài hồ Xuân Hương)
-15. [ ] The Florest + vườn cẩm tú cầu (Trại Mát, Xuân Thọ)
+15. [x] Vườn cẩm tú cầu Trại Mát (Xuân Thọ cũ, nay phường Xuân Trường – Đà Lạt) – /blog/vuon-cam-tu-cau-trai-mat-da-lat/ (đăng 12/12/2026; vé 15–20k theo trang du lịch 2025, ghi tham khảo; The Florest đã có bài riêng)
 16. [ ] Vườn dâu tây Đà Lạt (bài tổng hợp)
 17. [ ] Khu du lịch La Phong (rừng phong)
 Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
