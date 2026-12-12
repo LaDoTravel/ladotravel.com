@@ -68,8 +68,8 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 34h | Làng K'Ho Cil (du lịch cộng đồng, cồng chiêng) | Cam Ly | văn hóa | 2 | M, 4,6★ (76) – nhắc trong bài đèo Tà Nung |
 | 34i | Mê Linh Coffee Garden (nông trại cà phê, chồn) | Cam Ly | nông trại | 2 | M, 4,1★ (9.563) – nhắc trong bài đèo |
 | 34j | Dapa Hill, Thúy Thuận, Hồ Trên Mây | Cam Ly | tiểu cảnh, cà phê | 1 | M – không viết riêng |
-| 35 | Đồi Đa Phú | Cam Ly | đồi, săn mây (miễn phí) | 5 | M |
-| 36 | Đồi Du Sinh | Cam Ly | đồi, săn mây | 5 | ? |
+| 35 | Đồi Đa Phú | Lang Biang/Cam Ly | đồi, săn mây (miễn phí) | 5 | M (4,5★/957) – [x] /blog/doi-da-phu-da-lat/ (12/12/2026) |
+| 36 | Đồi Du Sinh | Cam Ly | đồi, săn mây | 5 | M (Google: khu vực đi bộ, 3,6★/16) – [x] /blog/doi-du-sinh-da-lat/ (12/12/2026) |
 | 37 | Thác Cam Ly | Cam Ly | thác (3,2 sao, xuống cấp) | 3 | M |
 | 38 | Làng hoa Vạn Thành | Cam Ly | làng hoa | 3 | M |
 | 39 | The Florest | Cam Ly | vườn hoa lớn | 3 | M |
