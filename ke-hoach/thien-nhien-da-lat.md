@@ -167,4 +167,5 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 - Đèo Tà Nung – https://youtube.com/shorts/b9VFvVsMlwI (12/12/2026)
 - Cao Nguyên Hoa – https://youtube.com/shorts/4LxF2RauVYk (12/12/2026)
 - The Florest – https://youtube.com/shorts/A_SxYlTxZDs (12/12/2026)
+- Đồi Thiên Phúc Đức – https://youtube.com/shorts/6mxBFIJHoEM (12/12/2026)
 - Còn chưa có video: Làng Cù Lần, hồ Xuân Hương, đồi Du Sinh, đỉnh Pinhatt, Thung Lũng Vàng, Bidoup...
