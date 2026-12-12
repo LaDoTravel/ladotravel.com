@@ -105,7 +105,7 @@ Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
 6. [ ] Các điểm săn mây Đà Lạt (bài tổng hợp)
 Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 7. [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/ (đăng 11/12/2026, trước mùa hoa) + bản KO /ko/blog/mong-dao-nguyen-da-lat/ + bản EN /en/blog/mong-dao-nguyen-da-lat/
-8. [ ] Cao Nguyên Hoa (rừng thông, gốc si) – Tà Nung
+8. [x] Cao Nguyên Hoa (rừng thông, gốc si) – Tà Nung – /blog/cao-nguyen-hoa-da-lat/ (đăng 12/12/2026)
 8b. [ ] The Florest – Hoa Trong Rừng – Tà Nung
 9. [ ] Hồ Xuân Hương
 10. [ ] Thung lũng Tình Yêu – Đồi Mộng Mơ
