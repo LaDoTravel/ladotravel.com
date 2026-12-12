@@ -65,7 +65,7 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=11.9404&longitude=108.458
   days+='<div><b>'+D[d.getDay()]+'</b>'+I[x[1]]+Math.round(j.daily.temperature_2m_min[k])+'–'+Math.round(j.daily.temperature_2m_max[k])+'°</div>';}
  box.querySelector('.now').innerHTML=I[w[1]]+'<b>'+Math.round(c.temperature_2m)+'°C</b><span>Đà Lạt lúc này<br>'+w[0]+' · ẩm '+c.relative_humidity_2m+'% · gió '+Math.round(c.wind_speed_10m)+' km/h</span>';
  box.insertAdjacentHTML('beforeend','<div class="days">'+days+'</div>');
- box.appendChild(box.querySelector('small'));
+ const more=box.querySelector('.wx-more');if(more)box.appendChild(more);box.appendChild(box.querySelector('small'));
 }).catch(()=>{box.querySelector('.now').innerHTML='<span>Đà Lạt mát quanh năm, khoảng 15–24°C.<br><a href="#mua" style="color:inherit">Xem mùa nào đẹp</a></span>';});
 }
 </script>
