@@ -102,6 +102,19 @@ footer b{color:#fff;display:block;margin-bottom:6px}footer a{color:#c9d6cd;displ
 
 /* foot-v2 */footer{padding:28px max(5vw,16px)}footer .soc{display:inline-flex;flex-wrap:wrap;gap:2px 12px}footer .soc a{display:inline-block;padding:6px 0}@media(max-width:760px){footer .wrap{grid-template-columns:1fr 1fr;gap:16px}footer .wrap>div:first-child{grid-column:1/-1}}
 </style>
+<style>/* ux-v1 */
+nav{transition:transform .25s ease}
+@media (max-width:760px){nav.nav-up{transform:translateY(-100%)}}
+.to-top{position:fixed;right:14px;bottom:14px;z-index:29;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;background:#1d3a2ccc;color:#fff;font-size:20px;line-height:1;cursor:pointer;box-shadow:0 4px 14px #0003;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.to-top.on{opacity:1;pointer-events:auto;transform:none}
+.yt{position:relative;display:block;width:min(100%,300px);aspect-ratio:9/16;margin:14px 0 22px;border:0;padding:0;border-radius:16px;overflow:hidden;background:#000 center/cover no-repeat;cursor:pointer;box-shadow:0 6px 22px #0002}
+.yt::after{content:"";position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:14px;background:#e62117 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%23fff'/%3E%3C/svg%3E") center/30px no-repeat;opacity:.92;transition:opacity .2s}
+.yt:hover::after{opacity:1}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (max-width:760px){.toc.toc-c ol{display:none}.toc .toc-t{all:unset;display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:800;cursor:pointer;min-height:28px}.toc .toc-t::after{content:"▾";font-size:14px;transition:transform .2s}.toc:not(.toc-c) .toc-t::after{transform:rotate(180deg)}.toc:not(.toc-c) ol{margin-top:10px}}
+@media (min-width:761px){.toc .toc-t{all:unset;font-weight:800}.toc .toc-t::after{content:none}}
+@media (prefers-reduced-motion:reduce){nav,.to-top{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#noidung">Bỏ qua menu</a>
@@ -158,7 +171,7 @@ footer b{color:#fff;display:block;margin-bottom:6px}footer a{color:#c9d6cd;displ
 <li>Gọi xe ở bến thuyền hồ Tuyền Lâm có thể phải chờ lâu vào giờ cao điểm – đặt trước hoặc hẹn tài xế quen.</li>
 <li>Giữ rác mang về, không cho cá ăn đồ ăn vặt, không bẻ hoa trong Thiền viện.</li></ul>
 <h2 id="t9">Hỏi đáp</h2><details><summary>Giá vé cáp treo Đà Lạt bao nhiêu?</summary><p>Theo các trang du lịch cập nhật 2025–2026, vé người lớn khoảng 100.000–120.000 đồng một chiều và 120.000–150.000 đồng khứ hồi; trẻ em có giá riêng, bé thấp dưới khoảng 1,1 m thường được miễn phí. Giá thay đổi theo thời điểm, nên xem bảng giá tại ga đồi Robin.</p></details><details><summary>Cáp treo Đà Lạt chạy mấy giờ, có nghỉ ngày nào không?</summary><p>Ngày thường khoảng 7:30–11:45 và 13:00–17:00 (nghỉ trưa); thứ Bảy, Chủ nhật chạy liên tục 7:30–17:00. Chiều thứ Năm cáp treo nghỉ để bảo trì, chỉ chạy buổi sáng. Gió mạnh hoặc giông có thể tạm dừng.</p></details><details><summary>Thiền viện Trúc Lâm có mất vé vào cửa không?</summary><p>Không. Thiền viện Trúc Lâm miễn phí vào cửa, khách có thể công đức tùy tâm. Nên mặc kín đáo, giữ yên lặng, cởi giày trước khi vào chánh điện và hỏi trước khi quay phim, chụp ảnh ở khu chánh điện.</p></details><details><summary>Từ Thiền viện xuống hồ Tuyền Lâm bao xa?</summary><p>Có lối đi bộ bậc đá qua rừng thông, đi xuống mất khoảng 15–20 phút. Chiều leo lên khá mệt; người lớn tuổi hoặc có trẻ nhỏ nên gọi xe đón ở bến thuyền thay vì leo lại.</p></details><details><summary>Nên đi cáp treo một chiều hay khứ hồi?</summary><p>Nếu muốn xuống hồ Tuyền Lâm hoặc đi tiếp thác Datanla, mua một chiều rồi gọi xe từ hồ là tiện nhất. Nếu chỉ thăm Thiền viện rồi về trung tâm, mua khứ hồi để quay lại ga đồi Robin.</p></details><h2>Đọc thêm</h2><ul><li><a href="../ho-tuyen-lam-da-lat/index.html">Hồ Tuyền Lâm Đà Lạt: thuyền, kayak, rừng phong, đập tràn, đỉnh Pinhatt</a></li><li><a href="../dinh-bao-dai-da-lat/index.html">Dinh Bảo Đại Đà Lạt: Dinh I, II, III</a></li><li><a href="../ga-da-lat/index.html">Ga Đà Lạt và tàu cổ Đà Lạt – Trại Mát</a></li><li><a href="../thac-da-lat/index.html">Thác Đà Lạt: Datanla, Prenn, Pongour – giá vé, đường đi</a></li><li><a href="../da-lat-co-gi-choi/index.html">Đà Lạt có gì chơi? 20 điểm đến theo khu vực</a></li><li><a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">Lịch trình Đà Lạt 3 ngày 2 đêm tự túc</a></li><li><a href="../san-may-da-lat/index.html">Săn mây Đà Lạt: đi đâu, mấy giờ, mặc gì?</a></li><li><a href="../da-lat-thang-12/index.html">Đà Lạt tháng 12 có gì?</a></li><li><a href="../di-da-lat-bang-gi/index.html">Đi Đà Lạt bằng gì?</a></li></ul><h2>Nguồn tham khảo</h2><ul class="src"><li><a href="https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550" rel="noopener">MIA.vn – Cáp treo Đà Lạt (10/2025)</a></li><li><a href="https://www.klook.com/en-CA/activity/19697-robin-mountain-cable-car-da-lat/" rel="noopener">Klook – Robin Hill Cable Car Da Lat</a></li><li><a href="https://traveloka.com/en-en/activities/vietnam/product/robin-hill-cable-car-tickets-2001021451288" rel="noopener">Traveloka – Robin Hill Cable Car</a></li><li><a href="https://www.vietnamtourism.com/vi/thien-vien-truc-lam-da-lat-lich-su-diem-tham-quan-va-cach" rel="noopener">Vietnam Tourism – Thiền viện Trúc Lâm Đà Lạt (10/2026)</a></li><li><a href="https://vinpearl.com/vi/thien-vien-truc-lam-da-lat" rel="noopener">Vinpearl – Thiền viện Trúc Lâm Đà Lạt</a></li><li><a href="https://vinpearl.com/vi/ho-tuyen-lam-da-lat" rel="noopener">Vinpearl – Hồ Tuyền Lâm Đà Lạt</a></li></ul></main>
-<footer><div class="wrap"><div><b>LaDo Travel</b>Cẩm nang du lịch Lâm Đồng: Đà Lạt, Bảo Lộc, Mũi Né – Phan Thiết, Phú Quý, Đắk Nông.<br><span class="soc"> <a href="https://www.youtube.com/@Ladotravelcom" rel="me noopener" target="_blank">YouTube</a> · <a href="https://www.facebook.com/ladotravel" rel="me noopener" target="_blank">Facebook</a> · <a href="https://www.pinterest.com/ladotravel/" rel="me noopener" target="_blank">Pinterest</a> · <a href="https://www.instagram.com/lado.travel/" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.tiktok.com/@ladotravel" rel="me noopener" target="_blank">TikTok</a></span><br><a href="/gioi-thieu/">Giới thiệu LaDo Travel</a><br><small>© 2026 LaDo Travel</small></div><div><b>Sắp ra mắt</b><span>Cẩm nang Mũi Né · Bảo Lộc · Phú Quý · Đắk Nông</span></div><div><b>Mục lục</b><a href="../../index.html#diem-den">Đà Lạt</a><a href="../../index.html#am-thuc">Ăn gì</a><a href="../../index.html#lich-trinh">Lịch trình</a></div></div></footer>
+<footer><div class="wrap"><div><b>LaDo Travel</b>Cẩm nang du lịch Lâm Đồng: Đà Lạt, Bảo Lộc, Mũi Né – Phan Thiết, Phú Quý, Đắk Nông.<br><span class="soc"> <a href="https://www.youtube.com/@Ladotravelcom" rel="me noopener" target="_blank">YouTube</a> · <a href="https://www.facebook.com/ladotravel" rel="me noopener" target="_blank">Facebook</a> · <a href="https://www.pinterest.com/ladotravel/" rel="me noopener" target="_blank">Pinterest</a> · <a href="https://www.instagram.com/lado.travel/" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.tiktok.com/@ladotravel" rel="me noopener" target="_blank">TikTok</a></span><br><a href="/gioi-thieu/">Giới thiệu LaDo Travel</a><br><small>© 2026 LaDo Travel</small></div><div><b>Vùng khác</b><a href="/blog/bao-loc-co-gi-choi/">Bảo Lộc</a><a href="/blog/mui-ne-co-gi-choi/">Mũi Né</a><a href="/blog/dao-phu-quy/">Đảo Phú Quý</a><a href="/blog/ho-ta-dung/">Tà Đùng – Đắk Nông</a></div><div><b>Mục lục</b><a href="../../index.html#diem-den">Đà Lạt</a><a href="../../index.html#am-thuc">Ăn gì</a><a href="../../index.html#lich-trinh">Lịch trình</a></div></div></footer>
 <script>
 {
 document.querySelectorAll('.filters').forEach(function(f){
@@ -180,4 +193,35 @@ document.querySelectorAll('[data-tabs]').forEach(function(tl){
 </script>
 
 
+<script>/* ux-v1 */
+(function(){
+var L={top:"Lên đầu trang",play:"Phát video"};
+/* menu tự ẩn trên điện thoại */
+var nav=document.querySelector('nav'),lastY=scrollY;
+addEventListener('scroll',function(){var y=scrollY;if(!nav)return;
+ if(innerWidth<=760&&y>lastY+6&&y>140&&!nav.contains(document.activeElement))nav.classList.add('nav-up');
+ else if(y<lastY-6||y<140)nav.classList.remove('nav-up');lastY=y;},{passive:true});
+/* nút lên đầu trang */
+var b=document.createElement('button');b.type='button';b.className='to-top';b.setAttribute('aria-label',L.top);b.title=L.top;b.textContent='\u2191';
+b.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+document.body.appendChild(b);
+function tt(){b.classList.toggle('on',scrollY>innerHeight*1.5&&!document.querySelector('.as-stop'))}
+addEventListener('scroll',tt,{passive:true});tt();
+/* mục lục thu gọn trên điện thoại */
+document.querySelectorAll('.toc').forEach(function(t){var h=t.querySelector('b');if(!h)return;var c=t.querySelectorAll('li').length;
+ var btn=document.createElement('button');btn.type='button';btn.className='toc-t';btn.textContent=h.textContent+' ('+c+')';h.replaceWith(btn);
+ t.classList.add('toc-c');btn.setAttribute('aria-expanded','false');
+ btn.addEventListener('click',function(){var o=t.classList.toggle('toc-c');btn.setAttribute('aria-expanded',String(!o))});
+ t.addEventListener('click',function(e){if(e.target.closest('a'))t.classList.add('toc-c')});});
+/* video Shorts xem ngay trong bài */
+document.querySelectorAll('main a[href*="youtube.com/shorts/"]').forEach(function(a){
+ var m=a.href.match(/shorts\/([A-Za-z0-9_-]{6,})/);if(!m)return;var id=m[1],p=a.closest('p');if(!p||p.nextElementSibling&&p.nextElementSibling.classList.contains('yt'))return;
+ var v=document.createElement('button');v.type='button';v.className='yt';v.setAttribute('aria-label',L.play+': '+a.textContent);
+ v.style.backgroundImage='url(https://i.ytimg.com/vi/'+id+'/hqdefault.jpg)';
+ v.addEventListener('click',function(){var w=document.createElement('div');w.className='yt';var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0';f.title=a.textContent;
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.appendChild(f);v.replaceWith(w);});
+ p.after(v);});
+})();
+</script>
 </body></html>
