@@ -183,17 +183,17 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=11.9404&longitude=108.458
 /* tự cuộn chậm sau 15 giây không thao tác (chỉ trang chủ) */
 {
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let done=false;try{done=sessionStorage.getItem('lado-autoscroll')==='1'}catch(e){}
+let done=false;/* lado-autoscroll: mỗi lần tải trang chạy 1 lần */
 if(!reduce&&!done){
- let timer,raf,running=false,btn,last;
+ let timer,raf,running=false,btn,last,pos=0;
  const SPEED=40;/* px mỗi giây */
- function mark(){done=true;try{sessionStorage.setItem('lado-autoscroll','1')}catch(e){}}
+ function mark(){done=true;}
  function stop(){if(running){running=false;cancelAnimationFrame(raf);mark();if(btn)btn.remove();off();}}
  function step(t){if(!running)return;const dt=last?(t-last)/1000:0;last=t;
   const max=document.documentElement.scrollHeight-innerHeight;
-  if(scrollY>=max-1){stop();return;}
-  scrollTo(0,scrollY+SPEED*dt);raf=requestAnimationFrame(step);}
- function start(){if(done||running)return;running=true;last=0;
+  if(pos>=max-1){stop();return;}
+  pos+=SPEED*dt;scrollTo({top:pos,behavior:'instant'});raf=requestAnimationFrame(step);}
+ function start(){if(done||running)return;running=true;last=0;pos=scrollY;
   btn=document.createElement('button');btn.type='button';btn.className='as-stop';btn.textContent='Dừng tự cuộn';btn.addEventListener('click',stop);document.body.appendChild(btn);
   raf=requestAnimationFrame(step);}
  function user(){if(running){stop();return;}clearTimeout(timer);if(!done)timer=setTimeout(start,15000);}
