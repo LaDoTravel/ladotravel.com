@@ -1,0 +1,28 @@
+<!-- CSS -->
+<style>.as-stop{position:fixed;right:16px;bottom:16px;z-index:30;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:var(--pri);color:#fff;font:inherit;font-weight:700;box-shadow:0 6px 20px #0004;cursor:pointer}.as-stop:hover{background:#2c5642}
+</style>
+<script>
+/* tự cuộn chậm sau 15 giây không thao tác (chỉ trang chủ) */
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let done=false;try{done=sessionStorage.getItem('lado-autoscroll')==='1'}catch(e){}
+if(!reduce&&!done){
+ let timer,raf,running=false,btn,last;
+ const SPEED=40;/* px mỗi giây */
+ function mark(){done=true;try{sessionStorage.setItem('lado-autoscroll','1')}catch(e){}}
+ function stop(){if(running){running=false;cancelAnimationFrame(raf);mark();if(btn)btn.remove();off();}}
+ function step(t){if(!running)return;const dt=last?(t-last)/1000:0;last=t;
+  const max=document.documentElement.scrollHeight-innerHeight;
+  if(scrollY>=max-1){stop();return;}
+  scrollTo(0,scrollY+SPEED*dt);raf=requestAnimationFrame(step);}
+ function start(){if(done||running)return;running=true;last=0;
+  btn=document.createElement('button');btn.type='button';btn.className='as-stop';btn.textContent='Dừng tự cuộn';btn.addEventListener('click',stop);document.body.appendChild(btn);
+  raf=requestAnimationFrame(step);}
+ function user(){if(running){stop();return;}clearTimeout(timer);if(!done)timer=setTimeout(start,15000);}
+ const EV=['wheel','touchstart','mousedown','keydown','pointerdown'];
+ function off(){EV.forEach(e=>removeEventListener(e,user,true));clearTimeout(timer);}
+ EV.forEach(e=>addEventListener(e,user,{capture:true,passive:true}));
+ timer=setTimeout(start,15000);
+}
+}
+</script>

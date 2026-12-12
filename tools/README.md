@@ -17,3 +17,4 @@
 - `tools/build_hub.py`: tạo trang `/blog/` (Tất cả bài viết: tìm kiếm + lọc chủ đề/khu vực), `site/search.json`, xếp bài mới lên đầu mục #blog trang chủ. `builder.publish()` tự gọi.
 - `tools/ui_home.py`: ô tìm kiếm + chủ đề nhanh + ô thời tiết Đà Lạt (Open-Meteo, gọi từ trình duyệt) ở hero; trang chủ chỉ hiện 12 bài + nút "Xem tất cả"; nav tiếng Việt có "Tất cả bài" và "Tìm bài". Chạy lại an toàn.
 - `tools/build_weather.py`: trang /thoi-tiet-da-lat/ (hiện tại, 24 giờ, 14 ngày – Open-Meteo, gọi từ trình duyệt) + nút "Xem 24 giờ & 14 ngày tới" trong khung thời tiết trang chủ.
+- Trang chủ: tự cuộn chậm (40px/giây) sau 15 giây không thao tác; dừng khi khách cuộn/chạm/bấm/gõ hoặc bấm nút "Dừng tự cuộn"; mỗi phiên chạy 1 lần; tắt khi máy bật giảm chuyển động. Đoạn mã: tools/autoscroll_snippet.html

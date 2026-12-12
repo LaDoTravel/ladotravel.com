@@ -112,6 +112,8 @@ footer b{color:#fff;display:block;margin-bottom:6px}footer a{color:#c9d6cd;displ
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* ui-v3: phần đầu gọn */
+.as-stop{position:fixed;right:16px;bottom:16px;z-index:30;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:var(--pri);color:#fff;font:inherit;font-weight:700;box-shadow:0 6px 20px #0004;cursor:pointer}.as-stop:hover{background:#2c5642}
+
 .wx-more{flex-basis:100%;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--acc);color:#1d1a10;font-weight:700;font-size:14px;text-decoration:none;width:max-content}
 .wx-more:hover{background:#ffd166}
 .hero{min-height:0;align-items:center}
@@ -175,6 +177,31 @@ fetch('https://api.open-meteo.com/v1/forecast?latitude=11.9404&longitude=108.458
  box.insertAdjacentHTML('beforeend','<div class="days">'+days+'</div>');
  const more=box.querySelector('.wx-more');if(more)box.appendChild(more);box.appendChild(box.querySelector('small'));
 }).catch(()=>{box.querySelector('.now').innerHTML='<span>Đà Lạt mát quanh năm, khoảng 15–24°C.<br><a href="#mua" style="color:inherit">Xem mùa nào đẹp</a></span>';});
+}
+</script>
+<script>
+/* tự cuộn chậm sau 15 giây không thao tác (chỉ trang chủ) */
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let done=false;try{done=sessionStorage.getItem('lado-autoscroll')==='1'}catch(e){}
+if(!reduce&&!done){
+ let timer,raf,running=false,btn,last;
+ const SPEED=40;/* px mỗi giây */
+ function mark(){done=true;try{sessionStorage.setItem('lado-autoscroll','1')}catch(e){}}
+ function stop(){if(running){running=false;cancelAnimationFrame(raf);mark();if(btn)btn.remove();off();}}
+ function step(t){if(!running)return;const dt=last?(t-last)/1000:0;last=t;
+  const max=document.documentElement.scrollHeight-innerHeight;
+  if(scrollY>=max-1){stop();return;}
+  scrollTo(0,scrollY+SPEED*dt);raf=requestAnimationFrame(step);}
+ function start(){if(done||running)return;running=true;last=0;
+  btn=document.createElement('button');btn.type='button';btn.className='as-stop';btn.textContent='Dừng tự cuộn';btn.addEventListener('click',stop);document.body.appendChild(btn);
+  raf=requestAnimationFrame(step);}
+ function user(){if(running){stop();return;}clearTimeout(timer);if(!done)timer=setTimeout(start,15000);}
+ const EV=['wheel','touchstart','mousedown','keydown','pointerdown'];
+ function off(){EV.forEach(e=>removeEventListener(e,user,true));clearTimeout(timer);}
+ EV.forEach(e=>addEventListener(e,user,{capture:true,passive:true}));
+ timer=setTimeout(start,15000);
+}
 }
 </script>
 </body>
