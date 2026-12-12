@@ -285,7 +285,7 @@ if(main&&head){
   var links=[];toc.querySelectorAll('a').forEach(function(a){var c=a.cloneNode(true);side.appendChild(c);links.push(c)});document.body.appendChild(side);
   var secs=links.map(function(a){return document.getElementById(decodeURIComponent(a.hash.slice(1)))});
   function sp(){side.classList.toggle('on',toc.getBoundingClientRect().bottom<0);var cur=0;
-   secs.forEach(function(e,i){if(e&&e.getBoundingClientRect().top<140)cur=i});links.forEach(function(a,i){a.classList.toggle('act',i===cur)})}
+   secs.forEach(function(e,i){if(e&&e.getBoundingClientRect().top<220)cur=i});links.forEach(function(a,i){a.classList.toggle('act',i===cur)})}
   addEventListener('scroll',sp,{passive:true});sp();}
 }
 /* video Shorts xem ngay trong bài */
