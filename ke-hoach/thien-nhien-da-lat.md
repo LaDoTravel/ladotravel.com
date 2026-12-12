@@ -108,7 +108,7 @@ Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 8. [x] Cao Nguyên Hoa (rừng thông, gốc si) – Tà Nung – /blog/cao-nguyen-hoa-da-lat/ (đăng 12/12/2026)
 8b. [x] The Florest – Hoa Trong Rừng – Tà Nung – /blog/the-florest-hoa-trong-rung-da-lat/ (đăng 12/12/2026)
 9. [x] Hồ Xuân Hương – /blog/ho-xuan-huong-da-lat/ (đăng 12/12/2026)
-10. [ ] Thung lũng Tình Yêu – Đồi Mộng Mơ
+10. [x] Thung lũng Tình Yêu – Đồi Mộng Mơ – /blog/thung-lung-tinh-yeu-doi-mong-mo/ (đăng 12/12/2026)
 11. [ ] Đồi chè Long Đỉnh + Cầu Đất Farm + Bảo tàng Trà
 12. [ ] Hồ Than Thở – Delight Park
 Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
