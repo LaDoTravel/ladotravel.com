@@ -49,7 +49,7 @@ WX = ('<aside class="wx" aria-label="Thời tiết Đà Lạt" aria-live="polite
 WX_JS = r'''<script>
 {
 const box=document.querySelector('.wx');
-const I={sun:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#f2b632"/><g stroke="#f2b632" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>',
+const I={moon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="#f2d27a"/></svg>',sun:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#f2b632"/><g stroke="#f2b632" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>',
 part:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="4" fill="#f2b632"/><path d="M8 19h9a4 4 0 0 0 0-8 5 5 0 0 0-9.6 1.5A3.3 3.3 0 0 0 8 19z" fill="#e8eef0"/></svg>',
 cloud:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19h10a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 7 19z" fill="#e8eef0"/></svg>',
 fog:'<svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="#e8eef0" stroke-width="2" stroke-linecap="round"><path d="M4 9h16M3 13h18M5 17h14"/></g></svg>',
@@ -58,9 +58,9 @@ storm:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14h10a4 4 0 0 0 0
 function wc(c){if(c===0)return['Trời quang','sun'];if(c<=2)return['Ít mây','part'];if(c===3)return['Nhiều mây','cloud'];if(c<=48)return['Sương mù','fog'];
  if(c<=67||(c>=80&&c<=82))return['Có mưa','rain'];if(c<=77||c===85||c===86)return['Mưa tuyết','cloud'];return['Mưa dông','storm'];}
 const D=['CN','T2','T3','T4','T5','T6','T7'];
-fetch('https://api.open-meteo.com/v1/forecast?latitude=11.9404&longitude=108.4583&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FHo_Chi_Minh&forecast_days=4')
+fetch('https://api.open-meteo.com/v1/forecast?latitude=11.9404&longitude=108.4583&current=is_day,temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FHo_Chi_Minh&forecast_days=4')
 .then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
- const c=j.current,w=wc(c.weather_code);
+ const c=j.current,w=wc(c.weather_code);if(!c.is_day&&(w[1]==='sun'||w[1]==='part'))w[1]='moon';
  let days='';for(let k=1;k<4;k++){const d=new Date(j.daily.time[k]+'T00:00:00'),x=wc(j.daily.weather_code[k]);
   days+='<div><b>'+D[d.getDay()]+'</b>'+I[x[1]]+Math.round(j.daily.temperature_2m_min[k])+'–'+Math.round(j.daily.temperature_2m_max[k])+'°</div>';}
  box.querySelector('.now').innerHTML=I[w[1]]+'<b>'+Math.round(c.temperature_2m)+'°C</b><span>Đà Lạt lúc này<br>'+w[0]+' · ẩm '+c.relative_humidity_2m+'% · gió '+Math.round(c.wind_speed_10m)+' km/h</span>';
