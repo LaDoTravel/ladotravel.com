@@ -200,7 +200,7 @@ QUY TẮC SEO CHO MỤC NÀY (bắt buộc):
 1. MỖI BÀI = MỘT Ý ĐỊNH TÌM KIẾM. Từ khóa chính nằm trong slug, title (đầu câu + "2026"), H1, câu đầu đoạn mở và ít nhất 1 tiêu đề H2. Không viết 2 bài cùng nhắm một từ khóa (nếu trùng thì bổ sung vào bài có sẵn).
 2. Hỏi đáp (FAQ) lấy đúng các câu người ta gõ (danh sách "Từ khóa phụ" bên dưới, lấy từ gợi ý tìm kiếm Google 12/12/2026).
 3. Liên kết cụm: bài con có dòng "🧭 Thuộc cụm …" trỏ về bài TRỤ ngay đầu bài + bài trụ trong READ; bài trụ có link xuống mọi bài con (sửa bảng/mục liên quan trong tools/gen_thuexe_tru.py rồi chạy lại không kèm 'publish'). Mỗi bài con link ngang 2–3 bài cùng cụm.
-4. Thẻ trang chủ đổi nhãn "Thuê xe &amp; tour"; thêm vào tab id="thue-xe" trên trang chủ; thêm thẻ vào trang tổng /blog/dich-vu-da-lat/ (tools/gen_dichvu_hub.py, đúng mục thuê xe / thuê đồ / tour / đi lại, chạy lại không kèm publish). Menu "Thuê xe & đồ" trên mọi trang trỏ tới trang tổng này.
+4. Thẻ trang chủ đổi nhãn "Thuê xe &amp; tour"; thêm vào tab id="thue-xe" trên trang chủ; thêm thẻ vào trang tổng /blog/dich-vu-da-lat/ (tools/gen_dichvu_hub.py, đúng mục thuê xe / thuê đồ / tour / đi lại, chạy lại không kèm publish). Menu "Thuê xe & dịch vụ" trên mọi trang trỏ tới trang tổng này.
 5. Cuối mỗi tháng: cập nhật giá + danh bạ, đổi ngày cập nhật (Google ưu tiên bài mới với từ khóa có năm).
 6. Sau khi xong các bài tiếng Việt chính, dịch sang tiếng Anh/Hàn (khách nước ngoài gõ "dalat motorbike rental", "dalat motorbike rental price", "private car tour").
 
