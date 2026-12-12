@@ -1,0 +1,17 @@
+{
+  "name": "LaDo Travel – 달랏·람동 여행 가이드",
+  "short_name": "LaDo Travel",
+  "description": "베트남 달랏·람동 여행 가이드. 한 번 본 글은 신호가 없어도 다시 읽을 수 있습니다.",
+  "lang": "ko",
+  "start_url": "/ko/?app=1",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1d3a2c",
+  "theme_color": "#1d3a2c",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [{"name": "전체 여행 글", "url": "/ko/blog/?app=1", "icons": [{"src": "/icon-192.png", "sizes": "192x192"}]}]
+}

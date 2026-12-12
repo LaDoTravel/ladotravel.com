@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đang mất sóng | LaDo Travel</title><meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d3a2c"><link rel="icon" href="/icon-192.png">
+<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f7f5fb;color:#1f2a24;line-height:1.6}
+header{background:#1d3a2c;color:#fff;padding:22px 18px}header b{color:#f2b632;font-size:22px}main{max-width:720px;margin:0 auto;padding:20px 18px 48px}
+h1{font-size:24px;margin:.2em 0}ul{padding:0;list-style:none}li a{display:block;padding:12px 14px;margin:8px 0;background:#fff;border:1px solid #e4e0ea;border-radius:12px;color:inherit;text-decoration:none;font-weight:600}
+.m{color:#6b7a70;font-size:15px}button{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#f2b632;font:inherit;font-weight:700;cursor:pointer}</style></head>
+<body><header><b>ladotravel</b></header><main>
+<h1>Bạn đang mất sóng 📶</h1>
+<p>Trang này chưa được lưu trên máy. Các bài bạn đã mở trước đó vẫn đọc được bên dưới.<br><span class="m">You're offline. Pages you opened before are listed below. · 오프라인입니다. 전에 본 글은 아래에서 읽을 수 있습니다.</span></p>
+<p><button onclick="location.reload()">Thử lại / Retry</button></p>
+<ul id="list"></ul>
+</main>
+<script>
+caches.open('lado-pages-v1').then(c=>c.keys()).then(ks=>Promise.all(ks.reverse().map(k=>caches.match(k).then(r=>r.text()).then(t=>{const m=t.match(/<title>([^<]*)<\/title>/);return {u:k.url,t:m?m[1].replace(/ \| LaDo.*$/,''):k.url}})))).then(items=>{
+ const ul=document.getElementById('list');items.forEach(i=>{const li=document.createElement('li'),a=document.createElement('a');a.href=i.u;a.textContent=i.t;li.appendChild(a);ul.appendChild(li)});
+ if(!items.length)ul.innerHTML='<li class="m">Chưa có bài nào được lưu.</li>';}).catch(()=>{});
+</script></body></html>

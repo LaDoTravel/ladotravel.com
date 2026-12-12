@@ -18,9 +18,9 @@ FOOT = {
 }
 
 LABEL = {
-    'vi': dict(top='Lên đầu trang', play='Phát video', share='Chia sẻ bài', copied='Đã chép link'),
-    'en': dict(top='Back to top', play='Play video', share='Share', copied='Link copied'),
-    'ko': dict(top='맨 위로', play='동영상 재생', share='공유하기', copied='링크 복사됨'),
+    'vi': dict(top='Lên đầu trang', play='Phát video', share='Chia sẻ bài', copied='Đã chép link', install='📲 Cài LaDo Travel lên điện thoại'),
+    'en': dict(top='Back to top', play='Play video', share='Share', copied='Link copied', install='📲 Install LaDo Travel on your phone'),
+    'ko': dict(top='맨 위로', play='동영상 재생', share='공유하기', copied='링크 복사됨', install='📲 LaDo Travel 앱 설치'),
 }
 
 CSS = '''<style>/* ux-v1 */
@@ -39,6 +39,7 @@ footer .soc{display:inline-flex;flex-wrap:wrap;gap:2px 0;font-size:0}
 footer .soc a{font-size:15px;white-space:nowrap;margin-right:16px}
 @media (min-width:900px){footer .wrap{grid-template-columns:1.7fr 1fr 1fr}}
 @media (max-width:480px){footer .soc a{font-size:14px;margin-right:12px}}
+footer .inst{display:block;margin-top:12px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #f2b63288;background:#f2b63222;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 /* trang chi tiết */
 .rprog{position:fixed;left:0;top:0;height:3px;width:0;background:#f2b632;z-index:40;pointer-events:none}
 .ahead{padding:clamp(16px,2vw,26px) max(5vw,16px) clamp(18px,2.2vw,28px)}
@@ -83,6 +84,11 @@ table.tcards td:first-child::before{content:none}
 JS = '''<script>/* ux-v1 */
 (function(){
 var L=__L__;
+/* app: đọc lại khi mất sóng */
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
+var dp;addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();dp=ev;var f=document.querySelector('footer .wrap>div');if(!f||document.querySelector('.inst'))return;
+ var ib=document.createElement('button');ib.type='button';ib.className='inst';ib.textContent=L.install;
+ ib.addEventListener('click',function(){if(!dp)return;dp.prompt();dp.userChoice.finally(function(){dp=null;ib.remove()})});f.appendChild(ib);});
 /* menu tự ẩn trên điện thoại */
 var nav=document.querySelector('nav'),lastY=scrollY;
 addEventListener('scroll',function(){var y=scrollY;if(!nav)return;
@@ -155,10 +161,15 @@ def run():
             if lg in FOOT:
                 s = s.replace(*FOOT[lg])
             s = re.sub(r'<style>/\* ux-v1 \*/.*?</style>\n?', '', s, flags=re.S)
+            s = re.sub(r'<!-- pwa -->.*?<!-- /pwa -->\n?', '', s, flags=re.S)
+            s = s.replace('<link rel="apple-touch-icon" href="/logo.png">', '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
+            if '</head>' in s and '<nav' in s and not p.endswith('offline.html'):
+                mf = {'vi': '/manifest.webmanifest', 'en': '/en/manifest.webmanifest', 'ko': '/ko/manifest.webmanifest'}[lg]
+                s = s.replace('</head>', '<!-- pwa --><link rel="manifest" href="%s"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LaDo Travel"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><!-- /pwa -->\n</head>' % mf, 1)
             s = re.sub(r'<script>/\* ux-v1 \*/.*?</script>\n?', '', s, flags=re.S)
             if '</body>' in s and '<nav' in s:
                 lab = LABEL[lg]
-                js = JS.replace('__L__', '{top:"%s",play:"%s",share:"%s",copied:"%s"}' % (lab['top'], lab['play'], lab['share'], lab['copied']))
+                js = JS.replace('__L__', '{top:"%s",play:"%s",share:"%s",copied:"%s",install:"%s"}' % (lab['top'], lab['play'], lab['share'], lab['copied'], lab['install']))
                 s = s.replace('</head>', CSS + '\n</head>', 1).replace('</body>', js + '\n</body>', 1)
             if s != o:
                 open(p, 'w', encoding='utf-8').write(s)
