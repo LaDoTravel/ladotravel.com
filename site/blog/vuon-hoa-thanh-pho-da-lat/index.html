@@ -115,7 +115,13 @@ nav{transition:transform .25s ease}
 @media (min-width:761px){.toc .toc-t{all:unset;font-weight:800}.toc .toc-t::after{content:none}}
 /* trang chi tiết */
 .rprog{position:fixed;left:0;top:0;height:3px;width:0;background:#f2b632;z-index:40;pointer-events:none}
-.share{margin-top:12px;display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.ahead{padding:clamp(16px,2vw,26px) max(5vw,16px) clamp(18px,2.2vw,28px)}
+.ahead .crumb{font-size:14px}
+.ahead h1{font-size:clamp(26px,2.9vw,36px);line-height:1.2;margin:.25em 0 .35em}
+.ahead .lede{font-size:17px;line-height:1.6}
+.ahead .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}
+.prose{padding-top:22px}
+.share{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .share:hover{background:#ffffff26}
 .share svg{width:16px;height:16px}
 ul.rnext{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
@@ -251,7 +257,7 @@ if(main&&head){
   sh.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0],t=document.title;
    if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});
    else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){sh.lastChild.textContent=L.copied;setTimeout(function(){sh.lastChild.textContent=L.share},2000)});});
-  meta.after(sh);}
+  meta.innerHTML='<span>'+meta.innerHTML+'</span>';meta.appendChild(sh);}
  main.querySelectorAll('table').forEach(function(tb){var th=[].map.call(tb.querySelectorAll('thead th'),function(x){return x.textContent.trim()});if(!th.length)return;
   tb.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(td,i){if(th[i])td.setAttribute('data-label',th[i])})});tb.classList.add('tcards');});
  main.querySelectorAll('h2').forEach(function(h){var u=h.nextElementSibling;if(u&&u.tagName==='UL'&&!u.classList.contains('src')&&u.querySelectorAll('a').length===u.children.length&&/Đọc thêm|Read next|함께 읽기/.test(h.textContent))u.classList.add('rnext')});
