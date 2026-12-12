@@ -110,7 +110,7 @@ Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 9. [x] Hồ Xuân Hương – /blog/ho-xuan-huong-da-lat/ (đăng 12/12/2026)
 10. [x] Thung lũng Tình Yêu – Đồi Mộng Mơ – /blog/thung-lung-tinh-yeu-doi-mong-mo/ (đăng 12/12/2026)
 11. [ ] Đồi chè Long Đỉnh + Cầu Đất Farm + Bảo tàng Trà
-12. [ ] Hồ Than Thở – Delight Park
+12. [-] Hồ Than Thở – Delight Park – KHÔNG phải điểm thiên nhiên (công viên ánh sáng, vé, show); đã soạn sẵn bài (scripts/gen_thantho.py), CHƯA đăng, để nhóm "khu vui chơi" sau
 Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 13. [ ] Làng hoa Vạn Thành
 14. [ ] Vườn hoa thành phố Đà Lạt
