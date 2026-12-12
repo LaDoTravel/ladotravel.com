@@ -45,7 +45,7 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 19 | Thác Datanla [x] | Xuân Hương | thác | 4 | M |
 | 20 | Thác Prenn [x] | Xuân Hương | thác | 4 | M |
 | 21 | Đồi Robin – cáp treo – Thiền viện Trúc Lâm [x] | Xuân Hương | đồi, cáp treo | 4 | M |
-| 22 | Khu du lịch La Phong (rừng phong) | Xuân Hương | rừng phong, vườn | 3 | M |
+| 22 | Khu du lịch Lá Phong (vườn phong) [x] | Xuân Hương | rừng phong, vườn | 3 | M |
 | 23 | Đường hầm điêu khắc – đất sét | Xuân Hương | công trình đất | 1 | M |
 | 24 | Vườn hoa Minh Tâm | Xuân Hương? | vườn hoa | 3 | ? |
 | 25 | Hồ Xuân Hương | Xuân Hương/Lâm Viên | hồ (miễn phí) | 4 | M |
@@ -116,7 +116,7 @@ Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 14. [x] Vườn hoa thành phố Đà Lạt – /blog/vuon-hoa-thanh-pho-da-lat/ (đăng 12/12/2026; phường Lâm Viên; vé 100k/50k, 6:30–18:00 theo trang chính thức; sửa giá cũ 40k trong bài hồ Xuân Hương)
 15. [x] Vườn cẩm tú cầu Trại Mát (Xuân Thọ cũ, nay phường Xuân Trường – Đà Lạt) – /blog/vuon-cam-tu-cau-trai-mat-da-lat/ (đăng 12/12/2026; vé 15–20k theo trang du lịch 2025, ghi tham khảo; The Florest đã có bài riêng)
 16. [x] Vườn dâu tây Đà Lạt (bài tổng hợp) – đã có bài từ trước /blog/vuon-dau-tay-da-lat/ (ghi nhận 12/12/2026)
-17. [ ] Khu du lịch La Phong (rừng phong)
+17. [x] Khu du lịch Lá Phong (vườn phong) – /blog/khu-du-lich-la-phong-da-lat/ (đăng 12/12/2026; 45 Đặng Thái Thân, phường Xuân Hương; vé nguồn 2026 mâu thuẫn 50–80k → ghi khoảng tham khảo; TN 3)
 Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
 Lạc Tiên Giới, Happy Hill, Đồi Vô Ảnh, Langbiang Land, Zoodoo, Puppy Farm, Quế Garden, Đường hầm điêu khắc,
 Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bài khác.
