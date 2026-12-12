@@ -101,7 +101,7 @@ Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
 2. [x] Vườn quốc gia Bidoup – Núi Bà (rừng nguyên sinh, khu dự trữ sinh quyển) – /blog/vuon-quoc-gia-bidoup-nui-ba/
 3. [x] Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn) – /blog/ho-tuyen-lam-da-lat/ (đăng 12/12/2026)
 4. [x] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang) – /blog/lang-cu-lan-da-lat/ (đăng 12/12/2026)
-5. [ ] Đèo Tà Nung (dã quỳ, săn mây, rừng thông; nhắc Bon Tơr Nun, Làng K'Ho Cil, Mê Linh) – xã Tà Nung cũ, nay phường Cam Ly – Đà Lạt
+5. [x] Đèo Tà Nung (dã quỳ, săn mây, rừng thông; nhắc Bon Tơr Nun, Làng K'Ho Cil, Mê Linh) – /blog/deo-ta-nung-da-lat/ (đăng 12/12/2026) – xã Tà Nung cũ, nay phường Cam Ly – Đà Lạt
 6. [ ] Các điểm săn mây Đà Lạt (bài tổng hợp)
 Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 7. [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/ (đăng 11/12/2026, trước mùa hoa) + bản KO /ko/blog/mong-dao-nguyen-da-lat/ + bản EN /en/blog/mong-dao-nguyen-da-lat/
