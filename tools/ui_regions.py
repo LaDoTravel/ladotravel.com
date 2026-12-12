@@ -126,8 +126,8 @@ const rl=document.querySelector('.rtabs'),sl=document.querySelector('.stabs');if
 const pickR=wire(rl),pickS=wire(sl);
 function go(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return;
  const st=document.getElementById('st-'+h);
- if(st){pickR(document.getElementById('rt-da-lat'));pickS(st);document.getElementById('cac-vung').scrollIntoView();}}
-addEventListener('hashchange',go);go();
+ if(st){pickR(document.getElementById('rt-da-lat'));pickS(st);const sc=()=>document.getElementById('cac-vung').scrollIntoView();sc();setTimeout(sc,60);setTimeout(sc,400);}}
+addEventListener('hashchange',go);go();addEventListener('load',()=>{if(location.hash)go()});
 })();
 </script>
 '''
