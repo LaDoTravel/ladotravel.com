@@ -113,7 +113,7 @@ Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 12. [-] Hồ Than Thở – Delight Park – KHÔNG phải điểm thiên nhiên (công viên ánh sáng, vé, show); đã soạn sẵn bài (scripts/gen_thantho.py), CHƯA đăng, để nhóm "khu vui chơi" sau
 Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 13. [x] Làng hoa Vạn Thành – /blog/lang-hoa-van-thanh-da-lat/ (đăng 12/12/2026; phường Cam Ly; vé chỉ ở vài vườn đón khách, nguồn mâu thuẫn → không ghi giá chắc)
-14. [ ] Vườn hoa thành phố Đà Lạt
+14. [x] Vườn hoa thành phố Đà Lạt – /blog/vuon-hoa-thanh-pho-da-lat/ (đăng 12/12/2026; phường Lâm Viên; vé 100k/50k, 6:30–18:00 theo trang chính thức; sửa giá cũ 40k trong bài hồ Xuân Hương)
 15. [ ] The Florest + vườn cẩm tú cầu (Trại Mát, Xuân Thọ)
 16. [ ] Vườn dâu tây Đà Lạt (bài tổng hợp)
 17. [ ] Khu du lịch La Phong (rừng phong)
