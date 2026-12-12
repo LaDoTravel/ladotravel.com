@@ -116,6 +116,11 @@ nav{transition:transform .25s ease}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media (max-width:760px){.toc.toc-c ol{display:none}.toc .toc-t{all:unset;display:flex;justify-content:space-between;align-items:center;width:100%;font-weight:800;cursor:pointer;min-height:28px}.toc .toc-t::after{content:"▾";font-size:14px;transition:transform .2s}.toc:not(.toc-c) .toc-t::after{transform:rotate(180deg)}.toc:not(.toc-c) ol{margin-top:10px}}
 @media (min-width:761px){.toc .toc-t{all:unset;font-weight:800}.toc .toc-t::after{content:none}}
+/* chân trang: mạng xã hội 1 dòng */
+footer .soc{display:inline-flex;flex-wrap:wrap;gap:2px 0;font-size:0}
+footer .soc a{font-size:15px;white-space:nowrap;margin-right:16px}
+@media (min-width:900px){footer .wrap{grid-template-columns:1.7fr 1fr 1fr}}
+@media (max-width:480px){footer .soc a{font-size:14px;margin-right:12px}}
 /* trang chi tiết */
 .rprog{position:fixed;left:0;top:0;height:3px;width:0;background:#f2b632;z-index:40;pointer-events:none}
 .ahead{padding:clamp(16px,2vw,26px) max(5vw,16px) clamp(18px,2.2vw,28px)}
