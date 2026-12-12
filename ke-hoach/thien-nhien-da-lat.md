@@ -211,7 +211,7 @@ CỤM A – THUÊ XE (trụ: thue-xe-da-lat)
 - [x] thue-xe-may-da-lat – "thuê xe máy đà lạt" (phụ: giá rẻ, uy tín, giá, 24h, có cần bằng lái không) (12/12/2026)
 - [x] thue-xe-o-to-da-lat – "thuê ô tô đà lạt" / "thuê xe ô tô đà lạt" (phụ: giá rẻ, tour, 7 chỗ có tài xế) (12/12/2026)
 - [x] thue-xe-tu-lai-da-lat – "thuê xe tự lái đà lạt" / "thuê ô tô đà lạt tự lái" (phụ: giá, giấy tờ, đặt cọc, Tết, ô tô điện, lái đèo) (12/12/2026) – đã rút gọn phần thủ tục tự lái trong thue-xe-o-to-da-lat thành tóm tắt + link
-- [ ] thue-xe-dien-da-lat – "thuê ô tô điện đà lạt": VinFast VF3…, sạc ở đâu, giá, xe máy điện
+- [x] thue-xe-dien-da-lat – "thuê ô tô điện đà lạt" / "thuê xe điện đà lạt" (phụ: giá VF3, trạm sạc, giá sạc, giấy tờ, xe máy điện, đi Langbiang) (13/12/2026)
 - [ ] thue-xe-khong-can-bang-lai-da-lat – "thuê xe đà lạt không cần bằng lái": xe 50cc, Cub 50, xe đạp, xe điện, mức phạt, lựa chọn thay thế
 - [ ] thue-xe-dap-da-lat – "thuê xe đạp đà lạt": cung đường quanh hồ Xuân Hương, giá, nơi thuê, tour xe đạp
 - [ ] xe-jeep-da-lat – "xe jeep đà lạt" / "thuê xe jeep đà lạt": Langbiang, đồi săn mây, Cù Lần – giá theo tuyến

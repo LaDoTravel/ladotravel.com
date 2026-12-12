@@ -18,6 +18,7 @@ BODY = '''
 <div><h3><a href="../thue-xe-may-da-lat/index.html">Thuê xe máy</a></h3><p>Xe số khoảng 80.000–110.000 đ/ngày, xe ga khoảng 100.000–150.000 đ/ngày; 14 nơi thuê xe máy, xe đạp.</p></div>
 <div><h3><a href="../thue-xe-o-to-da-lat/index.html">Thuê ô tô tự lái, có tài xế</a></h3><p>Tự lái 4 chỗ khoảng 600.000–900.000 đ/ngày; xe 7 chỗ có tài xế khoảng 1,2 triệu/ngày; đưa đón sân bay.</p></div>
 <div><h3><a href="../thue-xe-tu-lai-da-lat/index.html">Thuê xe tự lái</a></h3><p>Giá từng dòng xe: Morning khoảng 600.000 đ/ngày, Vios, Innova khoảng 800.000 đ, Fortuner khoảng 1 triệu; giấy tờ, cọc, bảo hiểm, lái đèo.</p></div>
+<div><h3><a href="../thue-xe-dien-da-lat/index.html">Thuê xe điện (ô tô điện VF3…)</a></h3><p>VF3 khoảng 500.000–650.000 đ/ngày, VF5, VF8; pin khi leo dốc, trạm sạc nhanh, giá sạc, xe máy điện.</p></div>
 </div>
 <h2 id="t2">Thuê đồ, máy ảnh chụp check-in</h2>
 <div class="go">
