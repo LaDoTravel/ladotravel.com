@@ -25,7 +25,7 @@ def esc(x):
 
 
 def nav_links(lang, prefix):
-    return ''.join('<a href="%s%s/index.html%s">%s</a>' % (prefix, lang, h, t) for h, t in NAV[lang])
+    return ''.join(('<a href="%s%s/blog/index.html">%s</a>' % (prefix, lang, t)) if h == '#blog' else ('<a href="%s%s/index.html%s">%s</a>' % (prefix, lang, h, t)) for h, t in NAV[lang])
 
 
 def fix_nav_all(lang):
@@ -156,4 +156,6 @@ def make(lang, slug, date, title, h1, desc, lede, toc, body, faq, readmore, sour
         h = re.sub(r'(class="btn showall">)[^<]*', lambda mm: mm.group(1) + ({'en': 'Show all %d articles', 'ko': '여행 글 %d개 모두 보기'}[lang] % n), h, count=1)
         open(hp, 'w', encoding='utf-8').write(h)
     link_langs(slug)
+    import build_hub_lang
+    build_hub_lang.build(lang)
     print('ok', lang, slug)
