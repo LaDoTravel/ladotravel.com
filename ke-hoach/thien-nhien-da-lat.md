@@ -90,7 +90,7 @@ Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
 1. [x] Khu du lịch Thung Lũng Vàng + hồ Suối Vàng (rừng thông, hồ, cỏ hồng) – /blog/thung-lung-vang-ho-suoi-vang/
 2. [x] Vườn quốc gia Bidoup – Núi Bà (rừng nguyên sinh, khu dự trữ sinh quyển) – /blog/vuon-quoc-gia-bidoup-nui-ba/
 3. [x] Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn) – /blog/ho-tuyen-lam-da-lat/ (đăng 12/12/2026)
-4. [ ] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang)
+4. [x] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang) – /blog/lang-cu-lan-da-lat/ (đăng 12/12/2026)
 5. [ ] Thác Bảo Đại (Tà Nung)
 6. [ ] Các điểm săn mây Đà Lạt (bài tổng hợp)
 Nhóm 2 – thiên nhiên kết hợp cảnh quan:
