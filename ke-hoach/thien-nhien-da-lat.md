@@ -126,7 +126,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 ### Gần Đà Lạt (Đức Trọng, Đơn Dương, Lâm Hà, Tà Hine)
 - [x] Thác Pongour (bài riêng) – /blog/thac-pongour/ (đăng 12/12/2026; xã Tân Hội theo báo Lâm Đồng 3/2026, Tân Thành cũ; vé 20k tham khảo; giờ nguồn lệch 7–17/8–18; sửa "Ninh Gia" trong bài thác Đà Lạt)
 - [-] Thác Liên Khương – bỏ: Lâm Đồng đã chấm dứt hoạt động dự án khu du lịch thác Liên Khương (tin CafeLand), không còn là điểm du lịch hoạt động (kiểm tra 12/12/2026)
-- [ ] Thác Bảo Đại – Jráiblian (xã Tà Hine, Đức Trọng cũ; di tích thắng cảnh quốc gia năm 2000; cách Đà Lạt khoảng 60–70 km)
+- [-] Thác Bảo Đại – Jráiblian (xã Tà Hine) – bỏ (kiểm tra 13/12/2026): khu du lịch bỏ hoang từ khoảng 2022, cổng chính đóng, không người quản lý, không biện pháp an toàn (localvietnam.com cập nhật 5/2026; Đại Đoàn Kết 11/2025: cây cỏ mọc um tùm) → không phải điểm đang hoạt động; viết lại nếu có đơn vị mở lại
 - [ ] Samten Hills – Đồi Thiền (Google ghi Đơn Dương)
 
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
@@ -134,7 +134,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 23. [x] Khu du lịch sinh thái rừng Madagui – /blog/khu-du-lich-rung-madagui/ (đăng 12/12/2026; xã Đạ Huoai theo web chính thức; TN 4)
 24. [x] Khu du lịch thác Bobla (Di Linh) – /blog/thac-bobla-di-linh/ (đăng 12/12/2026; xã Di Linh, Liên Đầm cũ; vé 220k gồm xe điện theo nguồn 11/2025 + 2026; giờ mở cửa nguồn mâu thuẫn → không ghi)
 25. [ ] Khu du lịch thác Ba Giọt (Bảo Lộc)
-26. [ ] Đồi chè Tâm Châu (Bảo Lộc)
+26. [x] Đồi chè Tâm Châu (Bảo Lộc) – /blog/doi-che-tam-chau-bao-loc/ (đăng 13/12/2026; Phường 2 Bảo Lộc theo web Tâm Châu Farm, Lộc Tân cũ; vào đồi miễn phí theo bài 2024–2025; giá dịch vụ theo bảng Tết 2025, ghi tham khảo; TN 3)
 27. [ ] Vườn quốc gia Cát Tiên
 
 ## E. Vùng Bình Thuận cũ (nay thuộc Lâm Đồng)
