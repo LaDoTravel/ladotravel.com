@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from builder import build, publish, check_links
+from danhba_dalat import table, XE_MAY, XE_DAP, O_TO, TOUR, THUE_DO, MAY_ANH
 SLUG = 'thue-xe-o-to-da-lat'; DATE = '2026-12-12'
 H1 = 'Thuê ô tô Đà Lạt 2026 – xe tự lái và xe có tài xế: giá theo ngày, đưa đón sân bay, đi Nha Trang, Mũi Né'
 TITLE = 'Thuê xe ô tô Đà Lạt 2026: tự lái, có tài xế, giá theo ngày | LaDo'
@@ -9,9 +10,9 @@ LEDE = ('Đi Đà Lạt theo gia đình hay nhóm, ô tô là lựa chọn tho�
         'Bạn có thể <strong>thuê xe tự lái</strong> (4 chỗ khoảng 600.000–900.000 đồng/ngày) hoặc <strong>thuê xe kèm tài xế</strong> '
         '(xe 7 chỗ đi city tour khoảng 1,2 triệu đồng/ngày) – bài này so sánh hai cách, kèm giá đưa đón sân bay và đi tỉnh.')
 TOC = [('t1','Tự lái hay có tài xế?'),('t2','Giá thuê xe tự lái'),('t3','Giá thuê xe có tài xế'),('t4','Phụ phí hay gặp'),
-       ('t5','Thủ tục thuê xe tự lái'),('t6','Kinh nghiệm lái ô tô ở Đà Lạt'),('t7','Gợi ý lịch trình theo xe'),('hoi-dap','Hỏi đáp')]
+       ('t5','Thủ tục thuê xe tự lái'),('t6','Kinh nghiệm lái ô tô ở Đà Lạt'),('t7','Gợi ý lịch trình theo xe'),('t8','Danh sách đơn vị cho thuê ô tô'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Tự lái hay có tài xế?</h2>
+<h2 id="t1">Tự lái hay có tài xế?</h2><p class="tip">📞 Cần liên hệ ngay? Xem <a href="#t8">danh sách đơn vị cho thuê ô tô kèm số điện thoại, Zalo</a>.</p>
 <div class="tblwrap"><table><thead><tr><th></th><th>Xe tự lái</th><th>Xe có tài xế</th></tr></thead><tbody>
 <tr><td>Hợp với</td><td>Người có bằng lái ô tô, quen lái đèo dốc</td><td>Gia đình, nhóm đông, người không có bằng hoặc ngại lái</td></tr>
 <tr><td>Giá</td><td>Rẻ hơn, chưa gồm xăng, gửi xe</td><td>Cao hơn, thường đã gồm tài xế, xăng trong lịch trình</td></tr>
@@ -64,7 +65,8 @@ BODY = '''
 <li><strong>Ngày 2 – phía đông:</strong> <a href="../doi-che-cau-dat/index.html">đồi chè Cầu Đất</a> buổi sáng, <a href="../ga-da-lat/index.html">ga Đà Lạt</a> và tàu Trại Mát, làng hoa.</li>
 <li><strong>Ngày 3 – phía bắc:</strong> <a href="../nui-langbiang-da-lat/index.html">núi Langbiang</a>, làng Cù Lần, trên đường về ghé vườn dâu.</li></ul>
 <p>Xem lịch trình chi tiết trong <a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">lịch trình Đà Lạt 3 ngày 2 đêm</a>. Đi 1–2 người thì <a href="../thue-xe-may-da-lat/index.html">thuê xe máy</a> rẻ hơn nhiều.</p>
-<p class="tip">🚗 Cần LaDo Travel giới thiệu nhà xe có tài xế hoặc xe tự lái uy tín? Nhắn cho <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">Fanpage LaDo Travel</a>.</p>
+<h2 id="t8">Danh sách đơn vị cho thuê ô tô</h2>
+''' + '<p>Liên hệ trực tiếp để hỏi loại xe, giá trọn gói và phụ phí.</p>' + table(O_TO) + '''
 '''
 FAQ = [
  ('Thuê xe tự lái ở Đà Lạt giá bao nhiêu?','Theo các trang cho thuê xe cập nhật năm 2026, xe 4 chỗ khoảng 600.000–900.000 đồng/ngày, xe 7 chỗ khoảng 800.000–1.200.000 đồng/ngày, chưa gồm xăng và phí gửi xe. Lễ, Tết giá cao hơn.'),
@@ -81,5 +83,5 @@ SRC = [('LocalVietnam – Thuê xe có tài xế Đà Lạt: giá và lựa ch�
        ('MoMo – Mức phạt không có giấy phép lái xe theo Nghị định 168/2024','https://www.momo.vn/phat-nguoi/blog/loi-khong-giay-phep-lai-xe-muc-phat-va-cach-momo-giup-ban-giai-quyet-77'),
        ('Vietcetera – Người nước ngoài và giấy phép lái xe quốc tế 1968','https://vietcetera.com/en/why-many-foreigners-ride-illegally-in-vietnam-without-realizing-it')]
 build(SLUG, DATE, TITLE, H1, DESC, LEDE, TOC, BODY, FAQ, READ, SRC, None)
-publish(SLUG, DATE, H1, 'Xe tự lái 4–7 chỗ và xe có tài xế: giá theo ngày 2026, đưa đón sân bay Liên Khương, đi Nha Trang, Mũi Né, phụ phí và thủ tục.',
+if 'publish' in sys.argv: publish(SLUG, DATE, H1, 'Xe tự lái 4–7 chỗ và xe có tài xế: giá theo ngày 2026, đưa đón sân bay Liên Khương, đi Nha Trang, Mũi Né, phụ phí và thủ tục.',
         link_from=['di-da-lat-bang-gi','lich-trinh-da-lat-mui-ne-5-ngay','o-dau-khi-di-da-lat'])

@@ -191,13 +191,13 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - Ưu tiên tiếp (khách nước ngoài hay tìm): cap-treo-da-lat-thien-vien-truc-lam, dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
 
 ## DỊCH VỤ: thuê xe, tour, thuê đồ (mảng giới thiệu khách lấy hoa hồng – thêm 12/12/2026)
-Vòng viết bài tiếng Việt (giờ lẻ): cứ sau 2 bài thiên nhiên thì viết 1 bài trong mục này. Thẻ trang chủ đổi nhãn thành "Thuê xe &amp; tour" (nhóm lọc dich-vu ở /blog/), thêm link vào tab "Thuê xe & tour" (id thue-xe) trên trang chủ. Cuối bài có dòng tip mời nhắn Fanpage để LaDo giới thiệu đơn vị. KHÔNG nêu tên cửa hàng cụ thể khi chưa kiểm chứng/hợp tác; giá ghi khoảng + nguồn.
+Vòng viết bài tiếng Việt (giờ lẻ): cứ sau 2 bài thiên nhiên thì viết 1 bài trong mục này. Thẻ trang chủ đổi nhãn thành "Thuê xe &amp; tour" (nhóm lọc dich-vu ở /blog/), thêm link vào tab "Thuê xe & tour" (id thue-xe) trên trang chủ. Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu để trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
 - [x] thue-xe-may-da-lat – Thuê xe máy Đà Lạt (12/12/2026)
 - [x] thue-xe-o-to-da-lat – Thuê ô tô tự lái + có tài xế (12/12/2026)
 - [x] tour-da-lat-1-ngay – Tour Đà Lạt 1 ngày (12/12/2026)
 - [ ] dua-don-san-bay-lien-khuong – Từ sân bay Liên Khương về Đà Lạt: xe buýt sân bay, taxi, xe riêng, giá
 - [ ] thue-do-cam-trai-da-lat – Thuê lều, đồ cắm trại Đà Lạt + nơi được phép cắm trại (lưu ý Nghị định 146/2026 về môi trường rừng)
-- [ ] thue-trang-phuc-chup-anh-da-lat – Thuê áo dài, váy, trang phục chụp ảnh ở Đà Lạt (kiểm chứng giá)
+- [x] thue-do-chup-anh-da-lat – Thuê váy, áo dài, Việt phục, phụ kiện chụp ảnh + thuê máy ảnh (12/12/2026)
 - [ ] tour-san-may-da-lat – Tour săn mây Đà Lạt: giá, giờ đón, xe jeep, so với tự đi
 - [ ] xe-jeep-da-lat – Thuê xe jeep (Langbiang, đồi săn mây, Cù Lần): giá, nơi đi
 - [ ] xe-khach-tphcm-da-lat – Xe giường nằm TP.HCM – Đà Lạt: nhà xe, giá, giờ chạy

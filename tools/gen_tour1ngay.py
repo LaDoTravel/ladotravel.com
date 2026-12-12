@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from builder import build, publish, check_links
+from danhba_dalat import table, XE_MAY, XE_DAP, O_TO, TOUR, THUE_DO, MAY_ANH
 SLUG = 'tour-da-lat-1-ngay'; DATE = '2026-12-12'
 H1 = 'Tour Đà Lạt 1 ngày 2026 – city tour, tour ngoại thành, săn mây: giá, lịch trình và cách chọn tour'
 TITLE = 'Tour Đà Lạt 1 ngày 2026: city tour, săn mây, giá, cách chọn | LaDo'
@@ -10,9 +11,9 @@ LEDE = ('Không muốn tự lên lịch hay chạy xe đèo, một <strong>tour 
         'thuê xe riêng có tài xế đi theo ý mình khoảng <strong>1,2 triệu đồng/xe 7 chỗ</strong>. Bài này giúp bạn chọn đúng loại tour và tránh những bẫy hay gặp.')
 TOC = [('t1','Các loại tour Đà Lạt 1 ngày'),('t2','City tour ghép: giá và lịch trình mẫu'),('t3','Tour riêng bằng xe có tài xế'),
        ('t4','Tour ngoại thành, thác và săn mây'),('t5','Giá trẻ em, điều kiện hủy'),('t6','6 điều cần kiểm tra trước khi đặt'),
-       ('t7','Đi tour hay tự đi?'),('hoi-dap','Hỏi đáp')]
+       ('t7','Đi tour hay tự đi?'),('t8','Đơn vị tour, xe riêng ở Đà Lạt'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Các loại tour Đà Lạt 1 ngày</h2>
+<h2 id="t1">Các loại tour Đà Lạt 1 ngày</h2><p class="tip">📞 Cần liên hệ ngay? Xem <a href="#t8">danh sách đơn vị tour, xe riêng ở Đà Lạt kèm số điện thoại</a>.</p>
 <div class="tblwrap"><table><thead><tr><th>Loại tour</th><th>Đặc điểm</th><th>Hợp với</th></tr></thead><tbody>
 <tr><td>City tour ghép</td><td>Đi chung đoàn, xe 16–45 chỗ, lịch cố định, giá rẻ nhất tính theo người</td><td>Đi 1–3 người, lần đầu đến Đà Lạt</td></tr>
 <tr><td>Tour riêng (xe + tài xế)</td><td>Chọn điểm và giờ theo ý mình, có hoặc không có hướng dẫn viên</td><td>Gia đình, nhóm 4–7 người, có người lớn tuổi, trẻ nhỏ</td></tr>
@@ -66,7 +67,8 @@ BODY = '''
 <tr><td>Nên chọn khi</td><td>Đi ngắn ngày, có người lớn tuổi, không có bằng lái</td><td>Có bằng lái, thích thiên nhiên, đi 2–3 ngày trở lên</td></tr>
 </tbody></table></div>
 <p>Muốn tự đi, xem <a href="../thue-xe-may-da-lat/index.html">thuê xe máy Đà Lạt</a> và <a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">lịch trình 3 ngày 2 đêm</a>.</p>
-<p class="tip">🗺️ Cần LaDo Travel giới thiệu tour hoặc xe riêng phù hợp nhóm của bạn? Nhắn cho <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">Fanpage LaDo Travel</a>.</p>
+<h2 id="t8">Đơn vị tour, xe riêng ở Đà Lạt</h2>
+''' + '<p>Ngoài các trang đặt tour trực tuyến, bạn có thể liên hệ trực tiếp các đơn vị địa phương dưới đây để hỏi lịch trình và giá.</p>' + table(TOUR) + '''
 '''
 FAQ = [
  ('Tour Đà Lạt 1 ngày giá bao nhiêu?','Ví dụ một city tour ghép năm 2026 có giá 890.000 đồng/người lớn, gồm xe, hướng dẫn viên, ăn trưa, vé vào cổng lần đầu các điểm, bảo hiểm và nước uống, chưa gồm 8% VAT. Thuê riêng xe 7 chỗ có tài xế đi city tour trọn ngày khoảng 1,2 triệu đồng/xe (chưa gồm vé, ăn uống, VAT).'),
@@ -84,5 +86,5 @@ SRC = [('Vietnam Booking – Tour City Đà Lạt 1 ngày (giá, bao gồm, đi�
        ('Klook – Tour trong ngày ở Đà Lạt','https://www.klook.com/en-AU/destination/c207-da-lat/1002-day-trips/'),
        ('Báo Văn Hóa – Dừng bán vé tham quan trái phép tại thác Voi (7/2026)','https://baovanhoa.vn/du-lich/lam-dong-yeu-cau-dung-ban-ve-tham-quan-trai-phep-tai-thac-voi-247939.html')]
 build(SLUG, DATE, TITLE, H1, DESC, LEDE, TOC, BODY, FAQ, READ, SRC, None)
-publish(SLUG, DATE, H1, 'City tour ghép, tour riêng bằng xe có tài xế, tour thác và săn mây: giá 2026, lịch trình mẫu, giá trẻ em, điều kiện hủy và 6 điều cần kiểm tra.',
+if 'publish' in sys.argv: publish(SLUG, DATE, H1, 'City tour ghép, tour riêng bằng xe có tài xế, tour thác và săn mây: giá 2026, lịch trình mẫu, giá trẻ em, điều kiện hủy và 6 điều cần kiểm tra.',
         link_from=['da-lat-co-gi-choi','lich-trinh-da-lat-3-ngay-2-dem','thac-da-lat'])

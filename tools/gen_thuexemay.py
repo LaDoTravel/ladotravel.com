@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from builder import build, publish, check_links
+from danhba_dalat import table, XE_MAY, XE_DAP, O_TO, TOUR, THUE_DO, MAY_ANH
 SLUG = 'thue-xe-may-da-lat'; DATE = '2026-12-12'
 H1 = 'Thuê xe máy Đà Lạt 2026 – giá thuê, thủ tục, bằng lái và kinh nghiệm chạy đèo an toàn'
 TITLE = 'Thuê xe máy Đà Lạt 2026: giá, thủ tục, bằng lái, kinh nghiệm | LaDo'
@@ -10,9 +11,9 @@ LEDE = ('Xe máy là cách tự do và rẻ nhất để đi Đà Lạt: thuê x
         'và mưa chiều – bài này gom đủ giá, thủ tục, bằng lái theo luật mới và những điều cần biết để chạy an toàn.')
 TOC = [('t1','Tóm tắt nhanh'),('t2','Bảng giá thuê xe máy'),('t3','Thủ tục và đặt cọc'),('t4','Bằng lái: luật mới từ 2025'),
        ('t5','Chọn xe số hay xe ga?'),('t6','Kiểm tra xe trước khi nhận'),('t7','Kinh nghiệm chạy xe ở Đà Lạt'),
-       ('t8','Thuê xe máy hay đi taxi, tour?'),('hoi-dap','Hỏi đáp')]
+       ('t8','Thuê xe máy hay đi taxi, tour?'),('t9','Danh sách chỗ thuê xe máy, xe đạp'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Tóm tắt nhanh</h2><div class="tblwrap"><table><thead><tr><th>Mục</th><th>Thông tin (tham khảo)</th></tr></thead><tbody>
+<h2 id="t1">Tóm tắt nhanh</h2><p class="tip">📞 Cần liên hệ ngay? Xem <a href="#t9">danh sách 14 cửa hàng thuê xe máy, xe đạp kèm số điện thoại, Zalo</a>.</p><div class="tblwrap"><table><thead><tr><th>Mục</th><th>Thông tin (tham khảo)</th></tr></thead><tbody>
 <tr><td>Xe số (Wave, Sirius…)</td><td>Khoảng 80.000–110.000 đồng/ngày</td></tr>
 <tr><td>Xe ga (Vision, Lead, Air Blade…)</td><td>Khoảng 100.000–150.000 đồng/ngày; xe đời mới, xe lớn có nơi đến 200.000 đồng</td></tr>
 <tr><td>Lễ, Tết</td><td>Thường tăng khoảng 20–50%, nên đặt trước</td></tr>
@@ -79,7 +80,8 @@ BODY = '''
 <tr><td>Thuê ô tô có tài xế</td><td>Gia đình, nhóm 4–7 người, có người lớn tuổi, trẻ nhỏ – xem <a href="../thue-xe-o-to-da-lat/index.html">thuê ô tô Đà Lạt</a></td></tr>
 <tr><td>Tour 1 ngày</td><td>Không muốn tự lên lịch, muốn có người dẫn – xem <a href="../tour-da-lat-1-ngay/index.html">tour Đà Lạt 1 ngày</a></td></tr>
 </tbody></table></div>
-<p class="tip">🛵 Cần gợi ý chỗ thuê xe hoặc muốn LaDo Travel giới thiệu đơn vị uy tín? Nhắn cho <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">Fanpage LaDo Travel</a>.</p>
+<h2 id="t9">Danh sách chỗ thuê xe máy, xe đạp</h2>
+''' + '<p>Các cửa hàng dưới đây có nhiều đánh giá tốt trên Google Maps. Gọi hoặc nhắn Zalo trực tiếp để hỏi xe, giá và giao xe.</p><h3>Xe máy, xe ga</h3>' + table(XE_MAY, note=False) + '<h3>Xe đạp</h3>' + table(XE_DAP) + '''
 '''
 FAQ = [
  ('Giá thuê xe máy ở Đà Lạt bao nhiêu một ngày?','Theo các cẩm nang cập nhật năm 2026, xe số khoảng 80.000–110.000 đồng/ngày, xe ga phổ thông khoảng 100.000–150.000 đồng/ngày; xe đời mới hoặc xe lớn có nơi đến khoảng 200.000 đồng. Dịp lễ, Tết giá thường tăng khoảng 20–50%.'),
@@ -100,6 +102,6 @@ SRC = [('Vietnamtourism – Thuê xe máy Đà Lạt 2026','https://www.vietnamt
        ('MoMo – Mức phạt không có giấy phép lái xe theo Nghị định 168/2024','https://www.momo.vn/phat-nguoi/blog/loi-khong-giay-phep-lai-xe-muc-phat-va-cach-momo-giup-ban-giai-quyet-77'),
        ('Vietcetera – Người nước ngoài và giấy phép lái xe quốc tế 1968','https://vietcetera.com/en/why-many-foreigners-ride-illegally-in-vietnam-without-realizing-it')]
 build(SLUG, DATE, TITLE, H1, DESC, LEDE, TOC, BODY, FAQ, READ, SRC, None)
-publish(SLUG, DATE, H1, 'Giá thuê xe số, xe ga 2026, thủ tục, đặt cọc, bằng lái theo luật mới, mức phạt và kinh nghiệm chạy dốc, sương mù ở Đà Lạt.',
+if 'publish' in sys.argv: publish(SLUG, DATE, H1, 'Giá thuê xe số, xe ga 2026, thủ tục, đặt cọc, bằng lái theo luật mới, mức phạt và kinh nghiệm chạy dốc, sương mù ở Đà Lạt.',
         link_from=['di-da-lat-bang-gi','lich-trinh-da-lat-3-ngay-2-dem','san-may-da-lat'])
 print('broken:', check_links())
