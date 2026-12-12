@@ -12,3 +12,7 @@
 - Cần `pip install --break-system-packages cairocffi`. Font DejaVu Sans (có dấu tiếng Việt).
 - Đổi tên file đầu ra (s{i}.mp4, list.txt, p{i}.png) cho mỗi video để khỏi ghi đè.
 - Video đã đăng lưu ở site/media/. Đăng YouTube Studio (kênh LaDo Travel) và TikTok Studio (@ladotravel) bằng Chrome trên máy anh Tuấn; file < 3,8 MB để tải lên qua công cụ file_upload.
+
+## Giao diện (12/12/2026)
+- `tools/build_hub.py`: tạo trang `/blog/` (Tất cả bài viết: tìm kiếm + lọc chủ đề/khu vực), `site/search.json`, xếp bài mới lên đầu mục #blog trang chủ. `builder.publish()` tự gọi.
+- `tools/ui_home.py`: ô tìm kiếm + chủ đề nhanh + ô thời tiết Đà Lạt (Open-Meteo, gọi từ trình duyệt) ở hero; trang chủ chỉ hiện 12 bài + nút "Xem tất cả"; nav tiếng Việt có "Tất cả bài" và "Tìm bài". Chạy lại an toàn.
