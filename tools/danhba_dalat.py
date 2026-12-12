@@ -29,6 +29,11 @@ O_TO = [
     ('Thuê xe du lịch Đà Lạt – Lá Phong Travel', 'Tour trong ngày, tour săn mây, đưa đón sân bay, xe cưới', 'Cam Ly – Đà Lạt', '+84 947 616 797', '5,0', '110'),
     ('Amazing Xanh Đà Lạt', 'Ô tô điện tự lái (VF3 và các mẫu khác)', 'Cam Ly – Đà Lạt', '+84 942 271 196', '5,0', '79'),
 ]
+TU_LAI = [
+    ('Cho Thuê Xe Ô Tô Tự Lái Đà Lạt – Thiên An', 'Ô tô tự lái, cũng có xe kèm tài xế; mở 24 giờ', 'Lang Biang – Đà Lạt', '+84 818 737 777', '4,9', '137'),
+    ('Thuê xe tự lái Đà Lạt', 'Ô tô tự lái; Google Maps chỉ ghi trang web, không ghi số điện thoại', 'Lâm Viên – Đà Lạt', '', '5,0', '96'),
+    ('Amazing Xanh Đà Lạt', 'Ô tô điện tự lái (VF3 và các mẫu khác); mở 24 giờ', 'Cam Ly – Đà Lạt', '+84 942 271 196', '5,0', '79'),
+]
 TOUR = [
     ('Thuê xe du lịch Đà Lạt – Lá Phong Travel', 'Tour Đà Lạt trong ngày, tour săn mây, đưa đón sân bay', 'Cam Ly – Đà Lạt', '+84 947 616 797', '5,0', '110'),
     ('Xe Dịch Vụ Đà Lạt – Sang A Còng', 'Xe riêng có tài xế đi tour theo ý khách, 4–16 chỗ', 'Xuân Hương – Đà Lạt', '+84 377 118 038', '5,0', '121'),

@@ -26,7 +26,7 @@ BODY = '''
 <tr><td>4 chỗ (Kia Morning, Vios, Accent…)</td><td>Khoảng 600.000–900.000 đồng</td></tr>
 <tr><td>7 chỗ (Innova, Xpander, Fortuner…)</td><td>Khoảng 800.000–1.200.000 đồng</td></tr>
 </tbody></table></div>
-<p>Giá thường tính theo ngày 24 giờ, giới hạn số km mỗi ngày (vượt thì tính thêm), chưa gồm xăng, phí gửi xe và phí cầu đường nếu đi xa. Cuối tuần và lễ Tết xe hay hết, nên đặt trước vài ngày.</p>
+<p>Giá từng dòng xe (Morning, Vios, Innova, Fortuner…) xem trong bài <a href="../thue-xe-tu-lai-da-lat/index.html">thuê xe tự lái Đà Lạt</a>. Giá thường tính theo ngày, giới hạn số km mỗi ngày (vượt thì tính thêm), chưa gồm xăng, phí gửi xe và phí cầu đường nếu đi xa. Cuối tuần và lễ Tết xe hay hết, nên đặt trước vài ngày.</p>
 
 <h2 id="t3">Giá thuê xe có tài xế</h2>
 <div class="tblwrap"><table><thead><tr><th>Dịch vụ</th><th>Xe 7 chỗ</th><th>Xe 16 chỗ</th></tr></thead><tbody>
@@ -45,13 +45,8 @@ BODY = '''
 <li>Vé tham quan, ăn uống của khách và tài xế: hỏi đã gồm hay chưa (city tour riêng thường <em>không</em> gồm vé).</li></ul>
 
 <h2 id="t5">Thủ tục thuê xe tự lái</h2>
-<ul><li><strong>Bằng lái ô tô</strong> còn hạn (theo luật mới từ 1/1/2025 là hạng B; bằng B1, B2 cấp trước đó vẫn dùng theo quy định chuyển tiếp).</li>
-<li><strong>Căn cước/CCCD</strong> hoặc hộ chiếu, một số nơi cần thêm giấy tờ xác minh như sổ hộ khẩu/VNeID.</li>
-<li><strong>Đặt cọc</strong> tiền mặt hoặc tài sản (xe máy, giấy tờ) – mức cọc tùy nơi, nhớ lấy biên nhận.</li>
-<li>Ký hợp đồng, chụp ảnh, quay video quanh xe, ghi mức xăng và số km lúc nhận.</li>
-<li>Hỏi rõ <strong>bảo hiểm</strong>: xe có bảo hiểm vật chất không, khi va quẹt khách chịu bao nhiêu.</li>
-<li>Khách nước ngoài cần bằng lái hợp lệ ở Việt Nam (IDP theo Công ước Viên 1968 kèm bằng gốc); nếu không, nên thuê xe có tài xế.</li></ul>
-<p>Không có bằng lái ô tô mà vẫn lái có thể bị phạt khoảng 18–20 triệu đồng theo Nghị định 168/2024.</p>
+<p>Cần <strong>bằng lái ô tô</strong> còn hạn (hạng B, hoặc B1, B2 cấp trước 2025), <strong>căn cước/CCCD</strong> hoặc hộ chiếu và <strong>đặt cọc</strong>; nhớ ký hợp đồng, quay video quanh xe và hỏi rõ bảo hiểm. Không có bằng lái ô tô mà vẫn lái có thể bị phạt khoảng 18–20 triệu đồng theo Nghị định 168/2024.
+Xem đầy đủ giá từng dòng xe, giấy tờ, cách kiểm tra xe khi nhận, bảo hiểm và giá Tết trong bài <a href="../thue-xe-tu-lai-da-lat/index.html">thuê xe tự lái Đà Lạt</a>.</p>
 
 <h2 id="t6">Kinh nghiệm lái ô tô ở Đà Lạt</h2>
 <ul><li><strong>Đèo:</strong> Prenn (từ sân bay Liên Khương lên) dễ đi; Mimosa, Tà Nung, Khánh Lê (đi Nha Trang) nhiều cua gắt – xuống dốc về số thấp, đừng giữ phanh liên tục.</li>
@@ -75,7 +70,7 @@ FAQ = [
  ('Thuê xe tự lái ở Đà Lạt cần giấy tờ gì?','Bằng lái ô tô còn hạn, căn cước/CCCD hoặc hộ chiếu, và đặt cọc theo yêu cầu của nơi cho thuê. Nên ký hợp đồng, chụp ảnh xe và hỏi rõ bảo hiểm trước khi nhận.'),
  ('Thuê xe riêng đi Đà Lạt – Nha Trang hay Mũi Né giá bao nhiêu?','Giá tham khảo tháng 5/2026 với xe 7 chỗ: Đà Lạt – Nha Trang khoảng 2,0–2,2 triệu đồng, Đà Lạt – Mũi Né khoảng 2,1–2,3 triệu đồng một chiều, chưa gồm VAT.'),
 ]
-READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-mui-ne-5-ngay','Lịch trình Đà Lạt – Mũi Né 5 ngày'),
+READ = [('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt: giá, thủ tục, cọc'),('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-mui-ne-5-ngay','Lịch trình Đà Lạt – Mũi Né 5 ngày'),
         ('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm'),('o-dau-khi-di-da-lat','Ở đâu khi đi Đà Lạt?')]
 SRC = [('LocalVietnam – Thuê xe có tài xế Đà Lạt: giá và lựa chọn (5/2026)','https://localvietnam.com/?p=129087'),
        ('Muaban.net – Thuê xe tự lái Đà Lạt','https://muaban.net/o-to/cho-thue-o-to-tp-da-lat-lam-dong'),

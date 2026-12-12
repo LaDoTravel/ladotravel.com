@@ -16,11 +16,11 @@ BODY = '''
 <div class="tblwrap"><table><thead><tr><th>Loại xe</th><th>Giá tham khảo 2026</th><th>Hợp với</th><th>Xem chi tiết</th></tr></thead><tbody>
 <tr><td>Xe số</td><td>Khoảng 80.000–110.000 đ/ngày</td><td>1–2 người, quen chạy dốc, tiết kiệm</td><td><a href="../thue-xe-may-da-lat/index.html">Thuê xe máy Đà Lạt</a></td></tr>
 <tr><td>Xe ga</td><td>Khoảng 100.000–150.000 đ/ngày</td><td>Đa số khách, đi phố và đường nhựa</td><td><a href="../thue-xe-may-da-lat/index.html">Thuê xe máy Đà Lạt</a></td></tr>
-<tr><td>Ô tô tự lái 4 chỗ</td><td>Khoảng 600.000–900.000 đ/ngày</td><td>Có bằng lái ô tô, nhóm nhỏ, gia đình</td><td><a href="../thue-xe-o-to-da-lat/index.html">Thuê ô tô Đà Lạt</a></td></tr>
-<tr><td>Ô tô tự lái 7 chỗ</td><td>Khoảng 800.000–1.200.000 đ/ngày</td><td>Gia đình, nhóm 5–7 người</td><td><a href="../thue-xe-o-to-da-lat/index.html">Thuê ô tô Đà Lạt</a></td></tr>
+<tr><td>Ô tô tự lái 4 chỗ</td><td>Khoảng 600.000–900.000 đ/ngày</td><td>Có bằng lái ô tô, nhóm nhỏ, gia đình</td><td><a href="../thue-xe-tu-lai-da-lat/index.html">Thuê xe tự lái Đà Lạt</a></td></tr>
+<tr><td>Ô tô tự lái 7 chỗ</td><td>Khoảng 800.000–1.200.000 đ/ngày</td><td>Gia đình, nhóm 5–7 người</td><td><a href="../thue-xe-tu-lai-da-lat/index.html">Thuê xe tự lái Đà Lạt</a></td></tr>
 <tr><td>Xe 7 chỗ có tài xế</td><td>Khoảng 1.200.000 đ/ngày city tour (chưa VAT)</td><td>Không có bằng, có người lớn tuổi, trẻ nhỏ</td><td><a href="../thue-xe-o-to-da-lat/index.html">Thuê ô tô Đà Lạt</a></td></tr>
 <tr><td>Xe 16 chỗ có tài xế</td><td>Khoảng 1.300.000–1.800.000 đ/ngày</td><td>Đoàn 10–15 người</td><td><a href="../thue-xe-o-to-da-lat/index.html">Thuê ô tô Đà Lạt</a></td></tr>
-<tr><td>Ô tô điện tự lái</td><td>Hỏi giá từng nơi</td><td>Đi phố, đường ngắn, muốn êm và sạch</td><td><a href="#t6">Nơi thuê</a></td></tr>
+<tr><td>Ô tô điện tự lái</td><td>Hỏi giá từng nơi</td><td>Đi phố, đường ngắn, muốn êm và sạch</td><td><a href="../thue-xe-tu-lai-da-lat/index.html#t8">Nơi thuê xe tự lái</a></td></tr>
 <tr><td>Xe đạp</td><td>Theo giờ, ngày, tuần – hỏi cửa hàng</td><td>Dạo quanh hồ Xuân Hương, người khỏe</td><td><a href="#t6">Nơi thuê</a></td></tr>
 <tr><td>Xe jeep</td><td>Theo tuyến (Langbiang, đồi săn mây…)</td><td>Lên đỉnh Radar Langbiang, đường đất dốc</td><td><a href="../nui-langbiang-da-lat/index.html">Núi Langbiang</a></td></tr>
 </tbody></table></div>
@@ -57,7 +57,7 @@ BODY = '''
 <li>Đặt trước vào cuối tuần, lễ, Tết, mùa mai anh đào.</li></ol>
 
 <h2 id="t6">Nơi thuê xe ở Đà Lạt</h2>
-<p>Danh sách rút gọn – xem đầy đủ trong từng bài: <a href="../thue-xe-may-da-lat/index.html#t9">14 nơi thuê xe máy, xe đạp</a>, <a href="../thue-xe-o-to-da-lat/index.html#t8">đơn vị cho thuê ô tô</a>.</p>
+<p>Danh sách rút gọn – xem đầy đủ trong từng bài: <a href="../thue-xe-may-da-lat/index.html#t9">14 nơi thuê xe máy, xe đạp</a>, <a href="../thue-xe-o-to-da-lat/index.html#t8">đơn vị cho thuê ô tô</a>, <a href="../thue-xe-tu-lai-da-lat/index.html#t8">nơi thuê xe tự lái</a>.</p>
 <h3>Xe máy</h3>
 ''' + table(XE_MAY[:5], note=False) + '''
 <h3>Ô tô tự lái, có tài xế, xe điện</h3>
@@ -72,7 +72,7 @@ FAQ = [
  ('Thuê xe trong ngày ở Đà Lạt nên chọn loại nào?','Đi 1–2 người thì thuê xe máy theo ngày; gia đình, nhóm thì thuê xe 7 chỗ có tài xế đi city tour trọn ngày (khoảng 1,2 triệu đồng); không muốn tự lên lịch thì đi tour 1 ngày.'),
  ('Làm sao tìm nơi thuê xe uy tín ở Đà Lạt?','Chọn nơi có nhiều đánh giá tốt gần đây trên Google Maps, hỏi rõ giá trọn gói và phụ phí, chụp ảnh xe khi nhận, hỏi chính sách khi xe hỏng. Bài viết có danh sách nơi thuê kèm số điện thoại để liên hệ trực tiếp.'),
 ]
-READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt: giá từng dòng xe, thủ tục, cọc'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
         ('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),
        ('LocalVietnam – Thuê xe có tài xế Đà Lạt (5/2026)','https://localvietnam.com/?p=129087'),

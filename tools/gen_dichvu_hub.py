@@ -17,6 +17,7 @@ BODY = '''
 <div><h3><a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – tổng hợp</a></h3><p>So sánh xe máy, ô tô tự lái, xe có tài xế, xe điện, xe đạp, xe jeep; bằng lái; thuê xe đi Nha Trang, Mũi Né.</p></div>
 <div><h3><a href="../thue-xe-may-da-lat/index.html">Thuê xe máy</a></h3><p>Xe số khoảng 80.000–110.000 đ/ngày, xe ga khoảng 100.000–150.000 đ/ngày; 14 nơi thuê xe máy, xe đạp.</p></div>
 <div><h3><a href="../thue-xe-o-to-da-lat/index.html">Thuê ô tô tự lái, có tài xế</a></h3><p>Tự lái 4 chỗ khoảng 600.000–900.000 đ/ngày; xe 7 chỗ có tài xế khoảng 1,2 triệu/ngày; đưa đón sân bay.</p></div>
+<div><h3><a href="../thue-xe-tu-lai-da-lat/index.html">Thuê xe tự lái</a></h3><p>Giá từng dòng xe: Morning khoảng 600.000 đ/ngày, Vios, Innova khoảng 800.000 đ, Fortuner khoảng 1 triệu; giấy tờ, cọc, bảo hiểm, lái đèo.</p></div>
 </div>
 <h2 id="t2">Thuê đồ, máy ảnh chụp check-in</h2>
 <div class="go">
@@ -48,7 +49,7 @@ FAQ = [
  ('Đi tour Đà Lạt 1 ngày giá bao nhiêu?','Ví dụ một city tour ghép năm 2026 khoảng 890.000 đồng/người lớn, gồm xe, hướng dẫn viên, ăn trưa, vé vào cổng lần đầu (chưa VAT); thuê riêng xe 7 chỗ có tài xế khoảng 1,2 triệu đồng/ngày.'),
  ('LaDo Travel có nhận đặt dịch vụ không?','Không. LaDo Travel chỉ tổng hợp thông tin và danh sách đơn vị để bạn liên hệ trực tiếp, không nhận tiền quảng cáo hay hoa hồng.'),
 ]
-READ = [('thue-xe-da-lat','Thuê xe Đà Lạt'),('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
+READ = [('thue-xe-da-lat','Thuê xe Đà Lạt'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt'),('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
         ('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Google Maps – trang doanh nghiệp các đơn vị (xem 10–12/2026)','https://www.google.com/maps/@11.9404,108.4383,14z'),
        ('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),
