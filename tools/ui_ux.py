@@ -39,7 +39,8 @@ nav{transition:transform .25s ease}
 .ahead{padding:clamp(16px,2vw,26px) max(5vw,16px) clamp(18px,2.2vw,28px)}
 .ahead .crumb{font-size:14px}
 .ahead h1{font-size:clamp(26px,2.9vw,36px);line-height:1.2;margin:.25em 0 .35em}
-.ahead .lede{font-size:17px;line-height:1.6}
+.prose>.lede{font-size:18px;line-height:1.65;color:inherit;margin:0 0 20px;font-weight:500}
+.ahead .meta{margin-top:4px}
 .ahead .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}
 .prose{padding-top:22px}
 .share{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
@@ -60,7 +61,7 @@ ul.rnext a:hover{border-color:#c8962a;transform:translateY(-1px)}
 @media (max-width:640px){
 .ahead{padding:18px 16px 22px}
 .ahead h1{font-size:26px;line-height:1.22}
-.ahead .lede{font-size:16px;line-height:1.6}
+.prose>.lede{font-size:17px}
 .prose{font-size:16.5px}
 table.tcards,table.tcards tbody{display:block;border:0}
 table.tcards thead{display:none}

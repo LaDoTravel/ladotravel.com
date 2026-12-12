@@ -111,10 +111,10 @@ def make(lang, slug, date, title, h1, desc, lede, toc, body, faq, readmore, sour
     rm = ''.join('<li><a href="../%s/index.html">%s</a></li>' % (a, b) for a, b in readmore)
     src = ''.join('<li><a href="%s" rel="noopener">%s</a></li>' % (a, b) for a, b in sources)
     main = ('<header class="ahead" id="top"><div class="wrap"><div class="crumb"><a href="../../../%s/index.html">%s</a><span>›</span><span>%s</span></div>'
-            '<h1>%s</h1><p class="lede">%s</p><p class="meta">%s: <time datetime="%s">%s</time> · %s</p></div></header>'
-            '<main class="prose" id="noidung"><div class="toc"><b>%s</b><ol>%s</ol></div>%s'
+            '<h1>%s</h1><p class="meta">%s: <time datetime="%s">%s</time> · %s</p></div></header>'
+            '<main class="prose" id="noidung"><p class="lede">%s</p><div class="toc"><b>%s</b><ol>%s</ol></div>%s'
             '<h2 id="faq">%s</h2>%s<h2 id="read-next">%s</h2><ul>%s</ul><h2>%s</h2><ul class="src">%s</ul></main>') % (
-        lang, t['home'], t['arts'], h1, lede, t['upd'], date, date, t['by'], t['toc'], tochtml, body, t['faq'], faqhtml, t['more'], rm, t['src'], src)
+        lang, t['home'], t['arts'], h1, t['upd'], date, date, t['by'], lede, t['toc'], tochtml, body, t['faq'], faqhtml, t['more'], rm, t['src'], src)
     a = rest.find('<header class="ahead"')
     b = rest.find('</main>') + len('</main>')
     rest = rest[:a] + main + rest[b:]

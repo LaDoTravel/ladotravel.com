@@ -29,8 +29,8 @@ def build(slug, date, title, h1, desc, lede, toc, body, faq, readmore, sources, 
     rm = ''.join(f'<li><a href="../{s}/index.html">{html.escape(n)}</a></li>' for s,n in readmore)
     src = ''.join(f'<li><a href="{html.escape(u)}" rel="noopener">{html.escape(n)}</a></li>' for n,u in sources)
     content = (f'<header class="ahead" id="top"><div class="wrap"><div class="crumb"><a href="../../index.html">Trang chủ</a><span>›</span><span>Bài viết</span></div>'
-               f'<h1>{html.escape(h1)}</h1><p class="lede">{lede}</p><p class="meta">Cập nhật: <time datetime="{date}">{date}</time> · Biên tập: LaDo Travel</p></div></header>'
-               f'<main class="prose" id="noidung"><div class="toc"><b>Nội dung bài</b><ol>{toc_html}</ol></div>{body}'
+               f'<h1>{html.escape(h1)}</h1><p class="meta">Cập nhật: <time datetime="{date}">{date}</time> · Biên tập: LaDo Travel</p></div></header>'
+               f'<main class="prose" id="noidung"><p class="lede">{lede}</p><div class="toc"><b>Nội dung bài</b><ol>{toc_html}</ol></div>{body}'
                f'<h2 id="hoi-dap">Hỏi đáp</h2>{det}<h2>Đọc thêm</h2><ul>{rm}</ul><h2>Nguồn tham khảo</h2><ul class="src">{src}</ul></main>')
     a = t.find('<header class="ahead"'); b = t.find('<footer>')
     out = head + t[he:a] + content + t[b:]
