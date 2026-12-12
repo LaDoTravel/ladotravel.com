@@ -185,4 +185,5 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 
 ## Bản tiếng Anh / tiếng Hàn (dịch từ bài tiếng Việt đã kiểm chứng – dùng tools/build_lang.py, mẫu tools/gen_en_thac.py, tools/gen_ko_thac.py)
 - [x] thac-da-lat – en + ko (12/12/2026)
-- Ưu tiên tiếp (khách nước ngoài hay tìm): ga-da-lat, ho-tuyen-lam-da-lat, cap-treo-da-lat-thien-vien-truc-lam, dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
+- [x] ga-da-lat – en + ko (12/12/2026)
+- Ưu tiên tiếp (khách nước ngoài hay tìm): ho-tuyen-lam-da-lat, cap-treo-da-lat-thien-vien-truc-lam, dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
