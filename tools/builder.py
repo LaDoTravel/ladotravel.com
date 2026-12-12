@@ -64,7 +64,7 @@ def publish(slug, date, h1, card_text, home_before='mong-dao-nguyen-da-lat', lin
     import sys, os
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import build_hub, ui_home
-    build_hub.build(); ui_home.allcount()
+    build_hub.build(); ui_home.allcount(); import ui_ux; ui_ux.run()
 
 def check_links():
     bad = []

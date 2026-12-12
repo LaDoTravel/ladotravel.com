@@ -158,4 +158,6 @@ def make(lang, slug, date, title, h1, desc, lede, toc, body, faq, readmore, sour
     link_langs(slug)
     import build_hub_lang
     build_hub_lang.build(lang)
+    import ui_ux
+    ui_ux.run()
     print('ok', lang, slug)
