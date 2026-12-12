@@ -160,3 +160,9 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 - Thác Gougah: tỉnh đề nghị bỏ danh hiệu danh thắng vì cảnh quan đã thay đổi.
 - Hoa Sơn Điền Trang: chưa chắc (đánh giá thấp, nhiều người tìm "đóng cửa") → tạm bỏ.
 - Thác Dray Nur: thuộc Đắk Lắk.
+
+## Video Shorts đã đăng (YouTube + TikTok)
+- Đồi Đa Phú – https://youtube.com/shorts/1MxqR8ucSqA (12/12/2026)
+- Hồ Tuyền Lâm – https://youtube.com/shorts/FzICPm4yIrk (12/12/2026)
+- Đèo Tà Nung – https://youtube.com/shorts/b9VFvVsMlwI (12/12/2026)
+- Còn chưa có video: Cao Nguyên Hoa, The Florest, Làng Cù Lần, hồ Xuân Hương, đồi Du Sinh, đỉnh Pinhatt, Thung Lũng Vàng, Bidoup...

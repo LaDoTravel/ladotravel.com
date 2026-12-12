@@ -1,0 +1,14 @@
+# Công cụ cho ladotravel.com
+
+## Viết bài (tools/builder.py)
+- `build(slug, date, title, h1, desc, lede, toc, body_html, faq, readmore, sources, about)` tạo `site/blog/<slug>/index.html` theo khuôn bài Thung Lũng Vàng (giữ head, menu, footer, JSON-LD).
+- `publish(slug, date, h1, card_text, link_from=[...], plan_old=..., plan_new=...)` thêm thẻ trang chủ (trước thẻ Mộng Đào Nguyên), sitemap, link "Đọc thêm" từ bài khác, cập nhật kế hoạch.
+- `check_links()` trả về danh sách link nội bộ hỏng (phải rỗng trước khi push).
+- Ví dụ cụ thể: các file tools/gen_*.py (mỗi file là một bài). Sửa ROOT trong builder.py nếu clone ở chỗ khác.
+- Kế hoạch bài thiên nhiên: ke-hoach/thien-nhien-da-lat.md (đánh dấu [x] khi xong, [-] khi gác lại).
+
+## Video Shorts (tools/video)
+- `video_template.py`: Short dọc 1080x1920, 30 fps, ~28 giây, 6 cảnh (tiêu đề, 4 ý 1/4–4/4, bài đầy đủ). Sửa danh sách SC rồi chạy `python3 video_template.py 2` để xem thử khung, chạy không tham số để dựng; ghép bằng ffmpeg concat + `pad.wav` (nhạc nền tự tạo, không bản quyền).
+- Cần `pip install --break-system-packages cairocffi`. Font DejaVu Sans (có dấu tiếng Việt).
+- Đổi tên file đầu ra (s{i}.mp4, list.txt, p{i}.png) cho mỗi video để khỏi ghi đè.
+- Video đã đăng lưu ở site/media/. Đăng YouTube Studio (kênh LaDo Travel) và TikTok Studio (@ladotravel) bằng Chrome trên máy anh Tuấn; file < 3,8 MB để tải lên qua công cụ file_upload.
