@@ -107,7 +107,7 @@ Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 7. [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/ (đăng 11/12/2026, trước mùa hoa) + bản KO /ko/blog/mong-dao-nguyen-da-lat/ + bản EN /en/blog/mong-dao-nguyen-da-lat/
 8. [x] Cao Nguyên Hoa (rừng thông, gốc si) – Tà Nung – /blog/cao-nguyen-hoa-da-lat/ (đăng 12/12/2026)
 8b. [x] The Florest – Hoa Trong Rừng – Tà Nung – /blog/the-florest-hoa-trong-rung-da-lat/ (đăng 12/12/2026)
-9. [ ] Hồ Xuân Hương
+9. [x] Hồ Xuân Hương – /blog/ho-xuan-huong-da-lat/ (đăng 12/12/2026)
 10. [ ] Thung lũng Tình Yêu – Đồi Mộng Mơ
 11. [ ] Đồi chè Long Đỉnh + Cầu Đất Farm + Bảo tàng Trà
 12. [ ] Hồ Than Thở – Delight Park
