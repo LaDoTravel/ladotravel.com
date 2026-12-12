@@ -175,8 +175,11 @@ def run():
                 open(p, 'w', encoding='utf-8').write(s)
                 n += 1
     print('đã sửa', n, 'trang')
-    import seo_tags
-    seo_tags.run()
+    try:
+        import seo_tags
+        seo_tags.run()
+    except Exception as e:  # thiếu Pillow/phông thì bỏ qua, không chặn việc đăng bài
+        print('seo_tags lỗi, bỏ qua:', e)
 
 
 if __name__ == '__main__':
