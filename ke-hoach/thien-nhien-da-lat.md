@@ -240,3 +240,11 @@ CỤM D – THUÊ ĐỒ, CHỤP ẢNH (trụ: thue-do-chup-anh-da-lat)
 - [ ] thue-do-di-da-lat-o-tphcm – "thuê đồ đi đà lạt ở tphcm" (thuê trước khi đi – chỉ viết nếu kiểm chứng được tiệm)
 - [ ] thue-leu-cam-trai-da-lat – thuê lều, đồ cắm trại + nơi được phép cắm trại (Nghị định 146/2026 về môi trường rừng)
 - [ ] chup-anh-cuoi-da-lat – "chụp ảnh cưới đà lạt": giá gói, mùa đẹp, điểm chụp (cạnh tranh cao, viết sau)
+
+## Ý TƯỞNG HỌC TỪ WEB DU LỊCH LỚN (13/12/2026)
+Đã làm: ảnh chia sẻ riêng từng bài; nút "Lưu bài" + danh sách Bài đã lưu (như "Want to go" của japan-guide); khung minh bạch + "báo thông tin sai" qua Messenger cuối bài (như "Suggest an edit" của Atlas Obscura); ngày cập nhật hiển thị (japan-guide "Page last updated").
+Còn làm dần:
+- Bài MỘT địa điểm: hộp "Thông tin nhanh" ngay đầu bài (địa chỉ xã/phường mới, giá vé, giờ mở cửa, cách trung tâm, thời gian nên dành, mùa đẹp) + nút "📍 Chỉ đường Google Maps" (https://www.google.com/maps/search/?api=1&query=<tên điểm + Lâm Đồng>). Bài mới làm luôn; bài cũ bổ sung dần khi sửa.
+- "Đi kèm gần đó" (side trips của japan-guide): cuối bài điểm đến, 3–4 điểm gần nhau trong cùng khu vực + khoảng cách.
+- Bản đồ tất cả điểm đến (cần toạ độ đã kiểm chứng từng điểm) – để sau.
+- Trang lịch trình dạng thẻ có thời lượng (nửa ngày / 1 ngày / 2 ngày) như japan-guide.
