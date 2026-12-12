@@ -32,7 +32,7 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 6 | Thác Ankroet | Lang Biang | thác, hồ | 5 | ? |
 | 7 | Khu du lịch Làng Cù Lần | Lang Biang | rừng nguyên sinh, làng K'Ho | 4 | M |
 | 8 | Đồi Thiên Phúc Đức | Lang Biang | đồi, săn mây (miễn phí) | 5 | M |
-| 9 | Đỉnh Pinhatt | Lang Biang | núi, trekking | 5 | ? | – [x] /blog/dinh-pinhatt-da-lat/ (12/12/2026; lối chính bị rào → khuyên đi tour)
+| 9 | Đỉnh Pinhatt | Xuân Hương (theo Google Maps; trước ghi nhầm Lang Biang) | núi, trekking | 5 | lối chính bị rào (2026) | – [x] /blog/dinh-pinhatt-da-lat/ (12/12/2026; lối chính bị rào → khuyên đi tour)
 | 10 | Mộng Đào Nguyên [x] | Lang Biang | mai anh đào, đồi | 4 | M |
 | 11 | Hồ Tuyệt Tình Cốc | Lang Biang | hồ trong mỏ đá cũ | 4 | ? |
 | 12 | Vườn thú Zoodoo | Lang Biang | vườn thú | 2 | M |
