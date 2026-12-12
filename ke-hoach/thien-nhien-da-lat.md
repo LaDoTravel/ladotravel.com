@@ -188,7 +188,8 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - [x] ga-da-lat – en + ko (12/12/2026)
 - Trang tất cả bài en/ko: tools/build_hub_lang.py (build_lang.make tự gọi)
 - [x] ho-tuyen-lam-da-lat – en + ko (12/12/2026)
-- Ưu tiên tiếp (khách nước ngoài hay tìm): cap-treo-da-lat-thien-vien-truc-lam, dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
+- [x] cap-treo-da-lat-thien-vien-truc-lam – en + ko (12/12/2026)
+- Ưu tiên tiếp (khách nước ngoài hay tìm): dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
 
 ## DỊCH VỤ: thuê xe, tour, thuê đồ (mảng giới thiệu khách lấy hoa hồng – thêm 12/12/2026)
 Vòng viết bài tiếng Việt (giờ lẻ): cứ sau 2 bài thiên nhiên thì viết 1 bài trong mục này. Thẻ trang chủ đổi nhãn thành "Thuê xe &amp; tour" (nhóm lọc dich-vu ở /blog/), thêm link vào tab "Thuê xe & tour" (id thue-xe) trên trang chủ. Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu để trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
