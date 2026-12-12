@@ -36,7 +36,7 @@ BODY = '''
 <h2 id="t3">Giấy tờ và bằng lái</h2>
 <ul><li><strong>Xe máy đến 125 cm³:</strong> bằng A1 (cấp từ 1/1/2025 chỉ lái xe đến 125 cm³; bằng A1 cũ cấp trước ngày đó vẫn lái được xe dưới 175 cm³).</li>
 <li><strong>Xe trên 125 cm³:</strong> người thi bằng mới cần bằng hạng A.</li>
-<li><strong>Thuê xe không cần bằng lái:</strong> chỉ hợp pháp với xe gắn máy dưới 50 cm³ (một số tiệm có xe Cub 50), người lái phải đủ 16 tuổi. Lái xe máy lớn hơn mà không có bằng có thể bị phạt khoảng 2–4 triệu đồng (xe đến 125 cm³) theo Nghị định 168/2024.</li>
+<li><strong>Thuê xe không cần bằng lái:</strong> chỉ hợp pháp với xe gắn máy dưới 50 cm³ (một số tiệm có xe Cub 50), người lái phải đủ 16 tuổi. Lái xe máy lớn hơn mà không có bằng có thể bị phạt khoảng 2–4 triệu đồng (xe đến 125 cm³) theo Nghị định 168/2024. Xem chi tiết: <a href="../thue-xe-khong-can-bang-lai-da-lat/index.html">thuê xe Đà Lạt không cần bằng lái</a>.</li>
 <li><strong>Ô tô:</strong> bằng hạng B (bằng B1, B2 cấp trước 2025 vẫn dùng theo quy định chuyển tiếp), căn cước/hộ chiếu, đặt cọc theo yêu cầu.</li>
 <li><strong>Khách nước ngoài:</strong> cần giấy phép lái xe quốc tế theo Công ước Viên 1968 kèm bằng gốc; nếu không, nên thuê xe có tài xế.</li></ul>
 
@@ -72,7 +72,7 @@ FAQ = [
  ('Thuê xe trong ngày ở Đà Lạt nên chọn loại nào?','Đi 1–2 người thì thuê xe máy theo ngày; gia đình, nhóm thì thuê xe 7 chỗ có tài xế đi city tour trọn ngày (khoảng 1,2 triệu đồng); không muốn tự lên lịch thì đi tour 1 ngày.'),
  ('Làm sao tìm nơi thuê xe uy tín ở Đà Lạt?','Chọn nơi có nhiều đánh giá tốt gần đây trên Google Maps, hỏi rõ giá trọn gói và phụ phí, chụp ảnh xe khi nhận, hỏi chính sách khi xe hỏng. Bài viết có danh sách nơi thuê kèm số điện thoại để liên hệ trực tiếp.'),
 ]
-READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt: giá từng dòng xe, thủ tục, cọc'),('thue-xe-dien-da-lat','Thuê xe điện Đà Lạt: VF3, trạm sạc'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt: giá từng dòng xe, thủ tục, cọc'),('thue-xe-dien-da-lat','Thuê xe điện Đà Lạt: VF3, trạm sạc'),('thue-xe-khong-can-bang-lai-da-lat','Thuê xe Đà Lạt không cần bằng lái: xe 50cc, xe đạp, mức phạt'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
         ('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),
        ('LocalVietnam – Thuê xe có tài xế Đà Lạt (5/2026)','https://localvietnam.com/?p=129087'),
