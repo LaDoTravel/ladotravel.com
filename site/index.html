@@ -105,7 +105,8 @@ footer b{color:#fff;display:block;margin-bottom:6px}footer a{color:#c9d6cd;displ
 .wx small a{color:inherit}
 .wx svg{width:34px;height:34px;flex:none}
 .wx .days svg{width:22px;height:22px;display:block;margin:2px auto}
-@media(min-width:1000px){.hero .txt{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:40px;align-items:end}.hero .txt>*{grid-column:1}.hero .txt .wx{grid-column:2;grid-row:1/span 6;align-self:end;flex-direction:column;align-items:flex-start;margin:0}}
+.hero .wx svg{position:static;inset:auto}
+@media(min-width:1100px){.hero .txt{position:relative}.hero .txt .wx{position:absolute;right:max(5vw,16px);bottom:clamp(28px,5vw,64px);flex-direction:column;align-items:flex-start;margin:0}}
 #blog .plist article:nth-child(n+13){display:none}
 .allposts{margin-top:24px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
