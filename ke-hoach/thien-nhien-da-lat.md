@@ -176,3 +176,9 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 ## Facebook Reels đã đăng (trang LaDo Travel – facebook.com/ladotravel/reels/)
 Mỗi vòng Chrome đăng 1 Reel từ video Shorts đã có (tệp ở site/media/), theo thứ tự danh sách "Video Shorts đã đăng". Đăng xong thì thêm dòng vào đây.
 - Đồi Thiên Phúc Đức – 12/12/2026
+
+## Pinterest (tài khoản LaDo Travel, bảng "Du lịch Đà Lạt – Lâm Đồng") – ghim video đã đăng
+Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pinterest.com/pin-creation-tool/: tải MP4, tiêu đề, mô tả, link bài, bảng có sẵn, bấm Đăng – nếu nút còn mờ thì chờ video xử lý xong rồi bấm lại).
+- Đồi Thiên Phúc Đức – 12/12/2026
+- Làng Cù Lần – 12/12/2026
+- Hồ Xuân Hương – 12/12/2026
