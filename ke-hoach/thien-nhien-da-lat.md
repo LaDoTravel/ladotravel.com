@@ -125,13 +125,13 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 
 ### Gần Đà Lạt (Đức Trọng, Đơn Dương, Lâm Hà, Tà Hine)
 - [ ] Thác Pongour (bài riêng)
-- [ ] Thác Liên Khương
+- [-] Thác Liên Khương – bỏ: Lâm Đồng đã chấm dứt hoạt động dự án khu du lịch thác Liên Khương (tin CafeLand), không còn là điểm du lịch hoạt động (kiểm tra 12/12/2026)
 - [ ] Thác Bảo Đại – Jráiblian (xã Tà Hine, Đức Trọng cũ; di tích thắng cảnh quốc gia năm 2000; cách Đà Lạt khoảng 60–70 km)
 - [ ] Samten Hills – Đồi Thiền (Google ghi Đơn Dương)
 
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
 22. [x] Khu du lịch thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
-23. [ ] Khu du lịch sinh thái rừng Madagui
+23. [x] Khu du lịch sinh thái rừng Madagui – /blog/khu-du-lich-rung-madagui/ (đăng 12/12/2026; xã Đạ Huoai theo web chính thức; TN 4)
 24. [ ] Khu du lịch thác Bobla (Di Linh)
 25. [ ] Khu du lịch thác Ba Giọt (Bảo Lộc)
 26. [ ] Đồi chè Tâm Châu (Bảo Lộc)
