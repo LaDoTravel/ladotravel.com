@@ -12,6 +12,7 @@ GROUPS = [
     ('kinh-nghiem', 'Lịch trình & kinh nghiệm', {'Lịch trình', 'Kinh nghiệm', 'Cẩm nang', 'Di chuyển', 'Hỏi đáp'}),
     ('mua', 'Mùa & thời tiết', {'Thời tiết', 'Thời điểm'}),
     ('van-hoa', 'Văn hóa & sự kiện', {'Văn hóa', 'Trải nghiệm', 'Sự kiện', 'Lễ Tết'}),
+    ('dich-vu', 'Thuê xe & tour', {'Thuê xe & tour'}),
 ]
 
 
