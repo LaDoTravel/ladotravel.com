@@ -60,6 +60,11 @@ def publish(slug, date, h1, card_text, home_before='mong-dao-nguyen-da-lat', lin
     if plan_old:
         p = f'{ROOT}/../ke-hoach/thien-nhien-da-lat.md'; s = open(p).read()
         assert plan_old in s; open(p,'w').write(s.replace(plan_old, plan_new))
+    # trang /blog/ (tìm kiếm + lọc), search.json, xếp bài mới lên đầu trang chủ, số bài trên nút
+    import sys, os
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_hub, ui_home
+    build_hub.build(); ui_home.allcount()
 
 def check_links():
     bad = []
@@ -69,6 +74,7 @@ def check_links():
             p = os.path.join(dp,f); s = open(p).read()
             for h in re.findall(r'href="([^"#:]+)(?:#[^"]*)?"', s):
                 if h.startswith('//'): continue
+                h = h.split('?')[0] or './'
                 t = os.path.normpath(os.path.join(dp,h)) if not h.startswith('/') else ROOT+h
                 if os.path.isdir(t): t = os.path.join(t,'index.html')
                 if not os.path.exists(t): bad.append((p,h))
