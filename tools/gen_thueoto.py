@@ -12,7 +12,7 @@ LEDE = ('Đi Đà Lạt theo gia đình hay nhóm, ô tô là lựa chọn tho�
 TOC = [('t1','Tự lái hay có tài xế?'),('t2','Giá thuê xe tự lái'),('t3','Giá thuê xe có tài xế'),('t4','Phụ phí hay gặp'),
        ('t5','Thủ tục thuê xe tự lái'),('t6','Kinh nghiệm lái ô tô ở Đà Lạt'),('t7','Gợi ý lịch trình theo xe'),('t8','Danh sách đơn vị cho thuê ô tô'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Tự lái hay có tài xế?</h2><p class="tip">📞 Cần liên hệ ngay? Xem <a href="#t8">danh sách đơn vị cho thuê ô tô kèm số điện thoại, Zalo</a>.</p>
+<h2 id="t1">Tự lái hay có tài xế?</h2><p class="tip">🧭 Thuộc cụm <a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – so sánh mọi loại xe</a>. 📞 Cần liên hệ ngay? Xem <a href="#t8">danh sách đơn vị cho thuê ô tô kèm số điện thoại, Zalo</a>.</p>
 <div class="tblwrap"><table><thead><tr><th></th><th>Xe tự lái</th><th>Xe có tài xế</th></tr></thead><tbody>
 <tr><td>Hợp với</td><td>Người có bằng lái ô tô, quen lái đèo dốc</td><td>Gia đình, nhóm đông, người không có bằng hoặc ngại lái</td></tr>
 <tr><td>Giá</td><td>Rẻ hơn, chưa gồm xăng, gửi xe</td><td>Cao hơn, thường đã gồm tài xế, xăng trong lịch trình</td></tr>
@@ -75,7 +75,7 @@ FAQ = [
  ('Thuê xe tự lái ở Đà Lạt cần giấy tờ gì?','Bằng lái ô tô còn hạn, căn cước/CCCD hoặc hộ chiếu, và đặt cọc theo yêu cầu của nơi cho thuê. Nên ký hợp đồng, chụp ảnh xe và hỏi rõ bảo hiểm trước khi nhận.'),
  ('Thuê xe riêng đi Đà Lạt – Nha Trang hay Mũi Né giá bao nhiêu?','Giá tham khảo tháng 5/2026 với xe 7 chỗ: Đà Lạt – Nha Trang khoảng 2,0–2,2 triệu đồng, Đà Lạt – Mũi Né khoảng 2,1–2,3 triệu đồng một chiều, chưa gồm VAT.'),
 ]
-READ = [('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-mui-ne-5-ngay','Lịch trình Đà Lạt – Mũi Né 5 ngày'),
+READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-mui-ne-5-ngay','Lịch trình Đà Lạt – Mũi Né 5 ngày'),
         ('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm'),('o-dau-khi-di-da-lat','Ở đâu khi đi Đà Lạt?')]
 SRC = [('LocalVietnam – Thuê xe có tài xế Đà Lạt: giá và lựa chọn (5/2026)','https://localvietnam.com/?p=129087'),
        ('Muaban.net – Thuê xe tự lái Đà Lạt','https://muaban.net/o-to/cho-thue-o-to-tp-da-lat-lam-dong'),

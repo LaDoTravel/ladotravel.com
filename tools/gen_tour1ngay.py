@@ -13,7 +13,7 @@ TOC = [('t1','Các loại tour Đà Lạt 1 ngày'),('t2','City tour ghép: giá
        ('t4','Tour ngoại thành, thác và săn mây'),('t5','Giá trẻ em, điều kiện hủy'),('t6','6 điều cần kiểm tra trước khi đặt'),
        ('t7','Đi tour hay tự đi?'),('t8','Đơn vị tour, xe riêng ở Đà Lạt'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Các loại tour Đà Lạt 1 ngày</h2><p class="tip">📞 Cần liên hệ ngay? Xem <a href="#t8">danh sách đơn vị tour, xe riêng ở Đà Lạt kèm số điện thoại</a>.</p>
+<h2 id="t1">Các loại tour Đà Lạt 1 ngày</h2><p class="tip">🧭 Thuộc cụm <a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – so sánh mọi loại xe</a>. 📞 Cần liên hệ ngay? Xem <a href="#t8">danh sách đơn vị tour, xe riêng ở Đà Lạt kèm số điện thoại</a>.</p>
 <div class="tblwrap"><table><thead><tr><th>Loại tour</th><th>Đặc điểm</th><th>Hợp với</th></tr></thead><tbody>
 <tr><td>City tour ghép</td><td>Đi chung đoàn, xe 16–45 chỗ, lịch cố định, giá rẻ nhất tính theo người</td><td>Đi 1–3 người, lần đầu đến Đà Lạt</td></tr>
 <tr><td>Tour riêng (xe + tài xế)</td><td>Chọn điểm và giờ theo ý mình, có hoặc không có hướng dẫn viên</td><td>Gia đình, nhóm 4–7 người, có người lớn tuổi, trẻ nhỏ</td></tr>
@@ -77,7 +77,7 @@ FAQ = [
  ('Tour Đà Lạt có thác Voi còn đi được không?','Theo báo Văn Hóa (7/2026), khu danh thắng thác Voi đã ngừng hoạt động từ năm 2021, nhưng nhiều trang bán tour vẫn ghi trong lịch trình. Hãy hỏi đơn vị tour sẽ thay bằng điểm nào trước khi đặt.'),
  ('Nên đi tour ghép hay thuê xe riêng ở Đà Lạt?','Đi 1–3 người thì tour ghép rẻ hơn. Từ 4 người trở lên, thuê riêng xe 7 chỗ có tài xế (khoảng 1,2 triệu đồng/ngày) thường không đắt hơn nhiều mà chủ động giờ giấc và điểm đến.'),
 ]
-READ = [('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thac-da-lat','Thác Đà Lạt: Datanla, Prenn, Pongour'),('san-may-da-lat','Săn mây Đà Lạt'),
+READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thac-da-lat','Thác Đà Lạt: Datanla, Prenn, Pongour'),('san-may-da-lat','Săn mây Đà Lạt'),
         ('da-lat-co-gi-choi','Đà Lạt có gì chơi?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnam Booking – Tour City Đà Lạt 1 ngày (giá, bao gồm, điều kiện hủy)','https://www.vietnambooking.com/du-lich/tour-city-da-lat-1-ngay.html'),
        ('Vietnam Booking – Tour Đà Lạt 1 ngày (giá trẻ em)','https://www.vietnambooking.com/du-lich/tour-da-lat-1-ngay.html'),

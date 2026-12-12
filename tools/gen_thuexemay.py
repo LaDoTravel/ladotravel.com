@@ -13,7 +13,7 @@ TOC = [('t1','Tóm tắt nhanh'),('t2','Bảng giá thuê xe máy'),('t3','Thủ
        ('t5','Chọn xe số hay xe ga?'),('t6','Kiểm tra xe trước khi nhận'),('t7','Kinh nghiệm chạy xe ở Đà Lạt'),
        ('t8','Thuê xe máy hay đi taxi, tour?'),('t9','Danh sách chỗ thuê xe máy, xe đạp'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Tóm tắt nhanh</h2><p class="tip">📞 Cần liên hệ ngay? Xem <a href="#t9">danh sách 14 cửa hàng thuê xe máy, xe đạp kèm số điện thoại, Zalo</a>.</p><div class="tblwrap"><table><thead><tr><th>Mục</th><th>Thông tin (tham khảo)</th></tr></thead><tbody>
+<h2 id="t1">Tóm tắt nhanh</h2><p class="tip">🧭 Thuộc cụm <a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – so sánh mọi loại xe</a>. 📞 Cần liên hệ ngay? Xem <a href="#t9">danh sách 14 cửa hàng thuê xe máy, xe đạp kèm số điện thoại, Zalo</a>.</p><div class="tblwrap"><table><thead><tr><th>Mục</th><th>Thông tin (tham khảo)</th></tr></thead><tbody>
 <tr><td>Xe số (Wave, Sirius…)</td><td>Khoảng 80.000–110.000 đồng/ngày</td></tr>
 <tr><td>Xe ga (Vision, Lead, Air Blade…)</td><td>Khoảng 100.000–150.000 đồng/ngày; xe đời mới, xe lớn có nơi đến 200.000 đồng</td></tr>
 <tr><td>Lễ, Tết</td><td>Thường tăng khoảng 20–50%, nên đặt trước</td></tr>
@@ -91,7 +91,7 @@ FAQ = [
  ('Người nước ngoài thuê xe máy ở Đà Lạt cần gì?','Việt Nam chỉ công nhận giấy phép lái xe quốc tế theo Công ước Viên 1968, mang kèm bằng lái gốc. IDP theo Công ước Geneva 1949 không có giá trị ở Việt Nam.'),
  ('Nên thuê xe số hay xe ga để đi Đà Lạt?','Xe ga dễ chạy trong thành phố; xe số rẻ hơn và xuống dốc dùng số thấp để ghìm máy, đỡ mòn phanh – hợp các cung đèo và đường lên đồi.'),
 ]
-READ = [('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),
+READ = [('thue-xe-da-lat','Thuê xe Đà Lạt: so sánh mọi loại xe, giá, nơi thuê'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),
         ('san-may-da-lat','Săn mây Đà Lạt'),('deo-ta-nung-da-lat','Đèo Tà Nung Đà Lạt'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnamtourism – Thuê xe máy Đà Lạt 2026','https://www.vietnamtourism.com/vi/thue-xe-may-a-lat-huong-dan-toan-dien-cho-du-khach'),
        ('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),

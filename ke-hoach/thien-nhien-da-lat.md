@@ -191,15 +191,48 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - [x] cap-treo-da-lat-thien-vien-truc-lam – en + ko (12/12/2026)
 - Ưu tiên tiếp (khách nước ngoài hay tìm): dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
 
-## DỊCH VỤ: thuê xe, tour, thuê đồ (mảng giới thiệu khách lấy hoa hồng – thêm 12/12/2026)
-Vòng viết bài tiếng Việt (giờ lẻ): cứ sau 2 bài thiên nhiên thì viết 1 bài trong mục này. Thẻ trang chủ đổi nhãn thành "Thuê xe &amp; tour" (nhóm lọc dich-vu ở /blog/), thêm link vào tab "Thuê xe & tour" (id thue-xe) trên trang chủ. Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu để trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
-- [x] thue-xe-may-da-lat – Thuê xe máy Đà Lạt (12/12/2026)
-- [x] thue-xe-o-to-da-lat – Thuê ô tô tự lái + có tài xế (12/12/2026)
-- [x] tour-da-lat-1-ngay – Tour Đà Lạt 1 ngày (12/12/2026)
-- [ ] dua-don-san-bay-lien-khuong – Từ sân bay Liên Khương về Đà Lạt: xe buýt sân bay, taxi, xe riêng, giá
-- [ ] thue-do-cam-trai-da-lat – Thuê lều, đồ cắm trại Đà Lạt + nơi được phép cắm trại (lưu ý Nghị định 146/2026 về môi trường rừng)
-- [x] thue-do-chup-anh-da-lat – Thuê váy, áo dài, Việt phục, phụ kiện chụp ảnh + thuê máy ảnh (12/12/2026)
-- [ ] tour-san-may-da-lat – Tour săn mây Đà Lạt: giá, giờ đón, xe jeep, so với tự đi
-- [ ] xe-jeep-da-lat – Thuê xe jeep (Langbiang, đồi săn mây, Cù Lần): giá, nơi đi
-- [ ] xe-khach-tphcm-da-lat – Xe giường nằm TP.HCM – Đà Lạt: nhà xe, giá, giờ chạy
-- [ ] tour-mao-hiem-da-lat – Canyoning Datanla, trekking, kayak: giá và lưu ý an toàn
+## DỊCH VỤ: thuê xe, tour, thuê đồ – SƠ ĐỒ CỤM BÀI SEO (cập nhật 12/12/2026)
+Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
+
+NHỊP VIẾT: vòng viết bài tiếng Việt (giờ lẻ) xen kẽ 1 bài thiên nhiên – 1 bài trong mục này, làm theo thứ tự bên dưới.
+
+QUY TẮC SEO CHO MỤC NÀY (bắt buộc):
+1. MỖI BÀI = MỘT Ý ĐỊNH TÌM KIẾM. Từ khóa chính nằm trong slug, title (đầu câu + "2026"), H1, câu đầu đoạn mở và ít nhất 1 tiêu đề H2. Không viết 2 bài cùng nhắm một từ khóa (nếu trùng thì bổ sung vào bài có sẵn).
+2. Hỏi đáp (FAQ) lấy đúng các câu người ta gõ (danh sách "Từ khóa phụ" bên dưới, lấy từ gợi ý tìm kiếm Google 12/12/2026).
+3. Liên kết cụm: bài con có dòng "🧭 Thuộc cụm …" trỏ về bài TRỤ ngay đầu bài + bài trụ trong READ; bài trụ có link xuống mọi bài con (sửa bảng/mục liên quan trong tools/gen_thuexe_tru.py rồi chạy lại không kèm 'publish'). Mỗi bài con link ngang 2–3 bài cùng cụm.
+4. Thẻ trang chủ đổi nhãn "Thuê xe &amp; tour"; thêm vào tab id="thue-xe" trên trang chủ.
+5. Cuối mỗi tháng: cập nhật giá + danh bạ, đổi ngày cập nhật (Google ưu tiên bài mới với từ khóa có năm).
+6. Sau khi xong các bài tiếng Việt chính, dịch sang tiếng Anh/Hàn (khách nước ngoài gõ "dalat motorbike rental", "dalat motorbike rental price", "private car tour").
+
+CỤM A – THUÊ XE (trụ: thue-xe-da-lat)
+- [x] thue-xe-da-lat – TRỤ "thuê xe đà lạt" (phụ: thuê xe đà lạt uy tín, giá rẻ, trong ngày, đi nha trang, không cần bằng lái) (12/12/2026)
+- [x] thue-xe-may-da-lat – "thuê xe máy đà lạt" (phụ: giá rẻ, uy tín, giá, 24h, có cần bằng lái không) (12/12/2026)
+- [x] thue-xe-o-to-da-lat – "thuê ô tô đà lạt" / "thuê xe ô tô đà lạt" (phụ: giá rẻ, tour, 7 chỗ có tài xế) (12/12/2026)
+- [ ] thue-xe-tu-lai-da-lat – "thuê xe tự lái đà lạt" / "thuê ô tô đà lạt tự lái": giá từng dòng xe, thủ tục, cọc, bảo hiểm, đỗ xe, lái đèo (sau khi viết: rút gọn phần tự lái trong thue-xe-o-to-da-lat thành tóm tắt + link)
+- [ ] thue-xe-dien-da-lat – "thuê ô tô điện đà lạt": VinFast VF3…, sạc ở đâu, giá, xe máy điện
+- [ ] thue-xe-khong-can-bang-lai-da-lat – "thuê xe đà lạt không cần bằng lái": xe 50cc, Cub 50, xe đạp, xe điện, mức phạt, lựa chọn thay thế
+- [ ] thue-xe-dap-da-lat – "thuê xe đạp đà lạt": cung đường quanh hồ Xuân Hương, giá, nơi thuê, tour xe đạp
+- [ ] xe-jeep-da-lat – "xe jeep đà lạt" / "thuê xe jeep đà lạt": Langbiang, đồi săn mây, Cù Lần – giá theo tuyến
+- [ ] thue-xe-da-lat-di-nha-trang – "thuê xe đà lạt đi nha trang" (+ Mũi Né, Phan Thiết): giá xe riêng, xe ghép, đèo Khánh Lê, thời gian
+
+CỤM B – ĐI LẠI, SÂN BAY (trụ: di-da-lat-bang-gi – bài có sẵn, thêm link xuống các bài con)
+- [ ] san-bay-lien-khuong-ve-da-lat – "sân bay liên khương về đà lạt" (phụ: bao nhiêu km, bao lâu, đi đèo nào, bao xa, xe bus sân bay, taxi, xe sân bay)
+- [ ] taxi-da-lat – "taxi đà lạt" (phụ: liên khương, đi sân bay, giá rẻ, 24h, đi nha trang): các hãng, giá cước, xe công nghệ
+- [ ] xe-khach-sai-gon-da-lat – "xe khách đi đà lạt" / "xe khách sài gòn đà lạt" (phụ: phương trang, có nhà vệ sinh, cho mang thú cưng, giường nằm, limousine)
+- [ ] xe-khach-nha-trang-da-lat – "xe khách nha trang đà lạt"
+- [ ] xe-buyt-da-lat – xe buýt nội thành, buýt sân bay
+
+CỤM C – TOUR (trụ: tour-da-lat-1-ngay)
+- [x] tour-da-lat-1-ngay – "tour đà lạt 1 ngày" (12/12/2026)
+- [ ] tour-san-may-da-lat – "tour săn mây đà lạt" (phụ: 1 ngày, giá rẻ, uy tín, trong ngày, review, cắm trại săn mây)
+- [ ] tour-da-lat-3-ngay-2-dem – "tour đà lạt 3 ngày 2 đêm" (phụ: từ tp hcm, so với tự túc – link lich-trinh-da-lat-3-ngay-2-dem)
+- [ ] tour-da-lat-2-ngay-1-dem – "tour đà lạt 2 ngày 1 đêm"
+- [ ] tour-da-lat-4-ngay-3-dem – "tour đà lạt 4 ngày 3 đêm" (+ tự túc)
+- [ ] tour-mao-hiem-da-lat – canyoning Datanla, trekking, kayak: giá, an toàn
+
+CỤM D – THUÊ ĐỒ, CHỤP ẢNH (trụ: thue-do-chup-anh-da-lat)
+- [x] thue-do-chup-anh-da-lat – "thuê đồ đà lạt" / "tiệm thuê đồ đà lạt" / "thuê váy đà lạt" (12/12/2026) – nên thêm mục "thuê đồ nam"
+- [ ] chup-anh-ngoai-canh-da-lat – "chụp ảnh đà lạt ngoại cảnh" (phụ: thợ chụp ảnh đà lạt, giá rẻ, đẹp): giá gói chụp, studio, điểm chụp
+- [ ] thue-do-di-da-lat-o-tphcm – "thuê đồ đi đà lạt ở tphcm" (thuê trước khi đi – chỉ viết nếu kiểm chứng được tiệm)
+- [ ] thue-leu-cam-trai-da-lat – thuê lều, đồ cắm trại + nơi được phép cắm trại (Nghị định 146/2026 về môi trường rừng)
+- [ ] chup-anh-cuoi-da-lat – "chụp ảnh cưới đà lạt": giá gói, mùa đẹp, điểm chụp (cạnh tranh cao, viết sau)
