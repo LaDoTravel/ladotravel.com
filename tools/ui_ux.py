@@ -4,6 +4,7 @@
 3. Nút "lên đầu trang" sau khi cuộn quá 1,5 màn hình.
 4. Video Shorts xem ngay trong bài: ảnh bìa + nút phát, bấm mới tải YouTube (không làm chậm trang).
 """
+import json
 import os, re
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')
@@ -18,9 +19,9 @@ FOOT = {
 }
 
 LABEL = {
-    'vi': dict(top='Lên đầu trang', play='Phát video', share='Chia sẻ bài', copied='Đã chép link', install='📲 Cài LaDo Travel lên điện thoại'),
-    'en': dict(top='Back to top', play='Play video', share='Share', copied='Link copied', install='📲 Install LaDo Travel on your phone'),
-    'ko': dict(top='맨 위로', play='동영상 재생', share='공유하기', copied='링크 복사됨', install='📲 LaDo Travel 앱 설치'),
+    'vi': dict(top='Lên đầu trang', play='Phát video', share='Chia sẻ bài', copied='Đã chép link', install='📲 Cài LaDo Travel lên điện thoại', save='Lưu bài', saved='Đã lưu', list='🔖 Bài đã lưu', empty='Chưa lưu bài nào', close='Đóng'),
+    'en': dict(top='Back to top', play='Play video', share='Share', copied='Link copied', install='📲 Install LaDo Travel on your phone', save='Save', saved='Saved', list='🔖 Saved articles', empty='Nothing saved yet', close='Close'),
+    'ko': dict(top='맨 위로', play='동영상 재생', share='공유하기', copied='링크 복사됨', install='📲 LaDo Travel 앱 설치', save='저장', saved='저장됨', list='🔖 저장한 글', empty='저장한 글이 없습니다', close='닫기'),
 }
 
 CSS = '''<style>/* ux-v1 */
@@ -52,6 +53,19 @@ footer .inst{display:block;margin-top:12px;min-height:40px;padding:0 16px;border
 .share{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .share:hover{background:#ffffff26}
 .share svg{width:16px;height:16px}
+.share.sv-on{background:#f3b631;border-color:#f3b631;color:#1d3a2c}
+.svl{display:inline-flex;align-items:center;margin:10px 10px 0 0;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+dialog.svd{margin:auto;inset:0;border:0;border-radius:16px;padding:0;width:min(520px,92vw);max-height:80vh;box-shadow:0 20px 60px #0005}
+dialog.svd::backdrop{background:#0007}
+.svd .h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#1d3a2c;color:#fff;font-weight:700}
+.svd .h button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.svd ul{list-style:none;margin:0;padding:6px 0;overflow:auto;max-height:60vh}
+.svd li{display:flex;gap:10px;align-items:flex-start;padding:10px 18px;border-bottom:1px solid #eee}
+.svd li a{flex:1;color:#1d3a2c;font-weight:600;text-decoration:none;line-height:1.4}
+.svd li button{background:none;border:0;color:#999;font-size:18px;cursor:pointer}
+.svd p{padding:18px;margin:0;color:#666}
+.trust{margin:28px 0 8px;padding:14px 16px;border-radius:12px;background:#f3f6f4;border-left:4px solid #f3b631;font-size:15px;line-height:1.6}
+.trust a{font-weight:700}
 ul.rnext{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 ul.rnext li{margin:0}
 ul.rnext a{display:flex;justify-content:space-between;align-items:center;gap:10px;height:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:inherit;font-weight:600;font-size:15px;line-height:1.45;transition:border-color .15s,transform .15s}
@@ -89,6 +103,23 @@ if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('
 var dp;addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();dp=ev;var f=document.querySelector('footer .wrap>div');if(!f||document.querySelector('.inst'))return;
  var ib=document.createElement('button');ib.type='button';ib.className='inst';ib.textContent=L.install;
  ib.addEventListener('click',function(){if(!dp)return;dp.prompt();dp.userChoice.finally(function(){dp=null;ib.remove()})});f.appendChild(ib);});
+/* bài đã lưu (lưu trên máy người đọc) */
+function SV(){try{return JSON.parse(localStorage.getItem('lado-saved')||'[]')}catch(e){return []}}
+function SVw(a){try{localStorage.setItem('lado-saved',JSON.stringify(a.slice(0,100)))}catch(e){}}
+var pre=(location.pathname.match(/^\\/(en|ko)\\//)||[])[0]||'/';
+function svb(){var f=document.querySelector('footer .wrap>div');if(!f)return;var a=SV().filter(function(x){return x.u.indexOf(pre)===0&&(pre!=='/'||!/^\\/(en|ko)\\//.test(x.u))});
+ var btn=document.querySelector('.svl');if(!a.length){if(btn)btn.remove();return}
+ if(!btn){btn=document.createElement('button');btn.type='button';btn.className='svl';f.appendChild(btn);btn.addEventListener('click',svo)}
+ btn.textContent=L.list+' ('+a.length+')';}
+function svo(){var d=document.querySelector('dialog.svd');if(d)d.remove();d=document.createElement('dialog');d.className='svd';
+ var h=document.createElement('div');h.className='h';h.textContent=L.list;var x=document.createElement('button');x.type='button';x.setAttribute('aria-label',L.close);x.textContent='\\u00d7';x.onclick=function(){d.close()};h.appendChild(x);d.appendChild(h);
+ var a=SV().filter(function(x){return x.u.indexOf(pre)===0&&(pre!=='/'||!/^\\/(en|ko)\\//.test(x.u))});
+ if(!a.length){var p=document.createElement('p');p.textContent=L.empty;d.appendChild(p)}
+ else{var ul=document.createElement('ul');a.forEach(function(it){var li=document.createElement('li');var l=document.createElement('a');l.href=it.u;l.textContent=it.t;
+  var r=document.createElement('button');r.type='button';r.textContent='\\u00d7';r.setAttribute('aria-label','x');r.onclick=function(){SVw(SV().filter(function(y){return y.u!==it.u}));li.remove();svb();var b2=document.querySelector('.share.sv-on');if(b2&&it.u===location.pathname)location.reload()};
+  li.appendChild(l);li.appendChild(r);ul.appendChild(li)});d.appendChild(ul)}
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});document.body.appendChild(d);d.showModal();}
+svb();
 /* menu tự ẩn trên điện thoại */
 var nav=document.querySelector('nav'),lastY=scrollY;
 addEventListener('scroll',function(){var y=scrollY;if(!nav)return;
@@ -117,7 +148,12 @@ if(main&&head){
   sh.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0],t=document.title;
    if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});
    else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){sh.lastChild.textContent=L.copied;setTimeout(function(){sh.lastChild.textContent=L.share},2000)});});
-  meta.innerHTML='<span>'+meta.innerHTML+'</span>';meta.appendChild(sh);}
+  meta.innerHTML='<span>'+meta.innerHTML+'</span>';meta.appendChild(sh);
+  var sv=document.createElement('button');sv.type='button';sv.className='share';var me=location.pathname;
+  function svs(){var on=SV().some(function(x){return x.u===me});sv.classList.toggle('sv-on',on);sv.textContent=(on?'\\u2714 ':'\\ud83d\\udd16 ')+(on?L.saved:L.save);sv.setAttribute('aria-pressed',String(on))}
+  sv.addEventListener('click',function(){var a=SV(),i=a.findIndex(function(x){return x.u===me});
+   if(i>=0)a.splice(i,1);else a.unshift({u:me,t:(document.querySelector('h1')||{}).textContent||document.title});SVw(a);svs();svb()});
+  svs();meta.appendChild(sv);}
  main.querySelectorAll('table').forEach(function(tb){var th=[].map.call(tb.querySelectorAll('thead th'),function(x){return x.textContent.trim()});if(!th.length)return;
   tb.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(td,i){if(th[i])td.setAttribute('data-label',th[i])})});tb.classList.add('tcards');});
  main.querySelectorAll('h2').forEach(function(h){var u=h.nextElementSibling;if(u&&u.tagName==='UL'&&!u.classList.contains('src')&&u.querySelectorAll('a').length===u.children.length&&/Đọc thêm|Read next|함께 읽기/.test(h.textContent))u.classList.add('rnext')});
@@ -143,6 +179,13 @@ document.querySelectorAll('main a[href*="youtube.com/shorts/"]').forEach(functio
 </script>'''
 
 
+TRUST = {
+    'vi': '<!-- trust --><aside class="trust">✍️ Bài viết do LaDo Travel tổng hợp từ nguồn chính thức (xem mục nguồn ở trên) và ghi ngày cập nhật; LaDo không nhận tiền để xếp hạng địa điểm hay đơn vị nào. <a href="/gioi-thieu/">Cách LaDo làm nội dung</a>.<br>Thấy thông tin sai hoặc đã thay đổi? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Nhắn LaDo qua Messenger</a> để sửa giúp người đi sau.</aside><!-- /trust -->',
+    'en': '<!-- trust --><aside class="trust">✍️ Compiled by LaDo Travel from official sources (listed above) and dated; no one pays LaDo to rank a place or business. <a href="/en/about/">How we work</a>.<br>Spotted something wrong or out of date? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Message LaDo on Messenger</a> so we can fix it for the next traveller.</aside><!-- /trust -->',
+    'ko': '<!-- trust --><aside class="trust">✍️ LaDo Travel이 공식 자료(위 출처 참고)를 바탕으로 정리하고 업데이트 날짜를 표시한 글입니다. 장소나 업체 순위에 대가를 받지 않습니다.<br>틀리거나 바뀐 정보가 있나요? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">메신저로 LaDo에 알려 주세요</a>.</aside><!-- /trust -->',
+}
+
+
 def lang_of(path):
     rel = os.path.relpath(path, ROOT).replace(os.sep, '/')
     return 'en' if rel.startswith('en/') else 'ko' if rel.startswith('ko/') else 'vi'
@@ -162,6 +205,9 @@ def run():
                 s = s.replace(*FOOT[lg])
             s = re.sub(r'<style>/\* ux-v1 \*/.*?</style>\n?', '', s, flags=re.S)
             s = re.sub(r'<!-- pwa -->.*?<!-- /pwa -->\n?', '', s, flags=re.S)
+            s = re.sub(r'<!-- trust -->.*?<!-- /trust -->', '', s, flags=re.S)
+            if re.search(r'/blog/[a-z0-9-]+/index\.html$', p.replace(os.sep, '/')) and '<main class="prose"' in s and 'class="ahead' in s:
+                s = s.replace('</main>', TRUST[lg] + '</main>', 1)
             s = s.replace('<link rel="apple-touch-icon" href="/logo.png">', '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
             if '</head>' in s and '<nav' in s and not p.endswith('offline.html'):
                 mf = {'vi': '/manifest.webmanifest', 'en': '/en/manifest.webmanifest', 'ko': '/ko/manifest.webmanifest'}[lg]
@@ -169,10 +215,13 @@ def run():
             s = re.sub(r'<script>/\* ux-v1 \*/.*?</script>\n?', '', s, flags=re.S)
             if '</body>' in s and '<nav' in s:
                 lab = LABEL[lg]
-                js = JS.replace('__L__', '{top:"%s",play:"%s",share:"%s",copied:"%s",install:"%s"}' % (lab['top'], lab['play'], lab['share'], lab['copied'], lab['install']))
+                js = JS.replace('__L__', json.dumps(lab, ensure_ascii=False))
                 s = s.replace('</head>', CSS + '\n</head>', 1).replace('</body>', js + '\n</body>', 1)
             if s != o:
-                open(p, 'w', encoding='utf-8').write(s)
+                tmp = p + '.tmp'
+                with open(tmp, 'w', encoding='utf-8') as fh:
+                    fh.write(s)
+                os.replace(tmp, p)
                 n += 1
     print('đã sửa', n, 'trang')
     try:

@@ -136,6 +136,19 @@ footer .inst{display:block;margin-top:12px;min-height:40px;padding:0 16px;border
 .share{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .share:hover{background:#ffffff26}
 .share svg{width:16px;height:16px}
+.share.sv-on{background:#f3b631;border-color:#f3b631;color:#1d3a2c}
+.svl{display:inline-flex;align-items:center;margin:10px 10px 0 0;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+dialog.svd{margin:auto;inset:0;border:0;border-radius:16px;padding:0;width:min(520px,92vw);max-height:80vh;box-shadow:0 20px 60px #0005}
+dialog.svd::backdrop{background:#0007}
+.svd .h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#1d3a2c;color:#fff;font-weight:700}
+.svd .h button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.svd ul{list-style:none;margin:0;padding:6px 0;overflow:auto;max-height:60vh}
+.svd li{display:flex;gap:10px;align-items:flex-start;padding:10px 18px;border-bottom:1px solid #eee}
+.svd li a{flex:1;color:#1d3a2c;font-weight:600;text-decoration:none;line-height:1.4}
+.svd li button{background:none;border:0;color:#999;font-size:18px;cursor:pointer}
+.svd p{padding:18px;margin:0;color:#666}
+.trust{margin:28px 0 8px;padding:14px 16px;border-radius:12px;background:#f3f6f4;border-left:4px solid #f3b631;font-size:15px;line-height:1.6}
+.trust a{font-weight:700}
 ul.rnext{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 ul.rnext li{margin:0}
 ul.rnext a{display:flex;justify-content:space-between;align-items:center;gap:10px;height:100%;box-sizing:border-box;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:inherit;font-weight:600;font-size:15px;line-height:1.45;transition:border-color .15s,transform .15s}
@@ -238,7 +251,7 @@ table.tcards td:first-child::before{content:none}
 <li>붐비는 날에는 단체 관광객과 반대로 움직이세요: 2층을 먼저 보고 1층으로 내려옵니다.</li>
 <li>관람하는 동안 표를 가지고 있고, 입구의 공식 매표소에서 구입하세요.</li>
 <li>제1궁전과 제2궁전은 관리 주체에 따라 정책이 바뀌니, 멀리 가기 전에 전화로 묻거나 최신 소식을 확인하세요.</li></ul>
-<h2 id="faq">자주 묻는 질문</h2><details><summary>달랏의 바오다이 궁전은 어느 곳인가요?</summary><p>대부분 제3궁전, 즉 달랏 1 Triệu Việt Vương에 있는 바오다이 황제의 여름 별궁을 말합니다. 그 밖에 바오다이와 관련된 제1궁전(Trần Quang Diệu 거리)과, 옛 인도차이나 총독 관저인 제2궁전(12 Trần Hưng Đạo)이 있습니다.</p></details><details><summary>바오다이 제3궁전 입장료는 얼마인가요?</summary><p>2025년 여행 안내서 기준 1인 약 30,000동이고, 사진용 궁중 의상 대여는 1벌 약 20,000동입니다. 요금은 바뀔 수 있으니 입구의 요금표를 확인하세요.</p></details><details><summary>달랏 제1궁전은 문을 여나요?</summary><p>네. 사이공 자이퐁 신문에 따르면 제1궁전은 2년 넘게 휴관(2024년 4월부터)한 뒤 2026년 6월 15일 다시 문을 열었고, 재개방 당시 무료였습니다. 이후 입장 정책이 바뀌었을 수 있으니 가기 전에 확인하세요.</p></details><details><summary>달랏 제2궁전은 관람할 수 있나요?</summary><p>제2궁전은 현재 성 영빈관으로 회의와 손님 접대에 자주 쓰여 관람이 제한됩니다. 들어가고 싶다면 미리 문의하고, 아니면 밖에서 감상하세요.</p></details><details><summary>바오다이 궁전 운영 시간은 어떻게 되나요?</summary><p>2025년 자료에 따르면 제3궁전은 매일 약 7:00 – 17:30에 문을 엽니다. 단체 관광객을 피하려면 오전 9시 전이나 오후 3시 이후에 가세요.</p></details><details><summary>바오다이 궁전 관람은 얼마나 걸리나요?</summary><p>제3궁전은 사진 포함 보통 45–60분입니다. 제1궁전까지 보려면 오전이나 오후 반나절(이동 포함 약 2.5–3시간)을 잡으세요.</p></details><details><summary>제1궁전과 제3궁전 중 어디가 좋나요?</summary><p>한 곳만 볼 시간이 있다면 제3궁전을 고르세요. 시내에서 가깝고 바오다이 시대의 가구와 방이 많이 남아 있습니다. 제1궁전은 넓은 공간과 조용한 소나무 정원을 좋아하고 제3궁전을 이미 본 사람에게 맞습니다.</p></details><h2 id="read-next">함께 읽기</h2><ul><li><a href="../ga-da-lat/index.html">달랏 기차역과 짜이맛 열차</a></li><li><a href="../da-lat-co-gi-choi/index.html">달랏 볼거리</a></li><li><a href="../cap-treo-da-lat-thien-vien-truc-lam/index.html">달랏 케이블카 – 쭉람 선원 – 뚜옌럼 호수</a></li><li><a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">달랏 2박 3일 일정</a></li><li><a href="../an-gi-o-da-lat/index.html">달랏 음식 가이드</a></li></ul><h2>참고 자료</h2><ul class="src"><li><a href="https://www.sggp.org.vn/dinh-1-bao-dai-mo-cua-tro-lai-sau-hon-2-nam-tam-ngung-don-khach-post857458.html" rel="noopener">사이공 자이퐁 – 바오다이 제1궁전 2년여 만에 재개방 (2026년 6월, 베트남어)</a></li><li><a href="https://baolamdong.vn/di-san-da-lat-thay-moi-dien-mao-don-festival-hoa-lan-thu-xi-477887.html" rel="noopener">람동 신문 – 꽃 축제를 맞아 새 단장한 달랏 유산 (2026년 12월, 베트남어)</a></li><li><a href="https://tuoitre.vn/dinh-bao-dai.html" rel="noopener">뚜오이쩨 – 바오다이 궁전 관련 소식 (베트남어)</a></li><li><a href="https://vinwonders.com/vi/wonderpedia/news/dinh-3-da-lat/" rel="noopener">VinWonders – 달랏 제3궁전 (2025년 7월, 베트남어)</a></li><li><a href="https://vinwonders.com/vi/wonderpedia/news/dinh-bao-dai-da-lat/" rel="noopener">VinWonders – 달랏 바오다이 궁전 (베트남어)</a></li><li><a href="https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309" rel="noopener">Mia.vn – 달랏 제2궁전 (베트남어)</a></li></ul></main>
+<h2 id="faq">자주 묻는 질문</h2><details><summary>달랏의 바오다이 궁전은 어느 곳인가요?</summary><p>대부분 제3궁전, 즉 달랏 1 Triệu Việt Vương에 있는 바오다이 황제의 여름 별궁을 말합니다. 그 밖에 바오다이와 관련된 제1궁전(Trần Quang Diệu 거리)과, 옛 인도차이나 총독 관저인 제2궁전(12 Trần Hưng Đạo)이 있습니다.</p></details><details><summary>바오다이 제3궁전 입장료는 얼마인가요?</summary><p>2025년 여행 안내서 기준 1인 약 30,000동이고, 사진용 궁중 의상 대여는 1벌 약 20,000동입니다. 요금은 바뀔 수 있으니 입구의 요금표를 확인하세요.</p></details><details><summary>달랏 제1궁전은 문을 여나요?</summary><p>네. 사이공 자이퐁 신문에 따르면 제1궁전은 2년 넘게 휴관(2024년 4월부터)한 뒤 2026년 6월 15일 다시 문을 열었고, 재개방 당시 무료였습니다. 이후 입장 정책이 바뀌었을 수 있으니 가기 전에 확인하세요.</p></details><details><summary>달랏 제2궁전은 관람할 수 있나요?</summary><p>제2궁전은 현재 성 영빈관으로 회의와 손님 접대에 자주 쓰여 관람이 제한됩니다. 들어가고 싶다면 미리 문의하고, 아니면 밖에서 감상하세요.</p></details><details><summary>바오다이 궁전 운영 시간은 어떻게 되나요?</summary><p>2025년 자료에 따르면 제3궁전은 매일 약 7:00 – 17:30에 문을 엽니다. 단체 관광객을 피하려면 오전 9시 전이나 오후 3시 이후에 가세요.</p></details><details><summary>바오다이 궁전 관람은 얼마나 걸리나요?</summary><p>제3궁전은 사진 포함 보통 45–60분입니다. 제1궁전까지 보려면 오전이나 오후 반나절(이동 포함 약 2.5–3시간)을 잡으세요.</p></details><details><summary>제1궁전과 제3궁전 중 어디가 좋나요?</summary><p>한 곳만 볼 시간이 있다면 제3궁전을 고르세요. 시내에서 가깝고 바오다이 시대의 가구와 방이 많이 남아 있습니다. 제1궁전은 넓은 공간과 조용한 소나무 정원을 좋아하고 제3궁전을 이미 본 사람에게 맞습니다.</p></details><h2 id="read-next">함께 읽기</h2><ul><li><a href="../ga-da-lat/index.html">달랏 기차역과 짜이맛 열차</a></li><li><a href="../da-lat-co-gi-choi/index.html">달랏 볼거리</a></li><li><a href="../cap-treo-da-lat-thien-vien-truc-lam/index.html">달랏 케이블카 – 쭉람 선원 – 뚜옌럼 호수</a></li><li><a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">달랏 2박 3일 일정</a></li><li><a href="../an-gi-o-da-lat/index.html">달랏 음식 가이드</a></li></ul><h2>참고 자료</h2><ul class="src"><li><a href="https://www.sggp.org.vn/dinh-1-bao-dai-mo-cua-tro-lai-sau-hon-2-nam-tam-ngung-don-khach-post857458.html" rel="noopener">사이공 자이퐁 – 바오다이 제1궁전 2년여 만에 재개방 (2026년 6월, 베트남어)</a></li><li><a href="https://baolamdong.vn/di-san-da-lat-thay-moi-dien-mao-don-festival-hoa-lan-thu-xi-477887.html" rel="noopener">람동 신문 – 꽃 축제를 맞아 새 단장한 달랏 유산 (2026년 12월, 베트남어)</a></li><li><a href="https://tuoitre.vn/dinh-bao-dai.html" rel="noopener">뚜오이쩨 – 바오다이 궁전 관련 소식 (베트남어)</a></li><li><a href="https://vinwonders.com/vi/wonderpedia/news/dinh-3-da-lat/" rel="noopener">VinWonders – 달랏 제3궁전 (2025년 7월, 베트남어)</a></li><li><a href="https://vinwonders.com/vi/wonderpedia/news/dinh-bao-dai-da-lat/" rel="noopener">VinWonders – 달랏 바오다이 궁전 (베트남어)</a></li><li><a href="https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309" rel="noopener">Mia.vn – 달랏 제2궁전 (베트남어)</a></li></ul><!-- trust --><aside class="trust">✍️ LaDo Travel이 공식 자료(위 출처 참고)를 바탕으로 정리하고 업데이트 날짜를 표시한 글입니다. 장소나 업체 순위에 대가를 받지 않습니다.<br>틀리거나 바뀐 정보가 있나요? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">메신저로 LaDo에 알려 주세요</a>.</aside><!-- /trust --></main>
 <footer><div class="wrap"><div><b>LaDo Travel</b>베트남 람동 여행 가이드: 달랏, 바오록, 무이네–판티엣, 푸꾸이, 닥농.<br><span class="soc"> <a href="https://www.youtube.com/@Ladotravelcom" rel="me noopener" target="_blank">YouTube</a> · <a href="https://www.facebook.com/ladotravel" rel="me noopener" target="_blank">Facebook</a> · <a href="https://www.pinterest.com/ladotravel/" rel="me noopener" target="_blank">Pinterest</a> · <a href="https://www.instagram.com/lado.travel/" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.tiktok.com/@ladotravel" rel="me noopener" target="_blank">TikTok</a></span><br><a href="/en/about/">About LaDo Travel</a><br><small>© 2026 LaDo Travel</small></div><div><b>곧 공개</b><span>무이네 · 바오록 · 푸꾸이 · 닥농 가이드</span></div><div><b>목차</b><a href="../../../ko/index.html#sights">달랏 명소</a><a href="../../../ko/index.html#food">음식</a><a href="../../../ko/index.html#itinerary">일정</a></div></div></footer>
 <script>
 {
@@ -263,12 +276,29 @@ document.querySelectorAll('[data-tabs]').forEach(function(tl){
 
 <script>/* ux-v1 */
 (function(){
-var L={top:"맨 위로",play:"동영상 재생",share:"공유하기",copied:"링크 복사됨",install:"📲 LaDo Travel 앱 설치"};
+var L={"top": "맨 위로", "play": "동영상 재생", "share": "공유하기", "copied": "링크 복사됨", "install": "📲 LaDo Travel 앱 설치", "save": "저장", "saved": "저장됨", "list": "🔖 저장한 글", "empty": "저장한 글이 없습니다", "close": "닫기"};
 /* app: đọc lại khi mất sóng */
 if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
 var dp;addEventListener('beforeinstallprompt',function(ev){ev.preventDefault();dp=ev;var f=document.querySelector('footer .wrap>div');if(!f||document.querySelector('.inst'))return;
  var ib=document.createElement('button');ib.type='button';ib.className='inst';ib.textContent=L.install;
  ib.addEventListener('click',function(){if(!dp)return;dp.prompt();dp.userChoice.finally(function(){dp=null;ib.remove()})});f.appendChild(ib);});
+/* bài đã lưu (lưu trên máy người đọc) */
+function SV(){try{return JSON.parse(localStorage.getItem('lado-saved')||'[]')}catch(e){return []}}
+function SVw(a){try{localStorage.setItem('lado-saved',JSON.stringify(a.slice(0,100)))}catch(e){}}
+var pre=(location.pathname.match(/^\/(en|ko)\//)||[])[0]||'/';
+function svb(){var f=document.querySelector('footer .wrap>div');if(!f)return;var a=SV().filter(function(x){return x.u.indexOf(pre)===0&&(pre!=='/'||!/^\/(en|ko)\//.test(x.u))});
+ var btn=document.querySelector('.svl');if(!a.length){if(btn)btn.remove();return}
+ if(!btn){btn=document.createElement('button');btn.type='button';btn.className='svl';f.appendChild(btn);btn.addEventListener('click',svo)}
+ btn.textContent=L.list+' ('+a.length+')';}
+function svo(){var d=document.querySelector('dialog.svd');if(d)d.remove();d=document.createElement('dialog');d.className='svd';
+ var h=document.createElement('div');h.className='h';h.textContent=L.list;var x=document.createElement('button');x.type='button';x.setAttribute('aria-label',L.close);x.textContent='\u00d7';x.onclick=function(){d.close()};h.appendChild(x);d.appendChild(h);
+ var a=SV().filter(function(x){return x.u.indexOf(pre)===0&&(pre!=='/'||!/^\/(en|ko)\//.test(x.u))});
+ if(!a.length){var p=document.createElement('p');p.textContent=L.empty;d.appendChild(p)}
+ else{var ul=document.createElement('ul');a.forEach(function(it){var li=document.createElement('li');var l=document.createElement('a');l.href=it.u;l.textContent=it.t;
+  var r=document.createElement('button');r.type='button';r.textContent='\u00d7';r.setAttribute('aria-label','x');r.onclick=function(){SVw(SV().filter(function(y){return y.u!==it.u}));li.remove();svb();var b2=document.querySelector('.share.sv-on');if(b2&&it.u===location.pathname)location.reload()};
+  li.appendChild(l);li.appendChild(r);ul.appendChild(li)});d.appendChild(ul)}
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});document.body.appendChild(d);d.showModal();}
+svb();
 /* menu tự ẩn trên điện thoại */
 var nav=document.querySelector('nav'),lastY=scrollY;
 addEventListener('scroll',function(){var y=scrollY;if(!nav)return;
@@ -297,7 +327,12 @@ if(main&&head){
   sh.addEventListener('click',function(){var u=location.href.split('#')[0].split('?')[0],t=document.title;
    if(navigator.share)navigator.share({title:t,url:u}).catch(function(){});
    else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){sh.lastChild.textContent=L.copied;setTimeout(function(){sh.lastChild.textContent=L.share},2000)});});
-  meta.innerHTML='<span>'+meta.innerHTML+'</span>';meta.appendChild(sh);}
+  meta.innerHTML='<span>'+meta.innerHTML+'</span>';meta.appendChild(sh);
+  var sv=document.createElement('button');sv.type='button';sv.className='share';var me=location.pathname;
+  function svs(){var on=SV().some(function(x){return x.u===me});sv.classList.toggle('sv-on',on);sv.textContent=(on?'\u2714 ':'\ud83d\udd16 ')+(on?L.saved:L.save);sv.setAttribute('aria-pressed',String(on))}
+  sv.addEventListener('click',function(){var a=SV(),i=a.findIndex(function(x){return x.u===me});
+   if(i>=0)a.splice(i,1);else a.unshift({u:me,t:(document.querySelector('h1')||{}).textContent||document.title});SVw(a);svs();svb()});
+  svs();meta.appendChild(sv);}
  main.querySelectorAll('table').forEach(function(tb){var th=[].map.call(tb.querySelectorAll('thead th'),function(x){return x.textContent.trim()});if(!th.length)return;
   tb.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(td,i){if(th[i])td.setAttribute('data-label',th[i])})});tb.classList.add('tcards');});
  main.querySelectorAll('h2').forEach(function(h){var u=h.nextElementSibling;if(u&&u.tagName==='UL'&&!u.classList.contains('src')&&u.querySelectorAll('a').length===u.children.length&&/Đọc thêm|Read next|함께 읽기/.test(h.textContent))u.classList.add('rnext')});
