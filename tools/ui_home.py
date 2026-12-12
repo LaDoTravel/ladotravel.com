@@ -76,7 +76,7 @@ def home():
     s = open(HOME, encoding='utf-8').read()
     if '/* ui-v2 */' not in s:
         s = s.replace('</style>', CSS + '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}\n</style>', 1)
-    anchor = '<a class="btn ghost" href="#cac-vung">Xem 5 vùng du lịch</a>'
+    anchor = '<a class="btn ghost" href="#cac-vung">Xem 5 vùng du lịch</a>'  # (ui-v3 đã bỏ 2 nút này sau khi chèn)
     if 'class="hsearch"' not in s:
         assert anchor in s
         s = s.replace(anchor, anchor + SEARCH + WX, 1)
