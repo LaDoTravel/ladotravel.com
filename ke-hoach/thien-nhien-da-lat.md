@@ -190,7 +190,8 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - [x] ho-tuyen-lam-da-lat – en + ko (12/12/2026)
 - [x] cap-treo-da-lat-thien-vien-truc-lam – en + ko (12/12/2026)
 - [x] thue-xe-may-da-lat – en + ko (12/12/2026)
-- Ưu tiên tiếp (khách nước ngoài hay tìm): thue-xe-o-to-da-lat, tour-da-lat-1-ngay, dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
+- [x] thue-xe-o-to-da-lat – en + ko (13/12/2026)
+- Ưu tiên tiếp (khách nước ngoài hay tìm): tour-da-lat-1-ngay, dinh-bao-dai-da-lat, vuon-quoc-gia-bidoup-nui-ba, doi-che-cau-dat, di-da-lat-bang-gi
 
 ## DỊCH VỤ: thuê xe, tour, thuê đồ – SƠ ĐỒ CỤM BÀI SEO (cập nhật 12/12/2026)
 Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.

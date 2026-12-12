@@ -157,7 +157,7 @@ en_body = '''<h2 id="t1">Quick facts</h2>
 <div class="tblwrap"><table><thead><tr><th>Option</th><th>Choose it when</th></tr></thead><tbody>
 <tr><td>Rent a motorbike</td><td>1–2 people, valid licence, comfortable on hills, want freedom to reach far-off hills, lakes and cafés</td></tr>
 <tr><td>Taxi, ride-hailing</td><td>Getting around the centre, in the evening, in the rain, or without a licence</td></tr>
-<tr><td>Car with driver</td><td>Families, groups of 4–7, older relatives or small children – see <a href="''' + VI + '''thue-xe-o-to-da-lat/index.html">car rental in Da Lat</a> (in Vietnamese)</td></tr>
+<tr><td>Car with driver</td><td>Families, groups of 4–7, older relatives or small children – see <a href="../thue-xe-o-to-da-lat/index.html">car rental in Da Lat</a></td></tr>
 <tr><td>Day tour</td><td>You don't want to plan, or want a guide – see <a href="''' + VI + '''tour-da-lat-1-ngay/index.html">Da Lat day tours</a> (in Vietnamese)</td></tr>
 </tbody></table></div>
 <h2 id="t9">Motorbike and bicycle rental shops</h2>
@@ -262,7 +262,7 @@ ko_body = '''<h2 id="t1">한눈에 보기</h2>
 <div class="tblwrap"><table><thead><tr><th>방법</th><th>이럴 때 선택</th></tr></thead><tbody>
 <tr><td>오토바이 대여</td><td>1–2명, 유효한 면허, 언덕길에 익숙, 먼 언덕·호수·카페를 자유롭게 가고 싶을 때</td></tr>
 <tr><td>택시, 차량 호출 앱</td><td>시내 이동, 저녁, 비 오는 날, 면허가 없을 때</td></tr>
-<tr><td>기사 포함 차량</td><td>가족, 4–7명 일행, 어르신이나 어린아이 동반 – <a href="''' + VI + '''thue-xe-o-to-da-lat/index.html">달랏 차량 대여</a>(베트남어) 참고</td></tr>
+<tr><td>기사 포함 차량</td><td>가족, 4–7명 일행, 어르신이나 어린아이 동반 – <a href="../thue-xe-o-to-da-lat/index.html">달랏 차량 대여</a> 참고</td></tr>
 <tr><td>1일 투어</td><td>일정을 직접 짜기 싫거나 가이드가 필요할 때 – <a href="''' + VI + '''tour-da-lat-1-ngay/index.html">달랏 1일 투어</a>(베트남어) 참고</td></tr>
 </tbody></table></div>
 <h2 id="t9">오토바이·자전거 대여점 목록</h2>
