@@ -172,3 +172,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 - Làng Cù Lần – https://youtube.com/shorts/8yYMh9UXoNQ (12/12/2026)
 - Đồi Du Sinh – https://youtube.com/shorts/_iX9sAUqSws (12/12/2026)
 - Còn chưa có video: đỉnh Pinhatt, Thung Lũng Vàng, Bidoup...
+
+## Facebook Reels đã đăng (trang LaDo Travel – facebook.com/ladotravel/reels/)
+Mỗi vòng Chrome đăng 1 Reel từ video Shorts đã có (tệp ở site/media/), theo thứ tự danh sách "Video Shorts đã đăng". Đăng xong thì thêm dòng vào đây.
+- Đồi Thiên Phúc Đức – 12/12/2026
