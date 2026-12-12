@@ -57,7 +57,10 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 31 | Vườn dâu Hiệp Lực – Biofresh | Lâm Viên | vườn dâu | 2 | M |
 | 32 | Vườn dâu Hàn Quốc C&J (khu hồ Than Thở) | Lâm Viên | vườn dâu | 2 | ? |
 | 33 | Cao Nguyên Hoa (đèo Tà Nung) | Cam Ly | rừng thông, thác nhỏ, hoa | 4 | M |
-| 34 | Thác Bảo Đại (Tà Nung) | Cam Ly | thác | 5 | M |
+| 34 | ~~Thác Bảo Đại~~ – SỬA 12/12/2026: thác Bảo Đại (Jráiblian) ở xã Tà Hine (Đức Trọng cũ), cách Đà Lạt khoảng 60–70 km, KHÔNG thuộc Đà Lạt → chuyển xuống mục "Gần Đà Lạt" | — | — | — | — |
+| 34a | Đèo Tà Nung (ĐT725: dã quỳ tháng 10–11, săn mây, đỉnh đèo) | Cam Ly (xã Tà Nung cũ) | đèo, đồi thông, săn mây | 5 | M |
+| 34b | Cụm thác Tà Nung: thác Cửa Thần (còn gọi thác Vọng/Vòng Đèo, cao khoảng 10 m) và thác Ba Tầng (Liang Pe Knũ) | Cam Ly (xã Tà Nung cũ) | thác, suối | 5 | ? (nguồn cũ; phải kiểm tra đường vào và còn cho vào không) |
+| 34c | Hang Dơi đèo Tà Nung | Cam Ly (xã Tà Nung cũ) | hang | ? | ? (rất ít thông tin, chưa viết) |
 | 35 | Đồi Đa Phú | Cam Ly | đồi, săn mây (miễn phí) | 5 | M |
 | 36 | Đồi Du Sinh | Cam Ly | đồi, săn mây | 5 | ? |
 | 37 | Thác Cam Ly | Cam Ly | thác (3,2 sao, xuống cấp) | 3 | M |
@@ -91,7 +94,7 @@ Nhóm 1 – thiên nhiên nguyên bản, đẹp nhất:
 2. [x] Vườn quốc gia Bidoup – Núi Bà (rừng nguyên sinh, khu dự trữ sinh quyển) – /blog/vuon-quoc-gia-bidoup-nui-ba/
 3. [x] Khu du lịch quốc gia hồ Tuyền Lâm (+ rừng phong, đập tràn) – /blog/ho-tuyen-lam-da-lat/ (đăng 12/12/2026)
 4. [x] Khu du lịch Làng Cù Lần (rừng nguyên sinh dưới chân Langbiang) – /blog/lang-cu-lan-da-lat/ (đăng 12/12/2026)
-5. [ ] Thác Bảo Đại (Tà Nung)
+5. [ ] Đèo Tà Nung + cụm thác Cửa Thần – Ba Tầng (xã Tà Nung cũ, nay phường Cam Ly – Đà Lạt) – kiểm tra kỹ thác còn vào được trước khi viết
 6. [ ] Các điểm săn mây Đà Lạt (bài tổng hợp)
 Nhóm 2 – thiên nhiên kết hợp cảnh quan:
 7. [x] Mộng Đào Nguyên (mai anh đào) – /blog/mong-dao-nguyen-da-lat/ (đăng 11/12/2026, trước mùa hoa) + bản KO /ko/blog/mong-dao-nguyen-da-lat/ + bản EN /en/blog/mong-dao-nguyen-da-lat/
@@ -112,9 +115,10 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 
 ## SAU ĐÓ: NGOÀI ĐÀ LẠT
 
-### Gần Đà Lạt (Đức Trọng, Đơn Dương, Lâm Hà)
+### Gần Đà Lạt (Đức Trọng, Đơn Dương, Lâm Hà, Tà Hine)
 - [ ] Thác Pongour (bài riêng)
 - [ ] Thác Liên Khương
+- [ ] Thác Bảo Đại – Jráiblian (xã Tà Hine, Đức Trọng cũ; di tích thắng cảnh quốc gia năm 2000; cách Đà Lạt khoảng 60–70 km)
 - [ ] Samten Hills – Đồi Thiền (Google ghi Đơn Dương)
 
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
