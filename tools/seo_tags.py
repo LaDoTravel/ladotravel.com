@@ -94,6 +94,32 @@ def contact_html(slug, lang):
     return '<!-- contact --><p class="contact">%s – %s <small>(%s)</small></p><!-- /contact -->' % (lab, ' &nbsp;|&nbsp; '.join(parts), note)
 
 
+# Lưu ý đi rừng / bãi cỏ (vùng Lạc Dương cũ và các điểm có đi rừng)
+FOREST_SLUGS = {'nui-langbiang-da-lat', 'vuon-quoc-gia-bidoup-nui-ba', 'lang-cu-lan-da-lat', 'thung-lung-vang-ho-suoi-vang',
+                'mong-dao-nguyen-da-lat', 'doi-thien-phuc-duc-da-lat', 'doi-da-phu-da-lat', 'doi-du-sinh-da-lat', 'khu-du-lich-rung-madagui',
+                'du-lich-sinh-thai-ben-vung-lam-dong', 'thac-pongour', 'deo-ta-nung-da-lat'}
+FOREST = {
+    'vi': ('🌿 <b>Đi rừng, bãi cỏ – chuẩn bị một chút là yên tâm:</b> mùa mưa (khoảng tháng 5 – 10), lối mòn trong rừng và ven suối có thể có <b>vắt</b>; '
+           'bãi cỏ, bìa rừng có côn trùng đốt như <b>ruồi vàng</b>, muỗi (hay đốt lúc sáng sớm và chiều muộn). Mặc quần dài, tất cao kéo trùm ống quần, giày kín, '
+           'xịt chống côn trùng lên tất và ống quần. Đi theo lối có sẵn; dùng nhà vệ sinh ở khu du lịch, quán, trạm dừng thay vì vào bụi cỏ; chỉ cắm trại ở khu được phép, '
+           'không tự ý đi đường mòn vào rừng. Bị vắt bám: đừng giật mạnh, lấy móng tay gạt từ phía đầu miệng vắt cho nhả ra rồi rửa sạch, sát trùng – vắt gây khó chịu nhưng hiếm khi nguy hiểm.'),
+    'en': ('🌿 <b>Forest trails and grassy areas – a little preparation goes a long way:</b> in the rainy season (about May – October) forest paths and stream banks may have <b>leeches</b>; '
+           'grass and forest edges have biting insects such as black flies and mosquitoes (most active early morning and late afternoon). Wear long trousers, long socks pulled over the cuffs, closed shoes, '
+           'and insect repellent on socks and cuffs. Stay on marked paths, use the toilets at attractions, cafés and rest stops rather than going into the grass, camp only in permitted areas, '
+           'and do not head into the forest on unmarked trails. If a leech attaches, do not yank it: slide a fingernail under the mouth end to release it, then wash and disinfect – annoying, rarely dangerous.'),
+    'ko': ('🌿 <b>숲길·풀밭 – 조금만 준비하면 안심:</b> 우기(대략 5–10월)에는 숲길과 개울가에 <b>거머리</b>가 있을 수 있고, 풀밭·숲 가장자리에는 흡혈 파리, 모기 등이 있습니다(이른 아침, 늦은 오후에 활발). '
+           '긴바지, 바짓단을 덮는 긴 양말, 막힌 신발을 착용하고 양말과 바짓단에 벌레 기피제를 뿌리세요. 정해진 길로만 다니고, 풀숲 대신 관광지·카페·휴게소 화장실을 이용하며, 허가된 곳에서만 캠핑하세요. '
+           '거머리가 붙으면 세게 떼지 말고 손톱으로 입 쪽부터 밀어 떼어낸 뒤 씻고 소독하세요 – 불편하지만 위험한 경우는 드뭅니다.'),
+}
+DRIVE_SLUGS = {'thue-xe-may-da-lat', 'thue-xe-da-lat', 'thue-xe-tu-lai-da-lat', 'thue-xe-o-to-da-lat', 'thue-xe-dien-da-lat',
+               'thue-xe-khong-can-bang-lai-da-lat', 'di-da-lat-bang-gi', 'deo-ta-nung-da-lat', 'xe-jeep-da-lat', 'san-may-da-lat', 'lich-trinh-da-lat'}
+DRIVE = {
+    'vi': '🛑 <b>Đi đèo dốc:</b> kiểm tra phanh, lốp trước khi đi; không nhận xe thuê quá cũ; xe số về số thấp, xe ga mớm ga giữ 20–30 km/h và không bóp phanh liên tục. Xem <a href="/blog/di-deo-doc-da-lat-an-toan/">cách đi đèo dốc Đà Lạt an toàn</a>.',
+    'en': '🛑 <b>Mountain passes:</b> check brakes and tyres first; refuse worn-out rental bikes; on manual bikes use a low gear downhill, on scooters keep 20–30 km/h with a touch of throttle and never hold the brakes all the way down.',
+    'ko': '🛑 <b>고개길:</b> 출발 전 브레이크·타이어를 점검하고 낡은 렌털 오토바이는 거절하세요. 매뉴얼 오토바이는 내리막에서 저단 기어, 스쿠터는 시속 20–30km를 유지하며 브레이크를 계속 잡지 마세요.',
+}
+
+
 MAPL = {'vi': '📍 Chỉ đường Google Maps', 'en': '📍 Directions on Google Maps', 'ko': '📍 구글 지도 길찾기'}
 
 
@@ -211,6 +237,16 @@ def run():
             slug = rel.rsplit('/', 1)[-1]
             s = re.sub(r'<!-- map -->.*?<!-- /map -->', '', s, flags=re.S)
             s = re.sub(r'<!-- contact -->.*?<!-- /contact -->', '', s, flags=re.S)
+            s = re.sub(r'<!-- safe -->.*?<!-- /safe -->', '', s, flags=re.S)
+            blocks = ''
+            if slug in FOREST_SLUGS:
+                blocks += '<p class="safe">%s</p>' % FOREST[lang]
+            if slug in DRIVE_SLUGS and slug != 'di-deo-doc-da-lat-an-toan':
+                blocks += '<p class="safe">%s</p>' % DRIVE[lang]
+            if blocks:
+                m = re.search(r'<h2 id="(hoi-dap|faq)"', s) or re.search(r'<h2[^>]*>\s*(Hỏi đáp|FAQ|자주 묻는 질문)', s)
+                if m:
+                    s = s[:m.start()] + '<!-- safe -->' + blocks + '<!-- /safe -->' + s[m.start():]
             if slug in CONTACT:
                 s = re.sub(r'(<p class="lede">.*?</p>)', lambda m: m.group(1) + contact_html(slug, lang), s, count=1, flags=re.S)
             if slug in MAPQ and 'google.com/maps' not in s:
