@@ -66,6 +66,7 @@ dialog.svd::backdrop{background:#0007}
 .svd p{padding:18px;margin:0;color:#666}
 .mapbtn{margin:-4px 0 18px}.mapbtn a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:#1d3a2c;color:#fff!important;font-weight:700;font-size:15px;text-decoration:none}.mapbtn a:hover{background:#2a5040}
 .ganote{font-size:12px;opacity:.6;margin:14px 0 0}
+.fixnote{margin:22px 0 6px;font-size:14px;opacity:.75}
 .trust{margin:28px 0 8px;padding:14px 16px;border-radius:12px;background:#f3f6f4;border-left:4px solid #f3b631;font-size:15px;line-height:1.6}
 .trust a{font-weight:700}
 ul.rnext{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
@@ -216,9 +217,9 @@ PRV = {
 
 
 TRUST = {
-    'vi': '<!-- trust --><aside class="trust">✍️ Bài viết do LaDo Travel tổng hợp từ nguồn chính thức (xem mục nguồn ở trên) và ghi ngày cập nhật; LaDo không nhận tiền để xếp hạng địa điểm hay đơn vị nào. <a href="/gioi-thieu/">Cách LaDo làm nội dung</a>.<br>Thấy thông tin sai hoặc đã thay đổi? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Nhắn LaDo qua Messenger</a> để sửa giúp người đi sau.</aside><!-- /trust -->',
-    'en': '<!-- trust --><aside class="trust">✍️ Compiled by LaDo Travel from official sources (listed above) and dated; no one pays LaDo to rank a place or business. <a href="/en/about/">How we work</a>.<br>Spotted something wrong or out of date? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Message LaDo on Messenger</a> so we can fix it for the next traveller.</aside><!-- /trust -->',
-    'ko': '<!-- trust --><aside class="trust">✍️ LaDo Travel이 공식 자료(위 출처 참고)를 바탕으로 정리하고 업데이트 날짜를 표시한 글입니다. 장소나 업체 순위에 대가를 받지 않습니다.<br>틀리거나 바뀐 정보가 있나요? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">메신저로 LaDo에 알려 주세요</a>.</aside><!-- /trust -->',
+    'vi': '<!-- trust --><p class="fixnote">Thấy thông tin sai hoặc đã thay đổi? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Nhắn LaDo</a> để sửa giúp người đi sau.</p><!-- /trust -->',
+    'en': '<!-- trust --><p class="fixnote">Spotted something wrong or out of date? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Message LaDo</a> so we can fix it.</p><!-- /trust -->',
+    'ko': '<!-- trust --><p class="fixnote">틀리거나 바뀐 정보가 있나요? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">LaDo에 알려 주세요</a>.</p><!-- /trust -->',
 }
 
 

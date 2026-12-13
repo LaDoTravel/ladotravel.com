@@ -42,10 +42,10 @@ DESC = {
 HEAD = {'en': ('Business', 'Area', 'Contact', 'Google Maps'), 'ko': ('업체', '지역', '연락처', '구글 지도')}
 NOTE = {
     'en': ('<p class="note">Details come from each business\'s Google Maps page (checked October–December 2026); stars and review counts are left by customers. '
-           'LaDo Travel <strong>takes no advertising money or commission</strong> from these businesses and has not tried every one – ask for the full price, surcharges and what is included before booking. '
+           'Ask for the full price, surcharges and what is included before booking. '
            'Phone numbers are Vietnamese; most businesses also reply on Zalo. Wrong details or want an update? Message the <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">LaDo Travel Facebook page</a>.</p>'),
     'ko': ('<p class="note">정보는 각 업체의 구글 지도 페이지(2026년 10–12월 확인)에서 가져왔고, 별점과 리뷰 수는 손님들이 남긴 것입니다. '
-           'LaDo Travel은 이 업체들로부터 <strong>광고비나 수수료를 받지 않으며</strong> 모든 곳을 직접 이용해 보지는 않았습니다. 예약 전에 총액, 추가 요금, 포함 내역을 꼭 물어보세요. '
+           '예약 전에 총액, 추가 요금, 포함 내역을 꼭 물어보세요. '
            '전화번호는 베트남 번호이며, 대부분 잘로(Zalo) 메시지로도 답합니다. 정보가 틀렸거나 수정이 필요하면 <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">LaDo Travel 페이스북</a>으로 알려 주세요.</p>'),
 }
 

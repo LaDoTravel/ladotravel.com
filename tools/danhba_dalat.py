@@ -92,6 +92,6 @@ def table(rows, addr_label='Khu vực / địa chỉ', note=True):
     out.append('</tbody></table></div>')
     if note:
         out.append('<p class="note">Thông tin lấy từ trang doanh nghiệp trên Google Maps (xem tháng 10–12/2026), số sao và số đánh giá do khách để lại. '
-                   'LaDo Travel <strong>không nhận tiền quảng cáo hay hoa hồng</strong> từ các đơn vị này và chưa thử hết từng nơi – hãy gọi hỏi giá, tiền cọc và xem xe/đồ trước khi thuê. '
+                   'Hãy gọi hỏi giá, tiền cọc và xem xe/đồ trước khi thuê. '
                    'Nếu thông tin chưa đúng hoặc đơn vị muốn cập nhật, anh chị nhắn <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">Fanpage LaDo Travel</a>.</p>')
     return '\n'.join(out)

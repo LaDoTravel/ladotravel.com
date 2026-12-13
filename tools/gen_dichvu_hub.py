@@ -11,7 +11,7 @@ LEDE = ('Trang này gom mọi dịch vụ bạn hay cần khi đến Đà Lạt:
         'Mỗi mục có giá tham khảo 2026 và bài chi tiết kèm danh sách đơn vị có nhiều đánh giá tốt trên Google Maps để bạn gọi, nhắn Zalo trực tiếp.')
 TOC = [('t1','Thuê xe'),('t2','Thuê đồ, máy ảnh chụp check-in'),('t3','Tour Đà Lạt'),('t4','Đi lại, đến Đà Lạt'),('t5','Liên hệ nhanh'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<p class="note">LaDo Travel không nhận tiền quảng cáo hay hoa hồng từ các đơn vị được liệt kê. Giá chỉ để tham khảo – hỏi lại trước khi đặt.</p>
+<p class="note">Giá chỉ để tham khảo – hỏi lại trước khi đặt.</p>
 <h2 id="t1">Thuê xe</h2>
 <div class="go">
 <div><h3><a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – tổng hợp</a></h3><p>So sánh xe máy, ô tô tự lái, xe có tài xế, xe điện, xe đạp, xe jeep; bằng lái; thuê xe đi Nha Trang, Mũi Né.</p></div>
@@ -51,7 +51,7 @@ FAQ = [
  ('Ở Đà Lạt thuê xe máy giá bao nhiêu?','Giá tham khảo 2026: xe số khoảng 80.000–110.000 đồng/ngày, xe ga khoảng 100.000–150.000 đồng/ngày; lễ, Tết thường cao hơn.'),
  ('Thuê đồ chụp ảnh ở Đà Lạt ở đâu?','Nhiều tiệm tập trung quanh đường Yersin, Hai Bà Trưng, Nguyễn Văn Trỗi; đồ du lịch khoảng 50.000–120.000 đồng/ngày. Bài thuê đồ chụp ảnh có danh sách 14 tiệm kèm số điện thoại.'),
  ('Đi tour Đà Lạt 1 ngày giá bao nhiêu?','Ví dụ một city tour ghép năm 2026 khoảng 890.000 đồng/người lớn, gồm xe, hướng dẫn viên, ăn trưa, vé vào cổng lần đầu (chưa VAT); thuê riêng xe 7 chỗ có tài xế khoảng 1,2 triệu đồng/ngày.'),
- ('LaDo Travel có nhận đặt dịch vụ không?','Không. LaDo Travel chỉ tổng hợp thông tin và danh sách đơn vị để bạn liên hệ trực tiếp, không nhận tiền quảng cáo hay hoa hồng.'),
+ ('LaDo Travel có nhận đặt dịch vụ không?','Hiện chưa. LaDo Travel tổng hợp thông tin và danh sách đơn vị kèm số điện thoại, Zalo để bạn liên hệ và đặt trực tiếp.'),
 ]
 READ = [('thue-xe-da-lat','Thuê xe Đà Lạt'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt'),('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
         ('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
