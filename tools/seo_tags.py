@@ -236,12 +236,19 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+HUBDL = {'Đà Lạt': '/blog/da-lat-co-gi-choi/', 'Da Lat': '/en/blog/da-lat-co-gi-choi/', '달랏': '/ko/blog/da-lat-co-gi-choi/'}
+
+
 def run():
     n = 0
     for p in glob.glob(os.path.join(ROOT, '**', 'index.html'), recursive=True):
         s = open(p, encoding='utf-8').read()
         o = s
         lang = lang_of(p)
+        # menu "Đà Lạt" -> bài trụ Đà Lạt có gì chơi (thay vì cuộn tới #diem-den / #sights trên trang chủ)
+        s = re.sub(r'(<div class="links">.*?)</div></nav>', lambda m: re.sub(
+            r'<a href="[^"]*#(?:diem-den|sights)">(Đà Lạt|Da Lat|달랏)</a>',
+            lambda a: '<a href="%s">%s</a>' % (HUBDL.get(a.group(1), '/blog/da-lat-co-gi-choi/'), a.group(1)), m.group(0)), s, count=1, flags=re.S)
         # title
         m = re.search(r'<title>(.*?)</title>', s, re.S)
         if m:
