@@ -2,7 +2,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from builder import build, publish, check_links
 SLUG = 'don-nam-moi-2027-da-lat'; DATE = '2026-12-13'
-H1 = 'Đón năm mới 2027 ở Đà Lạt: countdown ở đâu, mấy giờ, mặc gì, lịch trình 31/12 – 3/1'
+H1 = 'Đón năm mới 2027 ở Đà Lạt: countdown ở đâu, mặc gì, lịch trình 31/12 – 3/1'
 TITLE = 'Đón năm mới 2027 ở Đà Lạt: countdown ở đâu, mặc gì, lịch trình'
 DESC = ('Đón năm mới 2027 ở Đà Lạt: chương trình nghệ thuật Chào năm mới 2027 kết hợp bế mạc Festival Hoa diễn ra tối 31/12/2026 tại Quảng trường Lâm Viên; '
         'không gian hoa mở đến 3/1/2027. Đêm giao thừa trời khoảng 12–15°C – mặc gì, đi lại, đặt phòng và lịch trình kỳ nghỉ 1–3/1.')
