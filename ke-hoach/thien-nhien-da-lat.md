@@ -138,7 +138,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 27. [ ] Vườn quốc gia Cát Tiên
 
 ## E. Vùng Bình Thuận cũ (nay thuộc Lâm Đồng)
-28. [ ] Khu du lịch núi Tà Cú (cáp treo)
+28. [x] Khu du lịch núi Tà Cú (cáp treo) – /blog/nui-ta-cu-phan-thiet/ (đăng 13/12/2026; xã Hàm Thuận Nam – thị trấn Thuận Nam cũ; combo cáp treo khứ hồi 250k/150k theo nguồn 2025–2026, ghi tham khảo; giờ chưa chính thức; SĐT nguồn mâu thuẫn → chưa thêm CONTACT; TN 4)
 29. [ ] Đồi cát bay Mũi Né
 30. [ ] Đồi cát Bàu Trắng
 31. [ ] Hòn Rơm – Suối Tiên Mũi Né
