@@ -63,7 +63,7 @@ en_body = '''<h2 id="t1">Quick facts</h2>
 <h2 id="t6">Reference costs</h2>
 <div class="tblwrap"><table><thead><tr><th>Item</th><th>Approximate cost per person</th></tr></thead><tbody>
 <tr><td>Cable car, one way (adult)</td><td>About 120,000 VND</td></tr>
-<tr><td>Cable car, return (adult)</td><td>About 120,000–150,000 VND</td></tr>
+<tr><td>Cable car, return (adult)</td><td>About 150,000 VND</td></tr>
 <tr><td>Truc Lam Monastery</td><td>Free</td></tr>
 <tr><td>Sightseeing boat on Tuyen Lam Lake</td><td>About 300,000–500,000 VND per trip (about 15 people), shared by the group</td></tr>
 <tr><td>Car from the centre to the monastery</td><td>4-seat ride-hail about 90,000–130,000 VND per trip</td></tr>
@@ -161,7 +161,7 @@ ko_body = '''<h2 id="t1">한눈에 보기</h2>
 <h2 id="t6">예상 비용</h2>
 <div class="tblwrap"><table><thead><tr><th>항목</th><th>1인 참고 금액</th></tr></thead><tbody>
 <tr><td>케이블카 편도 (성인)</td><td>약 120,000동</td></tr>
-<tr><td>케이블카 왕복 (성인)</td><td>약 120,000–150,000동</td></tr>
+<tr><td>케이블카 왕복 (성인)</td><td>약 150,000동</td></tr>
 <tr><td>쭉람 선원</td><td>무료</td></tr>
 <tr><td>뚜옌럼 호수 관광 보트</td><td>회당 약 300,000–500,000동 (약 15명), 일행이 나눠 냄</td></tr>
 <tr><td>시내 → 선원 차량</td><td>4인승 차량 호출 회당 약 90,000–130,000동</td></tr>
