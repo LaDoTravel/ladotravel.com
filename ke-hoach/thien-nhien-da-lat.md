@@ -258,3 +258,7 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 2. Chỉ viết hướng dẫn thực tế cho người đi du lịch; bài sự kiện (lễ hội) viết dạng cẩm nang: đi lúc nào, xem ở đâu, mẹo.
 3. Tránh chủ đề thời sự, chính trị, xã hội.
 4. Không chép nguyên văn báo; chỉ lấy số liệu (giá, ngày, giờ), viết bằng lời mình và ghi nguồn.
+
+## QUY TẮC THÔNG TIN THỰC TẾ (13/12/2026)
+- Đường đi: trước khi ghi "đường đất / đường xấu", xem đánh giá Google Maps sắp xếp "Mới nhất" (vài tháng gần đây). Ghi đúng điều khách gần đây kể (dễ đi khi khô, trơn khi mưa, để xe đi bộ bao xa…), kèm tháng/năm. Không ghi chung chung làm khách sợ bỏ điểm.
+- Liên hệ: khu du lịch có số điện thoại / website chính thức trên Google Maps → thêm vào CONTACT trong tools/seo_tags.py (hiện khung "📞 Liên hệ trực tiếp" dưới đoạn mở đầu, cả vi/en/ko). Không ghi link bán vé bên thứ ba, Shopee.
