@@ -224,7 +224,7 @@ CỤM A – THUÊ XE (trụ: thue-xe-da-lat)
 - [x] thue-xe-da-lat-di-nha-trang – "thuê xe đà lạt đi nha trang" (+ Mũi Né, Phan Thiết; phụ: giá, bao nhiêu km, đèo nào, xe ghép, đi Mũi Né, dừng chụp ảnh, mùa mưa) (13/12/2026) – chưa có danh bạ nhà xe limousine Đà Lạt – Nha Trang: vòng Chrome nên tìm trên Google Maps và thêm vào danh bạ
 
 CỤM B – ĐI LẠI, SÂN BAY (trụ: di-da-lat-bang-gi – bài có sẵn, thêm link xuống các bài con)
-- [ ] san-bay-lien-khuong-ve-da-lat – "sân bay liên khương về đà lạt" (phụ: bao nhiêu km, bao lâu, đi đèo nào, bao xa, xe bus sân bay, taxi, xe sân bay)
+- [x] san-bay-lien-khuong-ve-da-lat – "sân bay liên khương về đà lạt" (phụ: bao nhiêu km, bao lâu, đi đèo nào, bao xa, xe bus sân bay, taxi, xe sân bay, Grab) (13/12/2026) – chưa có danh bạ hãng taxi đã kiểm Google Maps; nguồn mâu thuẫn về xe trung chuyển sân bay: vòng Chrome nên kiểm trên Google Maps (“taxi sân bay Liên Khương”, “xe buýt sân bay Liên Khương”)
 - [ ] taxi-da-lat – "taxi đà lạt" (phụ: liên khương, đi sân bay, giá rẻ, 24h, đi nha trang): các hãng, giá cước, xe công nghệ
 - [ ] xe-khach-sai-gon-da-lat – "xe khách đi đà lạt" / "xe khách sài gòn đà lạt" (phụ: phương trang, có nhà vệ sinh, cho mang thú cưng, giường nằm, limousine)
 - [ ] xe-khach-nha-trang-da-lat – "xe khách nha trang đà lạt"

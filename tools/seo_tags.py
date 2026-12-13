@@ -136,7 +136,7 @@ FIRE = {
            '건기 초 산림 관리 기관이 <b>통제된 하층 식생 태우기</b>와 방화선 작업을 하기도 하니, 사람이 지키는 숲 가장자리의 연기는 대개 이 작업이므로 놀라지 마세요. '
            '지키는 사람 없는 불을 보면 바람이 불어오는 쪽으로 피하고 <b>114</b>에 신고하세요. 숲에서 불 피우기·바비큐·촛불은 삼가고, 담배는 완전히 끄고 꽁초는 가져가세요. <b>페트병·유리병·유리 조각도 꼭 가져가세요</b> – 강한 햇볕 아래에서 물병이나 유리 조각이 돋보기처럼 빛을 모아 송진이 많은 마른 솔잎에 불을 붙일 수 있습니다. 불 사용이 허가된 관리형 캠핑장에서만 캠핑하세요.'),
 }
-DRIVE_SLUGS = {'thue-xe-may-da-lat', 'thue-xe-da-lat', 'thue-xe-tu-lai-da-lat', 'thue-xe-o-to-da-lat', 'thue-xe-dien-da-lat',
+DRIVE_SLUGS = {'san-bay-lien-khuong-ve-da-lat', 'thue-xe-may-da-lat', 'thue-xe-da-lat', 'thue-xe-tu-lai-da-lat', 'thue-xe-o-to-da-lat', 'thue-xe-dien-da-lat',
                'thue-xe-khong-can-bang-lai-da-lat', 'di-da-lat-bang-gi', 'deo-ta-nung-da-lat', 'xe-jeep-da-lat', 'san-may-da-lat', 'lich-trinh-da-lat', 'thue-xe-da-lat-di-nha-trang'}
 DRIVE = {
     'vi': '🛑 <b>Đi đèo dốc:</b> kiểm tra phanh, lốp trước khi đi; không nhận xe thuê quá cũ; xe số về số thấp, xe ga mớm ga giữ 20–30 km/h và không bóp phanh liên tục. Xem <a href="/blog/di-deo-doc-da-lat-an-toan/">cách đi đèo dốc Đà Lạt an toàn</a>.',

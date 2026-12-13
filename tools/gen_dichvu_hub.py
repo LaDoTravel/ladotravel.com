@@ -37,6 +37,7 @@ BODY = '''
 <h2 id="t4">Đi lại, đến Đà Lạt</h2>
 <div class="go">
 <div><h3><a href="../di-da-lat-bang-gi/index.html">Đi Đà Lạt bằng gì?</a></h3><p>Máy bay, xe giường nằm, ô tô tự lái – thời gian, chi phí.</p></div>
+<div><h3><a href="../san-bay-lien-khuong-ve-da-lat/index.html">Sân bay Liên Khương về Đà Lạt</a></h3><p>30 km, 35–50 phút; xe đưa đón 4 chỗ khoảng 250.000–330.000 đ, taxi, Grab, xe buýt – nên chọn gì.</p></div>
 <div><h3><a href="../thue-xe-o-to-da-lat/index.html#t3">Đưa đón sân bay Liên Khương</a></h3><p>Xe riêng 7 chỗ khoảng 400.000–450.000 đ/chiều (giá tham khảo 2026).</p></div>
 </div>
 <h2 id="t5">Liên hệ nhanh</h2>
