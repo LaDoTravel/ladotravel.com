@@ -21,6 +21,7 @@ BODY = '''
 <div><h3><a href="../thue-xe-dien-da-lat/index.html">Thuê xe điện (ô tô điện VF3…)</a></h3><p>VF3 khoảng 500.000–650.000 đ/ngày, VF5, VF8; pin khi leo dốc, trạm sạc nhanh, giá sạc, xe máy điện.</p></div>
 <div><h3><a href="../thue-xe-khong-can-bang-lai-da-lat/index.html">Thuê xe không cần bằng lái</a></h3><p>Xe 50cc, xe máy điện nhỏ, xe đạp – loại nào hợp pháp, mức phạt, xe 50cc leo dốc thế nào, và đi bằng gì khi không có bằng.</p></div>
 <div><h3><a href="../thue-xe-dap-da-lat/index.html">Thuê xe đạp</a></h3><p>Xe đạp đơn quanh hồ Xuân Hương khoảng 30.000–50.000 đ/giờ, xe đạp đôi khoảng 60.000–80.000 đ/giờ; xe đạp điện, tour xe đạp địa hình, nơi thuê.</p></div>
+<div><h3><a href="../xe-jeep-da-lat/index.html">Xe jeep Đà Lạt</a></h3><p>Jeep lên đỉnh Radar Langbiang khoảng 120.000 đ/người hoặc 720.000 đ/xe 6 chỗ, jeep Làng Cù Lần, Mộng Đào Nguyên; tour jeep địa hình.</p></div>
 </div>
 <h2 id="t2">Thuê đồ, máy ảnh chụp check-in</h2>
 <div class="go">

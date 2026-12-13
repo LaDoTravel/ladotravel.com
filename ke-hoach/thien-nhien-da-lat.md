@@ -218,7 +218,7 @@ CỤM A – THUÊ XE (trụ: thue-xe-da-lat)
 - [x] thue-xe-dien-da-lat – "thuê ô tô điện đà lạt" / "thuê xe điện đà lạt" (phụ: giá VF3, trạm sạc, giá sạc, giấy tờ, xe máy điện, đi Langbiang) (13/12/2026)
 - [x] thue-xe-khong-can-bang-lai-da-lat – "thuê xe đà lạt không cần bằng lái" (phụ: xe 50cc, Cub 50, mức phạt, xe đạp, khách nước ngoài, đi bằng gì) (13/12/2026) – mục 50cc chỉ có 1 nơi theo VinWonders, chưa kiểm Google Maps: vòng Chrome nên kiểm và thêm vào danh bạ
 - [x] thue-xe-dap-da-lat – "thuê xe đạp đà lạt" (phụ: giá, xe đạp đôi hồ Xuân Hương, ở đâu, có mệt không, cọc, tour xe đạp, xe đạp điện) (13/12/2026) – Phat Tire Ventures, Dalat Adventure Tours lấy từ Decathlon, chưa kiểm Google Maps: vòng Chrome nên kiểm và thêm vào danh bạ
-- [ ] xe-jeep-da-lat – "xe jeep đà lạt" / "thuê xe jeep đà lạt": Langbiang, đồi săn mây, Cù Lần – giá theo tuyến
+- [x] xe-jeep-da-lat – "xe jeep đà lạt" / "thuê xe jeep đà lạt" (phụ: giá jeep Langbiang, bao lâu, Cù Lần, ở đâu, trẻ em, đi bộ hay jeep, tour jeep) (13/12/2026) – chưa có danh bạ đơn vị tour jeep: vòng Chrome nên tìm trên Google Maps (“Dalat jeep tour”) và thêm vào danh bạ
 - [ ] thue-xe-da-lat-di-nha-trang – "thuê xe đà lạt đi nha trang" (+ Mũi Né, Phan Thiết): giá xe riêng, xe ghép, đèo Khánh Lê, thời gian
 
 CỤM B – ĐI LẠI, SÂN BAY (trụ: di-da-lat-bang-gi – bài có sẵn, thêm link xuống các bài con)
