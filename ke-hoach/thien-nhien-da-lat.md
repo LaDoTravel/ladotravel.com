@@ -127,7 +127,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 - [x] Thác Pongour (bài riêng) – /blog/thac-pongour/ (đăng 12/12/2026; xã Tân Hội theo báo Lâm Đồng 3/2026, Tân Thành cũ; vé 20k tham khảo; giờ nguồn lệch 7–17/8–18; sửa "Ninh Gia" trong bài thác Đà Lạt)
 - [-] Thác Liên Khương – bỏ: Lâm Đồng đã chấm dứt hoạt động dự án khu du lịch thác Liên Khương (tin CafeLand), không còn là điểm du lịch hoạt động (kiểm tra 12/12/2026)
 - [-] Thác Bảo Đại – Jráiblian (xã Tà Hine) – bỏ (kiểm tra 13/12/2026): khu du lịch bỏ hoang từ khoảng 2022, cổng chính đóng, không người quản lý, không biện pháp an toàn (localvietnam.com cập nhật 5/2026; Đại Đoàn Kết 11/2025: cây cỏ mọc um tùm) → không phải điểm đang hoạt động; viết lại nếu có đơn vị mở lại
-- [ ] Samten Hills – Đồi Thiền (Google ghi Đơn Dương)
+- [x] Samten Hills Dalat – /blog/samten-hills-da-lat/ (đăng 13/12/2026; thôn Kambute, xã Đơn Dương – Tu Tra cũ theo NQ 1671; vé ngày 250k/180k khớp nhiều nguồn 2025–2026, combo theo bảng 2/2025; 6:00–20:00, quầy vé đóng 18:00; khoảng cách Đà Lạt nguồn lệch 30–44 km; TN 2 – kiến trúc tôn giáo, ghi rõ trong bài; chưa thêm CONTACT vì chưa kiểm được hotline chính thức)
 
 ## D. Lâm Đồng ngoài Đà Lạt – vùng Bảo Lộc, Di Linh, Đạ Huoai, Cát Tiên
 22. [x] Khu du lịch thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
