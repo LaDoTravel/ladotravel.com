@@ -205,7 +205,14 @@ def ga_block(lg):
             'else if(a.classList.contains("share")){ev=a.classList.contains("sv-on")||/L\u01b0u|Save|\uc800\uc7a5/.test(a.textContent)?"luu_bai":"chia_se"}'
             'else if(h.indexOf("http")===0&&h.indexOf(location.host)<0){ev="link_ngoai";lab=h}'
             'if(ev)gtag("event",ev,{nhan:lab,trang:location.pathname})},true);</script>'
-            '<p class="ganote">%s</p><!-- /ga -->') % (GA_ID, GA_ID, GA[lg])
+            '<!-- /ga -->') % (GA_ID, GA_ID)
+
+
+PRV = {
+    'vi': ('<a href="/gioi-thieu/">Giới thiệu LaDo Travel</a>', '/quyen-rieng-tu/', 'Quyền riêng tư'),
+    'en': ('<a href="/en/about/">About LaDo Travel</a>', '/en/privacy/', 'Privacy'),
+    'ko': ('<a href="/en/about/">About LaDo Travel</a>', '/en/privacy/', '개인정보 보호'),
+}
 
 
 TRUST = {
@@ -236,8 +243,11 @@ def run():
             s = re.sub(r'<!-- pwa -->.*?<!-- /pwa -->\n?', '', s, flags=re.S)
             s = re.sub(r'<!-- trust -->.*?<!-- /trust -->', '', s, flags=re.S)
             s = re.sub(r'<!-- ga -->.*?<!-- /ga -->', '', s, flags=re.S)
+            s = re.sub(r'<!-- prv -->.*?<!-- /prv -->', '', s, flags=re.S)
             if GA_ID:
                 s = s.replace('</footer>', ga_block(lg) + '</footer>', 1)
+                about, purl, plab = PRV[lg]
+                s = s.replace(about, about + '<!-- prv --> · <a href="%s">%s</a><!-- /prv -->' % (purl, plab), 1)
             if re.search(r'/blog/[a-z0-9-]+/index\.html$', p.replace(os.sep, '/')) and '<main class="prose"' in s and 'class="ahead' in s:
                 s = s.replace('</main>', TRUST[lg] + '</main>', 1)
             s = s.replace('<link rel="apple-touch-icon" href="/logo.png">', '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
