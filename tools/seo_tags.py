@@ -52,7 +52,18 @@ MAPQ = {
     'vuon-cam-tu-cau-trai-mat-da-lat': 'Vườn cẩm tú cầu Trại Mát Đà Lạt',
     'vuon-hoa-thanh-pho-da-lat': 'Vườn hoa thành phố Đà Lạt',
     'vuon-quoc-gia-bidoup-nui-ba': 'Vườn quốc gia Bidoup Núi Bà',
+    'the-florest-hoa-trong-rung-da-lat': 'The Florest Hoa Trong Rừng Tà Nung',
+    'cao-nguyen-hoa-da-lat': 'Cao Nguyên Hoa Đà Lạt',
+    'dinh-bao-dai-da-lat': 'Dinh III Bảo Đại Đà Lạt',
+    'doi-co-hong-da-lat': 'Đồi Cỏ Hồng Đà Lạt',
+    'doi-da-phu-da-lat': 'Đồi Đa Phú Đà Lạt',
+    'doi-du-sinh-da-lat': 'Đồi Du Sinh Đà Lạt',
+    'doi-thien-phuc-duc-da-lat': 'Đồi Thiên Phúc Đức Đà Lạt',
+    'thung-lung-tinh-yeu-doi-mong-mo': 'Thung Lũng Tình Yêu Đà Lạt',
+    'deo-ta-nung-da-lat': 'Đèo Tà Nung Đà Lạt',
+    'dao-phu-quy': 'Đảo Phú Quý',
 }
+# Không thêm nút chỉ đường cho điểm đang cấm/rào (vd. dinh-pinhatt-da-lat).
 # Liên hệ chính thức (Google Maps, xem 13/12/2026): slug -> [(tên, điện thoại, website)]
 CONTACT = {
     'thac-da-lat': [('KDL thác Datanla', '+84981166068', 'https://dalattourist.com.vn/'), ('KDL thác Prenn', '+84949753587', '')],
@@ -265,7 +276,7 @@ def run():
                     s = s[:m.start()] + '<!-- safe -->' + blocks + '<!-- /safe -->' + s[m.start():]
             if slug in CONTACT:
                 s = re.sub(r'(<p class="lede">.*?</p>)', lambda m: m.group(1) + contact_html(slug, lang), s, count=1, flags=re.S)
-            if slug in MAPQ and 'google.com/maps' not in s:
+            if slug in MAPQ:
                 import urllib.parse
                 u = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(MAPQ[slug])
                 tag = '<!-- map --><p class="mapbtn"><a href="%s" target="_blank" rel="noopener" title="%s">%s</a></p><!-- /map -->' % (u, esc(MAPQ[slug]), MAPL[lang])
