@@ -29,6 +29,31 @@ TAG = {'vi': 'Cẩm nang du lịch Đà Lạt – Lâm Đồng',
        'en': 'Da Lat & Lam Dong travel guide',
        'ko': '달랏 · 람동 여행 가이드'}
 _logo = None
+# Bài về MỘT địa điểm: nút chỉ đường Google Maps ngay dưới đoạn mở đầu (vi/en/ko cùng slug).
+MAPQ = {
+    'cap-treo-da-lat-thien-vien-truc-lam': 'Ga cáp treo Đà Lạt',
+    'cho-dem-da-lat': 'Chợ đêm Đà Lạt',
+    'doi-che-cau-dat': 'Đồi chè Cầu Đất Đà Lạt',
+    'doi-che-tam-chau-bao-loc': 'Đồi chè Tâm Châu Bảo Lộc',
+    'ga-da-lat': 'Ga Đà Lạt',
+    'ho-ta-dung': 'Hồ Tà Đùng',
+    'ho-tuyen-lam-da-lat': 'Hồ Tuyền Lâm Đà Lạt',
+    'ho-xuan-huong-da-lat': 'Hồ Xuân Hương Đà Lạt',
+    'khu-du-lich-la-phong-da-lat': 'Khu du lịch Lá Phong Đà Lạt',
+    'khu-du-lich-rung-madagui': 'Khu du lịch rừng Madagui',
+    'lang-cu-lan-da-lat': 'Làng Cù Lần Đà Lạt',
+    'lang-hoa-van-thanh-da-lat': 'Làng hoa Vạn Thành Đà Lạt',
+    'mong-dao-nguyen-da-lat': 'Mộng Đào Nguyên Đà Lạt',
+    'nui-langbiang-da-lat': 'Khu du lịch Langbiang Đà Lạt',
+    'thac-bobla-di-linh': 'Thác Bobla Di Linh',
+    'thac-dambri-bao-loc': 'Thác Đambri Bảo Lộc',
+    'thac-pongour': 'Thác Pongour Lâm Đồng',
+    'thung-lung-vang-ho-suoi-vang': 'Thung Lũng Vàng Đà Lạt',
+    'vuon-cam-tu-cau-trai-mat-da-lat': 'Vườn cẩm tú cầu Trại Mát Đà Lạt',
+    'vuon-hoa-thanh-pho-da-lat': 'Vườn hoa thành phố Đà Lạt',
+    'vuon-quoc-gia-bidoup-nui-ba': 'Vườn quốc gia Bidoup Núi Bà',
+}
+MAPL = {'vi': '📍 Chỉ đường Google Maps', 'en': '📍 Directions on Google Maps', 'ko': '📍 구글 지도 길찾기'}
 
 
 def logo():
@@ -141,6 +166,14 @@ def run():
                 s = s.replace(m.group(0), '<meta name="description" content="%s">' % esc(nd).replace('&#x27;', "'"), 1)
         rel = os.path.relpath(os.path.dirname(p), ROOT).replace(os.sep, '/')
         is_art = re.fullmatch(r'(en/|ko/)?blog/[a-z0-9-]+', rel) is not None
+        if is_art:
+            slug = rel.rsplit('/', 1)[-1]
+            s = re.sub(r'<!-- map -->.*?<!-- /map -->', '', s, flags=re.S)
+            if slug in MAPQ and 'google.com/maps' not in s:
+                import urllib.parse
+                u = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(MAPQ[slug])
+                tag = '<!-- map --><p class="mapbtn"><a href="%s" target="_blank" rel="noopener" title="%s">%s</a></p><!-- /map -->' % (u, esc(MAPQ[slug]), MAPL[lang])
+                s = re.sub(r'(<p class="lede">.*?</p>)', lambda m: m.group(1) + tag, s, count=1, flags=re.S)
         if is_art and 'property="og:type" content="article"' in s:
             dp = re.search(r'"datePublished":\s*"([^"]+)"', s)
             dm = re.search(r'"dateModified":\s*"([^"]+)"', s)

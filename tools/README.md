@@ -22,3 +22,5 @@
 
 ## Thẻ SEO (tools/seo_tags.py)
 Tự chạy cuối ui_ux.run(): ảnh chia sẻ og.png riêng cho từng bài (vẽ từ og:title), meta description cắt ≤158 ký tự (bản đầy đủ giữ ở og:description), tiêu đề >65 ký tự bỏ đuôi " | LaDo", thêm article:published_time/modified_time. Không cần làm tay.
+
+- Nút "📍 Chỉ đường Google Maps": thêm slug + tên tìm vào MAPQ trong tools/seo_tags.py (bài mới có link Google Maps trong bài thì không cần).
