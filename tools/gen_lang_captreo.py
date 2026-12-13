@@ -24,7 +24,7 @@ en_body = '''<h2 id="t1">Quick facts</h2>
 
 <h2 id="t2">Da Lat cable car: tickets and hours</h2>
 <p>This is the only cable car in Da Lat. The lower station sits on <b>Robin Hill</b>, which is itself a good viewpoint over the city. Each cabin holds about 4 people and glides over pine forest, vegetable terraces and greenhouses to the upper station on Phung Hoang mountain, right next to the monastery gate. One ride takes about 12–15 minutes.</p>
-<ul><li><b>Adult tickets:</b> 2025–2026 sources list about 100,000–120,000 VND one way and 120,000–150,000 VND return.</li>
+<ul><li><b>Adult tickets:</b> 2025–2026 sources list about 120,000 VND one way and 150,000 VND return.</li>
 <li><b>Children:</b> priced by height; according to Klook, children from about 1.31 m pay the adult fare, and children 1.09 m or shorter ride free.</li>
 <li><b>Hours:</b> Monday, Tuesday, Wednesday and Friday about 7:30–11:45 and 13:00–17:00 (lunch break). Saturday and Sunday run non-stop 7:30–17:00. <b>Thursday is mornings only</b> (until about 11:45); the afternoon is closed for maintenance. The last ride is usually 15–45 minutes before closing.</li>
 <li><b>Weather:</b> strong wind or thunderstorms can pause the cable car – in the rainy season, go in the morning.</li></ul>
@@ -62,7 +62,7 @@ en_body = '''<h2 id="t1">Quick facts</h2>
 
 <h2 id="t6">Reference costs</h2>
 <div class="tblwrap"><table><thead><tr><th>Item</th><th>Approximate cost per person</th></tr></thead><tbody>
-<tr><td>Cable car, one way (adult)</td><td>About 100,000–120,000 VND</td></tr>
+<tr><td>Cable car, one way (adult)</td><td>About 120,000 VND</td></tr>
 <tr><td>Cable car, return (adult)</td><td>About 120,000–150,000 VND</td></tr>
 <tr><td>Truc Lam Monastery</td><td>Free</td></tr>
 <tr><td>Sightseeing boat on Tuyen Lam Lake</td><td>About 300,000–500,000 VND per trip (about 15 people), shared by the group</td></tr>
@@ -84,7 +84,7 @@ en_body = '''<h2 id="t1">Quick facts</h2>
 '''
 
 en_faq = [
-    ('How much is the Da Lat cable car?', 'According to travel sites updated in 2025–2026, adult tickets are about 100,000–120,000 VND one way and 120,000–150,000 VND return; children have separate prices, and children shorter than about 1.1 m usually ride free. Prices change over time, so check the board at the Robin Hill station.'),
+    ('How much is the Da Lat cable car?', 'According to travel sites updated in 2025–2026, adult tickets are about 120,000 VND one way and 150,000 VND return; children have separate prices, and children shorter than about 1.1 m usually ride free. Prices change over time, so check the board at the Robin Hill station.'),
     ('What are the Da Lat cable car hours? Is it closed any day?', 'Weekdays about 7:30–11:45 and 13:00–17:00 (lunch break); Saturday and Sunday non-stop 7:30–17:00. On Thursday afternoons it closes for maintenance and only runs in the morning. Strong wind or storms can pause it.'),
     ('Is there an entrance fee for Truc Lam Monastery?', 'No. Truc Lam Monastery is free to enter and donations are welcome. Dress modestly, keep quiet, take off your shoes before entering the main hall and ask before filming or taking photos there.'),
     ('How far is it from the monastery down to Tuyen Lam Lake?', 'A stone stairway through the pine forest takes about 15–20 minutes going down. Climbing back up is tiring; older visitors or families with small children should call a car from the boat pier instead.'),
@@ -122,7 +122,7 @@ ko_body = '''<h2 id="t1">한눈에 보기</h2>
 
 <h2 id="t2">달랏 케이블카: 요금과 운행 시간</h2>
 <p>달랏에 하나뿐인 케이블카입니다. 출발역은 <b>로빈 언덕</b>에 있는데, 이 언덕 자체가 시내를 내려다보기 좋은 전망대입니다. 캐빈 하나에 약 4명이 타고 소나무 숲, 채소밭, 비닐하우스 위를 지나 선원 정문 바로 옆 풍황 산 정류장에 도착합니다. 한 번 타는 데 약 12–15분 걸립니다.</p>
-<ul><li><b>성인 요금:</b> 2025–2026년 자료 기준 편도 약 100,000–120,000동, 왕복 약 120,000–150,000동.</li>
+<ul><li><b>성인 요금:</b> 2025–2026년 자료 기준 편도 약 120,000동, 왕복 약 150,000동.</li>
 <li><b>어린이:</b> 키에 따라 요금이 다릅니다. Klook에 따르면 약 1.31m 이상은 성인 요금, 1.09m 이하는 무료입니다.</li>
 <li><b>운행 시간:</b> 월·화·수·금 약 7:30–11:45, 13:00–17:00 (점심 휴식). 토·일은 7:30–17:00 쉬지 않고 운행. <b>목요일은 오전만</b> 운행(약 11:45까지)하고 오후는 정비로 쉽니다. 마지막 탑승은 보통 마감 15–45분 전입니다.</li>
 <li><b>날씨:</b> 강풍이나 뇌우 때는 운행이 잠시 멈출 수 있으니 우기에는 오전에 가세요.</li></ul>
@@ -160,7 +160,7 @@ ko_body = '''<h2 id="t1">한눈에 보기</h2>
 
 <h2 id="t6">예상 비용</h2>
 <div class="tblwrap"><table><thead><tr><th>항목</th><th>1인 참고 금액</th></tr></thead><tbody>
-<tr><td>케이블카 편도 (성인)</td><td>약 100,000–120,000동</td></tr>
+<tr><td>케이블카 편도 (성인)</td><td>약 120,000동</td></tr>
 <tr><td>케이블카 왕복 (성인)</td><td>약 120,000–150,000동</td></tr>
 <tr><td>쭉람 선원</td><td>무료</td></tr>
 <tr><td>뚜옌럼 호수 관광 보트</td><td>회당 약 300,000–500,000동 (약 15명), 일행이 나눠 냄</td></tr>
@@ -182,7 +182,7 @@ ko_body = '''<h2 id="t1">한눈에 보기</h2>
 '''
 
 ko_faq = [
-    ('달랏 케이블카 요금은 얼마인가요?', '2025–2026년 여행 사이트 기준 성인 편도 약 100,000–120,000동, 왕복 약 120,000–150,000동이며, 어린이는 별도 요금이고 키 약 1.1m 미만은 보통 무료입니다. 시기에 따라 바뀌니 로빈 언덕 역의 요금표를 확인하세요.'),
+    ('달랏 케이블카 요금은 얼마인가요?', '2025–2026년 여행 사이트 기준 성인 편도 약 120,000동, 왕복 약 150,000동이며, 어린이는 별도 요금이고 키 약 1.1m 미만은 보통 무료입니다. 시기에 따라 바뀌니 로빈 언덕 역의 요금표를 확인하세요.'),
     ('달랏 케이블카는 몇 시에 운행하고, 쉬는 날이 있나요?', '평일 약 7:30–11:45, 13:00–17:00 (점심 휴식), 토·일은 7:30–17:00 쉬지 않고 운행합니다. 목요일 오후는 정비로 쉬고 오전만 운행합니다. 강풍이나 폭우 때는 잠시 멈출 수 있습니다.'),
     ('쭉람 선원은 입장료가 있나요?', '없습니다. 쭉람 선원은 무료이며 자율적으로 시주할 수 있습니다. 단정하게 입고, 조용히 하고, 대웅전에 들어가기 전 신발을 벗고, 촬영 전에는 먼저 물어보세요.'),
     ('선원에서 뚜옌럼 호수까지 얼마나 걸리나요?', '소나무 숲 사이 돌계단으로 내려가는 데 약 15–20분 걸립니다. 다시 올라오기는 힘들어서 어르신이나 어린아이와 함께라면 선착장에서 차를 부르는 것이 좋습니다.'),

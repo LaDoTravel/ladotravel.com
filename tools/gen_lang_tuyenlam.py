@@ -79,7 +79,7 @@ en_body = f'''<h2 id="t1">Quick facts</h2>
 <tr><td>Motorboat around the lake</td><td>About 400,000 VND (1–2 people), 500,000 VND (3–5), 600,000–800,000 VND (6–11)</td></tr>
 <tr><td>Kayak / SUP tour, about 3 hours</td><td>From about 410,000–430,000 VND per person</td></tr>
 <tr><td>Full-day Pinhatt trek + kayak tour</td><td>About 900,000 VND and up per person, depending on operator and group size</td></tr>
-<tr><td>Robin Hill cable car, one way</td><td>About 100,000–120,000 VND per adult</td></tr>
+<tr><td>Robin Hill cable car, one way</td><td>About 120,000 VND per adult</td></tr>
 <tr><td>Scooter rental in Da Lat</td><td>About 80,000–120,000 VND per day</td></tr>
 </tbody></table></div>
 <p>One person riding a scooter, walking by the lake and sharing a boat with a group usually spends about 200,000–300,000 VND for half a day. Prices can rise at holidays and Tet.</p>
@@ -194,7 +194,7 @@ ko_body = f'''<h2 id="t1">한눈에 보기</h2>
 <tr><td>모터보트 호수 투어</td><td>약 400,000동 (1–2명), 500,000동 (3–5명), 600,000–800,000동 (6–11명)</td></tr>
 <tr><td>카약·SUP 투어 약 3시간</td><td>1인 약 410,000–430,000동부터</td></tr>
 <tr><td>핀핫 트레킹 + 카약 하루 투어</td><td>업체와 인원에 따라 1인 약 900,000동 이상</td></tr>
-<tr><td>로빈 언덕 케이블카 편도</td><td>성인 약 100,000–120,000동</td></tr>
+<tr><td>로빈 언덕 케이블카 편도</td><td>성인 약 120,000동</td></tr>
 <tr><td>달랏 오토바이 대여</td><td>하루 약 80,000–120,000동</td></tr>
 </tbody></table></div>
 <p>혼자 오토바이로 가서 호숫가를 걷고 다른 일행과 보트를 나눠 타면 반나절에 약 200,000–300,000동이면 됩니다. 연휴와 뗏에는 요금이 오를 수 있습니다.</p>

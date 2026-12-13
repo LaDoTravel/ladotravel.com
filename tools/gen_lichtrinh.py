@@ -88,6 +88,7 @@ BODY = '''
 <li>Chiều: ''' + L('the-florest-hoa-trong-rung-da-lat', 'The Florest – Hoa Trong Rừng') + ''', ở lại đến khoảng 16:00 – 17:30 ngắm hoàng hôn rồi về trước khi trời tối (đường rừng không có đèn).</li>
 </ol>
 <p>Mùa mưa đèo Tà Nung và đường đất có thể sạt, trơn – xem tin thời tiết trước khi đi.</p>
+<p>Muốn nối sang hướng bắc (Langbiang, Thung Lũng Vàng) mà không vòng qua trung tâm: đi tuyến <strong>Cam Ly – Phước Thành</strong> dài 8,9 km, đã thảm nhựa và thông xe từ 7/2026.</p>
 
 <h2 id="t8">Tuyến 7 – Đi xa: thác Pongour</h2>
 <p class="tip">⏱ ít nhất nửa ngày · 📍 khoảng 45–50 km, chừng 1 giờ đi xe · 🕖 mở khoảng 7:00 – 17:00</p>
@@ -120,7 +121,7 @@ FAQ = [
 READ = [('lich-trinh-da-lat-3-ngay-2-dem', 'Lịch trình Đà Lạt 3 ngày 2 đêm tự túc'), ('lich-trinh-da-lat-mui-ne-5-ngay', 'Lịch trình Đà Lạt – Mũi Né 5 ngày 4 đêm'),
         ('da-lat-co-gi-choi', 'Đà Lạt có gì chơi? 20 điểm đến'), ('san-may-da-lat', 'Săn mây Đà Lạt: đi đâu, mấy giờ'),
         ('tour-da-lat-1-ngay', 'Tour Đà Lạt 1 ngày'), ('thue-xe-da-lat', 'Thuê xe Đà Lạt'), ('da-lat-thang-nao-dep-nhat', 'Đà Lạt tháng nào đẹp nhất?')]
-SRC = [('MIA.vn – Cáp treo Đà Lạt (10/2025)', 'https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550'),
+SRC = [('SGGP – Thông tuyến đường Cam Ly – Phước Thành (7/2026)','https://www.sggp.org.vn/thong-tuyen-duong-cam-ly-phuoc-thanh-ket-noi-cac-diem-du-lich-da-lat-post860972.html'),('MIA.vn – Cáp treo Đà Lạt (10/2025)', 'https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550'),
        ('Travel.com.vn – Thung Lũng Vàng Đà Lạt (9/2026)', 'https://travel.com.vn/tin-tuc-du-lich/thung-lung-vang-da-lat-v18554.aspx'),
        ('VinWonders – Đồi chè Cầu Đất Đà Lạt', 'https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/'),
        ('CafeF – Vé tàu Đà Lạt – Trại Mát (11/2026)', 'https://cafef.vn/tin-vui-cho-toan-bo-nguoi-dan-o-tinh-rong-nhat-viet-nam-188261102111907286.chn'),
