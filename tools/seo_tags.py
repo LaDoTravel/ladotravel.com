@@ -111,6 +111,20 @@ FOREST = {
            '긴바지, 바짓단을 덮는 긴 양말, 막힌 신발을 착용하고 양말과 바짓단에 벌레 기피제를 뿌리세요. 정해진 길로만 다니고, 풀숲 대신 관광지·카페·휴게소 화장실을 이용하며, 허가된 곳에서만 캠핑하세요. '
            '거머리가 붙으면 세게 떼지 말고 손톱으로 입 쪽부터 밀어 떼어낸 뒤 씻고 소독하세요 – 불편하지만 위험한 경우는 드뭅니다.'),
 }
+FIRE_SLUGS = FOREST_SLUGS | {'ho-tuyen-lam-da-lat', 'doi-co-hong-da-lat', 'san-may-da-lat', 'dinh-pinhatt-da-lat', 'lich-trinh-da-lat'}
+FIRE = {
+    'vi': ('🔥 <b>Mùa khô trong rừng thông (khoảng tháng 12 – 4):</b> đây là cao điểm nguy cơ cháy rừng ở Đà Lạt – lớp lá thông rụng khô rất dễ bắt lửa, và mùa khô 2026 – 2027 được dự báo khô hạn kéo dài. '
+           'Đầu mùa khô, các ban quản lý rừng thường chủ động <b>xử lý thực bì (đốt có kiểm soát)</b> và mở đường băng cản lửa: nếu thấy khói ở rìa rừng thông có người trông coi thì đó thường là việc này, không cần hoảng. '
+           'Nếu thấy lửa cháy không có ai trông, hãy tránh xa, đi ngược chiều gió và gọi <b>114</b>. Du khách xin đừng đốt lửa, nướng BBQ hay thắp nến trong rừng thông, không vứt tàn thuốc, '
+           'và chỉ cắm trại ở khu có dịch vụ, nơi được phép dùng lửa – không cắm trại tự phát.'),
+    'en': ('🔥 <b>Dry season in the pine forests (about December – April):</b> this is the peak forest-fire risk period around Da Lat – dry pine needles catch fire very easily, and the 2026 – 2027 dry season is forecast to be long and dry. '
+           'Early in the dry season, forest managers often carry out <b>controlled burning of undergrowth</b> and cut firebreaks: smoke at a pine-forest edge with workers nearby is usually this, no need to panic. '
+           'If you see an unattended fire, move away upwind and call <b>114</b>. Please do not light fires, barbecue or candles in the pine forest, never drop cigarette butts, '
+           'and camp only at managed campsites where fire is permitted – no wild camping.'),
+    'ko': ('🔥 <b>건기의 소나무 숲(대략 12–4월):</b> 달랏 산불 위험이 가장 높은 시기로, 마른 솔잎은 불이 매우 잘 붙고 2026–2027년 건기는 길고 건조할 것으로 예보됐습니다. '
+           '건기 초 산림 관리 기관이 <b>통제된 하층 식생 태우기</b>와 방화선 작업을 하기도 하니, 사람이 지키는 숲 가장자리의 연기는 대개 이 작업이므로 놀라지 마세요. '
+           '지키는 사람 없는 불을 보면 바람이 불어오는 쪽으로 피하고 <b>114</b>에 신고하세요. 숲에서 불 피우기·바비큐·촛불은 삼가고 담배꽁초를 버리지 말며, 불 사용이 허가된 관리형 캠핑장에서만 캠핑하세요.'),
+}
 DRIVE_SLUGS = {'thue-xe-may-da-lat', 'thue-xe-da-lat', 'thue-xe-tu-lai-da-lat', 'thue-xe-o-to-da-lat', 'thue-xe-dien-da-lat',
                'thue-xe-khong-can-bang-lai-da-lat', 'di-da-lat-bang-gi', 'deo-ta-nung-da-lat', 'xe-jeep-da-lat', 'san-may-da-lat', 'lich-trinh-da-lat'}
 DRIVE = {
@@ -241,6 +255,8 @@ def run():
             blocks = ''
             if slug in FOREST_SLUGS:
                 blocks += '<p class="safe">%s</p>' % FOREST[lang]
+            if slug in FIRE_SLUGS:
+                blocks += '<p class="safe">%s</p>' % FIRE[lang]
             if slug in DRIVE_SLUGS and slug != 'di-deo-doc-da-lat-an-toan':
                 blocks += '<p class="safe">%s</p>' % DRIVE[lang]
             if blocks:

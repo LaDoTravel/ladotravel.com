@@ -262,3 +262,5 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 ## QUY TẮC THÔNG TIN THỰC TẾ (13/12/2026)
 - Đường đi: trước khi ghi "đường đất / đường xấu", xem đánh giá Google Maps sắp xếp "Mới nhất" (vài tháng gần đây). Ghi đúng điều khách gần đây kể (dễ đi khi khô, trơn khi mưa, để xe đi bộ bao xa…), kèm tháng/năm. Không ghi chung chung làm khách sợ bỏ điểm.
 - Liên hệ: khu du lịch có số điện thoại / website chính thức trên Google Maps → thêm vào CONTACT trong tools/seo_tags.py (hiện khung "📞 Liên hệ trực tiếp" dưới đoạn mở đầu, cả vi/en/ko). Không ghi link bán vé bên thứ ba, Shopee.
+
+- Khung an toàn tự động (tools/seo_tags.py): FOREST (vắt, ruồi vàng, vệ sinh, cắm trại), FIRE (mùa khô rừng thông, đốt thực bì có kiểm soát, gọi 114), DRIVE (đèo dốc). Bài mới có rừng thông / đi rừng / thuê xe thì thêm slug vào FOREST_SLUGS, FIRE_SLUGS, DRIVE_SLUGS.
