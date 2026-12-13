@@ -250,3 +250,10 @@ Còn làm dần:
 - "Đi kèm gần đó" (side trips của japan-guide): cuối bài điểm đến, 3–4 điểm gần nhau trong cùng khu vực + khoảng cách.
 - Bản đồ tất cả điểm đến (cần toạ độ đã kiểm chứng từng điểm) – để sau.
 - [x] Trang lịch trình dạng thẻ có thời lượng: /blog/lich-trinh-da-lat/ (13/12).
+
+## NGUYÊN TẮC PHÁP LÝ NỘI DUNG (13/12/2026 – Nghị định 147/2024)
+Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang thông tin điện tử tổng hợp. Để giữ đúng:
+1. Không mở mục "Tin tức", không đăng lại/viết lại bài báo ("tin Đà Lạt hôm nay", tường thuật sự kiện).
+2. Chỉ viết hướng dẫn thực tế cho người đi du lịch; bài sự kiện (lễ hội) viết dạng cẩm nang: đi lúc nào, xem ở đâu, mẹo.
+3. Tránh chủ đề thời sự, chính trị, xã hội.
+4. Không chép nguyên văn báo; chỉ lấy số liệu (giá, ngày, giờ), viết bằng lời mình và ghi nguồn.
