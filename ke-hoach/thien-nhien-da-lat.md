@@ -195,7 +195,7 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - [x] dinh-bao-dai-da-lat – en + ko (13/12/2026)
 - [x] vuon-quoc-gia-bidoup-nui-ba – en + ko (13/12/2026)
 - [x] doi-che-cau-dat – en + ko (13/12/2026)
-- Ưu tiên tiếp (khách nước ngoài hay tìm): di-da-lat-bang-gi
+- Ưu tiên tiếp (khách nước ngoài hay tìm): di-da-lat-bang-gi, lich-trinh-da-lat
 
 ## DỊCH VỤ: thuê xe, tour, thuê đồ – SƠ ĐỒ CỤM BÀI SEO (cập nhật 12/12/2026)
 Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
@@ -249,4 +249,4 @@ Còn làm dần:
 - Bài MỘT địa điểm: hộp "Thông tin nhanh" ngay đầu bài (địa chỉ xã/phường mới, giá vé, giờ mở cửa, cách trung tâm, thời gian nên dành, mùa đẹp) + nút "📍 Chỉ đường Google Maps" (https://www.google.com/maps/search/?api=1&query=<tên điểm + Lâm Đồng>). Bài mới làm luôn; bài cũ bổ sung dần khi sửa.
 - "Đi kèm gần đó" (side trips của japan-guide): cuối bài điểm đến, 3–4 điểm gần nhau trong cùng khu vực + khoảng cách.
 - Bản đồ tất cả điểm đến (cần toạ độ đã kiểm chứng từng điểm) – để sau.
-- Trang lịch trình dạng thẻ có thời lượng (nửa ngày / 1 ngày / 2 ngày) như japan-guide.
+- [x] Trang lịch trình dạng thẻ có thời lượng: /blog/lich-trinh-da-lat/ (13/12).
