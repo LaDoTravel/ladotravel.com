@@ -182,7 +182,7 @@ document.querySelectorAll('main a[href*="youtube.com/shorts/"]').forEach(functio
 
 
 # Google Analytics 4: điền mã đo G-XXXX vào đây (để trống = không gắn).
-GA_ID = ''
+GA_ID = 'G-WPN5VC1D7J'
 GA = {
     'vi': 'Web dùng Google Analytics để đếm lượt xem và lượt bấm (không thu tên, số điện thoại của bạn).',
     'en': 'This site uses Google Analytics to count page views and clicks (no names or phone numbers collected).',
