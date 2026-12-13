@@ -53,6 +53,47 @@ MAPQ = {
     'vuon-hoa-thanh-pho-da-lat': 'Vườn hoa thành phố Đà Lạt',
     'vuon-quoc-gia-bidoup-nui-ba': 'Vườn quốc gia Bidoup Núi Bà',
 }
+# Liên hệ chính thức (Google Maps, xem 13/12/2026): slug -> [(tên, điện thoại, website)]
+CONTACT = {
+    'thac-da-lat': [('KDL thác Datanla', '+84981166068', 'https://dalattourist.com.vn/'), ('KDL thác Prenn', '+84949753587', '')],
+    'nui-langbiang-da-lat': [('KDL Lang Biang', '+842633839456', 'https://dalattourist.com.vn/')],
+    'thung-lung-vang-ho-suoi-vang': [('Thung Lũng Vàng', '+84975152174', 'http://thunglungvang.vn/')],
+    'cap-treo-da-lat-thien-vien-truc-lam': [('KDL Cáp treo Đà Lạt', '+84966984212', ''), ('Thiền viện Trúc Lâm', '+842633827565', '')],
+    'vuon-hoa-thanh-pho-da-lat': [('Vườn hoa Đà Lạt', '+842633837771', 'https://vuonhoathanhphodalat.com.vn/')],
+    'thung-lung-tinh-yeu-doi-mong-mo': [('Đồi Mộng Mơ', '+842633821448', '')],
+    'cao-nguyen-hoa-da-lat': [('Cao Nguyên Hoa', '+84983855556', 'https://caonguyenhoadalat.com/')],
+    'the-florest-hoa-trong-rung-da-lat': [('The Florest', '+84986757906', 'http://theflorest.com.vn/')],
+    'khu-du-lich-la-phong-da-lat': [('KDL Lá Phong', '+84901233994', '')],
+    'vuon-cam-tu-cau-trai-mat-da-lat': [('Vườn cẩm tú cầu', '+84983814396', '')],
+    'vuon-quoc-gia-bidoup-nui-ba': [('VQG Bidoup – Núi Bà', '+842633747449', 'http://bidouptour.com/')],
+    'khu-du-lich-rung-madagui': [('Madagui', '+842633709444', 'http://www.madagui.com.vn/')],
+    'thac-dambri-bao-loc': [('KDL thác Đambri', '', 'http://dambri.com.vn/')],
+    'thac-bobla-di-linh': [('Thác Bobla', '+84945391616', '')],
+}
+CONL = {'vi': ('📞 Liên hệ trực tiếp', 'theo Google Maps, 12/2026'), 'en': ('📞 Contact directly', 'from Google Maps, Dec 2026'), 'ko': ('📞 직접 문의', '구글 지도 기준, 2026년 12월')}
+
+
+def fmt_phone(p):
+    d = '0' + p[3:] if p.startswith('+84') else p
+    if d.startswith('02') and len(d) == 11:
+        return '%s %s %s' % (d[:4], d[4:8], d[8:])
+    return '%s %s %s' % (d[:4], d[4:7], d[7:])
+
+
+def contact_html(slug, lang):
+    parts = []
+    for name, ph, web in CONTACT[slug]:
+        bits = []
+        if ph:
+            bits.append('<a href="tel:%s">%s</a>' % (ph, fmt_phone(ph)))
+        if web:
+            host = re.sub(r'^https?://(www\.)?', '', web).rstrip('/')
+            bits.append('<a href="%s" target="_blank" rel="noopener">%s</a>' % (web, host))
+        parts.append('<b>%s</b>: %s' % (esc(name), ' · '.join(bits)))
+    lab, note = CONL[lang]
+    return '<!-- contact --><p class="contact">%s – %s <small>(%s)</small></p><!-- /contact -->' % (lab, ' &nbsp;|&nbsp; '.join(parts), note)
+
+
 MAPL = {'vi': '📍 Chỉ đường Google Maps', 'en': '📍 Directions on Google Maps', 'ko': '📍 구글 지도 길찾기'}
 
 
@@ -169,6 +210,9 @@ def run():
         if is_art:
             slug = rel.rsplit('/', 1)[-1]
             s = re.sub(r'<!-- map -->.*?<!-- /map -->', '', s, flags=re.S)
+            s = re.sub(r'<!-- contact -->.*?<!-- /contact -->', '', s, flags=re.S)
+            if slug in CONTACT:
+                s = re.sub(r'(<p class="lede">.*?</p>)', lambda m: m.group(1) + contact_html(slug, lang), s, count=1, flags=re.S)
             if slug in MAPQ and 'google.com/maps' not in s:
                 import urllib.parse
                 u = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(MAPQ[slug])

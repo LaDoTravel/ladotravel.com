@@ -26,7 +26,7 @@ BODY = '''
 <h2 id="t6">So với các đồi săn mây khác</h2><div class="tblwrap"><table><thead><tr><th></th><th>Thiên Phúc Đức</th><th>Đa Phú</th><th>Du Sinh</th></tr></thead><tbody>
 <tr><td>Hướng</td><td>Bắc, đối diện Langbiang</td><td>Tây bắc</td><td>Tây</td></tr>
 <tr><td>Cách trung tâm</td><td>~10 km</td><td>~10–12 km</td><td>~6 km</td></tr>
-<tr><td>Đường lên</td><td>Dễ nhất</td><td>Đất đá, dốc</td><td>Sỏi đá, qua nghĩa trang</td></tr>
+<tr><td>Đường lên</td><td>Dễ nhất (để xe ven đường, đi bộ 5–10 phút lối đất đỏ dốc, trơn khi mưa)</td><td>Đất đá, dốc</td><td>Sỏi đá, qua nghĩa trang</td></tr>
 <tr><td>Độ đông</td><td>Đông nhất</td><td>Vừa</td><td>Vắng</td></tr>
 </tbody></table></div><p>Đọc thêm: <a href="../doi-da-phu-da-lat/index.html">đồi Đa Phú</a> · <a href="../doi-du-sinh-da-lat/index.html">đồi Du Sinh</a>.</p>
 <h2 id="t7">Lưu ý</h2><ul><li>Mang áo khoác dày, giày đế bám, đèn pin.</li><li>Đi theo nhóm khi lên đồi lúc trời tối.</li><li>Không giẫm lên thông non, không bẻ cành; mang rác xuống.</li><li>Tôn trọng đất vườn của người dân dưới chân đồi, không đi tắt qua vườn.</li></ul>

@@ -7,7 +7,7 @@ DESC = ('Đồi Du Sinh là đồi thông hoang sơ phía tây Đà Lạt (phư�
         'đường đi qua nghĩa trang Du Sinh, đường đất dốc, nên đi theo nhóm – kinh nghiệm và lưu ý an toàn.')
 LEDE = ('<strong>Đồi Du Sinh</strong> là một ngọn đồi thông còn hoang sơ ở phía tây Đà Lạt, cách trung tâm khoảng 6 km, không bán vé và không có dịch vụ. '
         'Sáng sớm mùa khô, từ đỉnh đồi có thể thấy thành phố hiện ra sau lớp mây. Đổi lại, đường lên dốc, nhiều sỏi đá và phải đi qua nghĩa trang Du Sinh – '
-        'nơi này hợp với người quen chạy xe đường đồi và đi theo nhóm.')
+        'nơi này hợp với người quen chạy xe đường đồi và đi theo nhóm. Các đánh giá về đường trên Google Maps phần lớn đã 2–3 năm, chưa thấy thông tin làm đường mới – nên hỏi người dân địa phương trước khi lên.')
 TOC = [('t1','Tóm tắt nhanh'),('t2','Đồi Du Sinh có gì?'),('t3','Đường đi'),('t4','Mùa và giờ săn mây'),('t5','So với đồi Đa Phú'),('t6','Lưu ý an toàn'),('hoi-dap','Hỏi đáp')]
 BODY = '''
 <h2 id="t1">Tóm tắt nhanh</h2><div class="tblwrap"><table><thead><tr><th>Mục</th><th>Thông tin</th></tr></thead><tbody>
