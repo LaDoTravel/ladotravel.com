@@ -65,6 +65,7 @@ dialog.svd::backdrop{background:#0007}
 .svd li button{background:none;border:0;color:#999;font-size:18px;cursor:pointer}
 .svd p{padding:18px;margin:0;color:#666}
 .mapbtn{margin:-4px 0 18px}.mapbtn a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:#1d3a2c;color:#fff!important;font-weight:700;font-size:15px;text-decoration:none}.mapbtn a:hover{background:#2a5040}
+.ganote{font-size:12px;opacity:.6;margin:14px 0 0}
 .trust{margin:28px 0 8px;padding:14px 16px;border-radius:12px;background:#f3f6f4;border-left:4px solid #f3b631;font-size:15px;line-height:1.6}
 .trust a{font-weight:700}
 ul.rnext{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
@@ -180,6 +181,33 @@ document.querySelectorAll('main a[href*="youtube.com/shorts/"]').forEach(functio
 </script>'''
 
 
+# Google Analytics 4: điền mã đo G-XXXX vào đây (để trống = không gắn).
+GA_ID = ''
+GA = {
+    'vi': 'Web dùng Google Analytics để đếm lượt xem và lượt bấm (không thu tên, số điện thoại của bạn).',
+    'en': 'This site uses Google Analytics to count page views and clicks (no names or phone numbers collected).',
+    'ko': '이 사이트는 Google Analytics로 조회수와 클릭 수를 집계합니다(이름·전화번호는 수집하지 않음).',
+}
+
+
+def ga_block(lg):
+    if not GA_ID:
+        return ''
+    return ('<!-- ga --><script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>'
+            '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());'
+            'gtag("config","%s",{anonymize_ip:true});'
+            'document.addEventListener("click",function(e){var a=e.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"",ev=null,lab="";'
+            'if(h.indexOf("tel:")===0){ev="goi_dien";lab=h.slice(4)}'
+            'else if(h.indexOf("zalo.me")>-1){ev="mo_zalo";lab=h.split("/").pop()}'
+            'else if(h.indexOf("google.com/maps")>-1){ev="chi_duong";lab=(a.closest("tr")||a).textContent.trim().slice(0,80)}'
+            'else if(h.indexOf("m.me/")>-1){ev="nhan_messenger"}'
+            'else if(/youtube|facebook|tiktok|pinterest|instagram/.test(h)){ev="mo_mang_xa_hoi";lab=h}'
+            'else if(a.classList.contains("share")){ev=a.classList.contains("sv-on")||/L\u01b0u|Save|\uc800\uc7a5/.test(a.textContent)?"luu_bai":"chia_se"}'
+            'else if(h.indexOf("http")===0&&h.indexOf(location.host)<0){ev="link_ngoai";lab=h}'
+            'if(ev)gtag("event",ev,{nhan:lab,trang:location.pathname})},true);</script>'
+            '<p class="ganote">%s</p><!-- /ga -->') % (GA_ID, GA_ID, GA[lg])
+
+
 TRUST = {
     'vi': '<!-- trust --><aside class="trust">✍️ Bài viết do LaDo Travel tổng hợp từ nguồn chính thức (xem mục nguồn ở trên) và ghi ngày cập nhật; LaDo không nhận tiền để xếp hạng địa điểm hay đơn vị nào. <a href="/gioi-thieu/">Cách LaDo làm nội dung</a>.<br>Thấy thông tin sai hoặc đã thay đổi? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Nhắn LaDo qua Messenger</a> để sửa giúp người đi sau.</aside><!-- /trust -->',
     'en': '<!-- trust --><aside class="trust">✍️ Compiled by LaDo Travel from official sources (listed above) and dated; no one pays LaDo to rank a place or business. <a href="/en/about/">How we work</a>.<br>Spotted something wrong or out of date? <a href="https://m.me/ladotravel" rel="noopener" target="_blank">Message LaDo on Messenger</a> so we can fix it for the next traveller.</aside><!-- /trust -->',
@@ -207,6 +235,9 @@ def run():
             s = re.sub(r'<style>/\* ux-v1 \*/.*?</style>\n?', '', s, flags=re.S)
             s = re.sub(r'<!-- pwa -->.*?<!-- /pwa -->\n?', '', s, flags=re.S)
             s = re.sub(r'<!-- trust -->.*?<!-- /trust -->', '', s, flags=re.S)
+            s = re.sub(r'<!-- ga -->.*?<!-- /ga -->', '', s, flags=re.S)
+            if GA_ID:
+                s = s.replace('</footer>', ga_block(lg) + '</footer>', 1)
             if re.search(r'/blog/[a-z0-9-]+/index\.html$', p.replace(os.sep, '/')) and '<main class="prose"' in s and 'class="ahead' in s:
                 s = s.replace('</main>', TRUST[lg] + '</main>', 1)
             s = s.replace('<link rel="apple-touch-icon" href="/logo.png">', '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
