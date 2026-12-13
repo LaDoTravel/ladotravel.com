@@ -47,6 +47,7 @@ BODY = '''
 <tr><td>Đà Lạt – Mũi Né</td><td>Khoảng 2.100.000–2.300.000 đ</td></tr>
 <tr><td>Đà Lạt – TP.HCM</td><td>Khoảng 3.700.000–4.200.000 đ</td></tr>
 </tbody></table></div>
+<p>Chi tiết giá xe riêng, limousine ghép, tình trạng đèo Khánh Lê và đường đi Mũi Né: <a href="../thue-xe-da-lat-di-nha-trang/index.html">thuê xe Đà Lạt đi Nha Trang, Mũi Né</a>.</p>
 <p>Muốn đi tiếp xuống biển, xem <a href="../lich-trinh-da-lat-mui-ne-5-ngay/index.html">lịch trình Đà Lạt – Mũi Né 5 ngày</a> và <a href="../di-da-lat-bang-gi/index.html">đi Đà Lạt bằng gì</a>.</p>
 
 <h2 id="t5">Mẹo thuê xe uy tín</h2>
@@ -72,7 +73,7 @@ FAQ = [
  ('Thuê xe trong ngày ở Đà Lạt nên chọn loại nào?','Đi 1–2 người thì thuê xe máy theo ngày; gia đình, nhóm thì thuê xe 7 chỗ có tài xế đi city tour trọn ngày (khoảng 1,2 triệu đồng); không muốn tự lên lịch thì đi tour 1 ngày.'),
  ('Làm sao tìm nơi thuê xe uy tín ở Đà Lạt?','Chọn nơi có nhiều đánh giá tốt gần đây trên Google Maps, hỏi rõ giá trọn gói và phụ phí, chụp ảnh xe khi nhận, hỏi chính sách khi xe hỏng. Bài viết có danh sách nơi thuê kèm số điện thoại để liên hệ trực tiếp.'),
 ]
-READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt: giá từng dòng xe, thủ tục, cọc'),('thue-xe-dien-da-lat','Thuê xe điện Đà Lạt: VF3, trạm sạc'),('thue-xe-khong-can-bang-lai-da-lat','Thuê xe Đà Lạt không cần bằng lái: xe 50cc, xe đạp, mức phạt'),('thue-xe-dap-da-lat','Thuê xe đạp Đà Lạt: giá, xe đạp đôi, tour xe đạp'),('xe-jeep-da-lat','Xe jeep Đà Lạt: giá jeep Langbiang, Cù Lần, tour jeep'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
+READ = [('dich-vu-da-lat','Dịch vụ du lịch Đà Lạt: thuê xe, thuê đồ, tour'),('thue-xe-may-da-lat','Thuê xe máy Đà Lạt'),('thue-xe-o-to-da-lat','Thuê ô tô Đà Lạt: tự lái và có tài xế'),('thue-xe-tu-lai-da-lat','Thuê xe tự lái Đà Lạt: giá từng dòng xe, thủ tục, cọc'),('thue-xe-dien-da-lat','Thuê xe điện Đà Lạt: VF3, trạm sạc'),('thue-xe-khong-can-bang-lai-da-lat','Thuê xe Đà Lạt không cần bằng lái: xe 50cc, xe đạp, mức phạt'),('thue-xe-dap-da-lat','Thuê xe đạp Đà Lạt: giá, xe đạp đôi, tour xe đạp'),('xe-jeep-da-lat','Xe jeep Đà Lạt: giá jeep Langbiang, Cù Lần, tour jeep'),('thue-xe-da-lat-di-nha-trang','Thuê xe Đà Lạt đi Nha Trang, Mũi Né: giá, đèo Khánh Lê'),('tour-da-lat-1-ngay','Tour Đà Lạt 1 ngày'),
         ('thue-do-chup-anh-da-lat','Thuê đồ chụp ảnh Đà Lạt'),('di-da-lat-bang-gi','Đi Đà Lạt bằng gì?'),('lich-trinh-da-lat-3-ngay-2-dem','Lịch trình Đà Lạt 3 ngày 2 đêm')]
 SRC = [('Vietnamtourism – Danh bạ cho thuê xe Đà Lạt (khảo sát 10/2026)','https://www.vietnamtourism.com/vi/rent/da-lat'),
        ('LocalVietnam – Thuê xe có tài xế Đà Lạt (5/2026)','https://localvietnam.com/?p=129087'),
