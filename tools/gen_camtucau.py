@@ -27,7 +27,7 @@ BODY = '''
 <h2 id="t3">Đường đi</h2>
 <p>Từ trung tâm Đà Lạt, đi theo <strong>Quốc lộ 20</strong> về hướng Trại Mát (hướng đi Đơn Dương – Phan Rang). Đường đi ngang khu chùa Linh Phước (chùa Ve Chai). Trước và sau khu ga Trại Mát có biển chỉ dẫn rẽ vào thôn Lộc Quý; từ đó đi đường nhỏ vào vườn. Đi xe máy hoặc taxi khoảng 25 – 35 phút.</p>
 <ul><li>Các trang du lịch mô tả lối rẽ hơi khác nhau, nên <strong>lưu sẵn bản đồ</strong> và tìm “cẩm tú cầu Trại Mát” trên Google Maps; khi cần thì hỏi người dân.</li>
-<li>Đường vào vườn là đường làng hẹp, có đoạn đất – xe ô tô lớn khó quay đầu, mùa mưa dễ lầy.</li>
+<li>Đường vào vườn là đường làng nhỏ, có biển chỉ dẫn – khách nhận xét khá dễ đi; xe ô tô lớn nên hỏi trước chỗ đỗ.</li>
 <li>Có thể đi <a href="../ga-da-lat/index.html">tàu từ ga Đà Lạt xuống ga Trại Mát</a> rồi đi xe ôm hoặc taxi một đoạn ngắn vào vườn.</li></ul>
 <h2 id="t4">Vé và giờ mở cửa</h2>
 <p>Vườn thu phí chụp ảnh ở lối vào. Các trang du lịch năm 2025 ghi khoảng <strong>15.000 – 20.000 đồng/người</strong>, giờ đón khách khoảng <strong>7:00 – 17:00</strong>. Đây là vườn của gia đình, không có trang chính thức, nên giá và giờ có thể thay đổi theo mùa hoa – coi số liệu trên là <strong>tham khảo</strong> và hỏi lại ở cổng.</p>
