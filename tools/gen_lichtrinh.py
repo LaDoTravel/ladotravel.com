@@ -87,7 +87,7 @@ BODY = '''
 <li>Trưa: ăn trưa dọc đèo.</li>
 <li>Chiều: ''' + L('the-florest-hoa-trong-rung-da-lat', 'The Florest – Hoa Trong Rừng') + ''', ở lại đến khoảng 16:00 – 17:30 ngắm hoàng hôn rồi về trước khi trời tối (đường rừng không có đèn).</li>
 </ol>
-<p>Mùa mưa đèo Tà Nung và đường đất có thể sạt, trơn – xem tin thời tiết trước khi đi.</p>
+<p>Mùa mưa đèo Tà Nung có thể trơn hoặc sạt taluy – xem tin thời tiết trước khi đi.</p>
 <p>Muốn nối sang hướng bắc (Langbiang, Thung Lũng Vàng) mà không vòng qua trung tâm: đi tuyến <strong>Cam Ly – Phước Thành</strong> dài 8,9 km, đã thảm nhựa và thông xe từ 7/2026.</p>
 
 <h2 id="t8">Tuyến 7 – Đi xa: thác Pongour</h2>

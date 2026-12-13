@@ -45,7 +45,7 @@ FAQ = [
  ('Cao Nguyên Hoa cách trung tâm Đà Lạt bao xa?','Khoảng 11 km về phía tây, ở đầu đèo Tà Nung trên đường ĐT725, đi xe khoảng 25–30 phút qua thác Cam Ly và làng hoa Vạn Thành.'),
  ('Máng trượt ở Cao Nguyên Hoa dài bao nhiêu?','Trang chính thức ghi máng trượt Greenline Luge có hai đường, mỗi đường khoảng 2.500 m, chạy giữa rừng thông. Muốn chơi cần mua vé combo.'),
  ('Cao Nguyên Hoa có hợp với trẻ nhỏ và người lớn tuổi không?','Hợp, vì lối đi dạo khá dễ và có nhiều chỗ nghỉ. Tuy nhiên khu rộng và có dốc, nên đi chậm, mang nước; trẻ nhỏ chơi máng trượt cần có người lớn và làm theo hướng dẫn của nhân viên.'),
- ('Nên đi Cao Nguyên Hoa hay The Florest?','Cao Nguyên Hoa gần hơn, có nhiều dịch vụ và máng trượt, hợp với gia đình. The Florest xa và đường khó đi hơn nhưng vắng, hợp với người thích thung lũng hoa yên tĩnh. Cả hai đều nằm trên đèo Tà Nung, có thể đi chung trong một buổi.'),
+ ('Nên đi Cao Nguyên Hoa hay The Florest?','Cao Nguyên Hoa gần hơn, có nhiều dịch vụ và máng trượt, hợp với gia đình. The Florest xa hơn (khoảng 25 km, đường đèo dốc) nhưng vắng, hợp với người thích thung lũng hoa yên tĩnh. Cả hai đều nằm trên đèo Tà Nung, có thể đi chung trong một buổi.'),
 ]
 READ = [('deo-ta-nung-da-lat','Đèo Tà Nung Đà Lạt'),('ho-tuyen-lam-da-lat','Hồ Tuyền Lâm Đà Lạt'),('lang-cu-lan-da-lat','Làng Cù Lần Đà Lạt'),
         ('thung-lung-vang-ho-suoi-vang','Thung Lũng Vàng và hồ Suối Vàng'),('thac-da-lat','Thác Đà Lạt: Datanla, Prenn, Pongour'),('da-lat-co-gi-choi','Đà Lạt có gì chơi? 20 điểm đến')]
