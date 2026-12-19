@@ -247,7 +247,7 @@ CỤM C – TOUR (trụ: tour-da-lat-1-ngay)
 - [x] tour-da-lat-1-ngay – "tour đà lạt 1 ngày" (12/12/2026)
 - [x] tour-san-may-da-lat – "tour săn mây đà lạt" (phụ: 1 ngày, giá rẻ, uy tín, trong ngày, review, cắm trại săn mây) (19/12/2026) – giá lấy từ trang 5 đơn vị (11–12/2026); danh bạ dùng 3 đơn vị TOUR đã có (chỉ Lá Phong ghi tour săn mây): vòng Chrome nên tìm thêm đơn vị “tour săn mây Đà Lạt” trên Google Maps; vé khu săn mây Cầu Đất các nguồn mâu thuẫn (30.000–150.000 đ)
 - [x] tour-da-lat-3-ngay-2-dem – "tour đà lạt 3 ngày 2 đêm" (phụ: từ tp hcm, so với tự túc – link lich-trinh-da-lat-3-ngay-2-dem) (19/12/2026) – giá lấy từ trang 6 đơn vị (12/2026); danh bạ dùng 3 đơn vị TOUR địa phương đã có (chưa kiểm Google Maps các công ty tour 3N2Đ ở TP.HCM): vòng Chrome nên tìm “tour Đà Lạt 3 ngày 2 đêm” trên Google Maps và thêm vào danh bạ
-- [ ] tour-da-lat-2-ngay-1-dem – "tour đà lạt 2 ngày 1 đêm"
+- [x] tour-da-lat-2-ngay-1-dem – "tour đà lạt 2 ngày 1 đêm" (phụ: giá rẻ, từ tp hcm, từ nha trang, đi những đâu, trẻ em) (20/12/2026) – giá lấy từ trang 5 đơn vị (12/2026); danh bạ dùng 3 đơn vị TOUR địa phương đã có: vòng Chrome nên tìm “tour Đà Lạt 2 ngày 1 đêm” trên Google Maps và thêm vào danh bạ; trang Intour Nha Trang ghi điểm đón Sài Gòn mâu thuẫn với lịch trình – nên kiểm lại
 - [ ] tour-da-lat-4-ngay-3-dem – "tour đà lạt 4 ngày 3 đêm" (+ tự túc)
 - [ ] tour-mao-hiem-da-lat – canyoning Datanla, trekking, kayak: giá, an toàn
 

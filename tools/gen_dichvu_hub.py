@@ -32,6 +32,7 @@ BODY = '''
 <h2 id="t3">Tour Đà Lạt</h2>
 <div class="go">
 <div><h3><a href="../tour-da-lat-1-ngay/index.html">Tour Đà Lạt 1 ngày</a></h3><p>City tour ghép khoảng 890.000 đ/người, tour riêng, tour thác, săn mây – lịch trình mẫu, giá trẻ em, điều kiện hủy.</p></div>
+<div><h3><a href="../tour-da-lat-2-ngay-1-dem/index.html">Tour Đà Lạt 2 ngày 1 đêm</a></h3><p>Tour đón tại Đà Lạt khoảng 1.650.000–2.350.000 đ/người tùy khách sạn và bữa ăn; từ Nha Trang, Phan Rang; từ TP.HCM thường 2 ngày 2 đêm.</p></div>
 <div><h3><a href="../tour-da-lat-3-ngay-2-dem/index.html">Tour Đà Lạt 3 ngày 2 đêm</a></h3><p>Tour ghép từ TP.HCM khoảng 2.390.000–3.990.000 đ/người, tour đón tại Đà Lạt, tour bay chưa gồm vé máy bay; so với tự túc.</p></div>
 <div><h3><a href="../tour-san-may-da-lat/index.html">Tour săn mây Đà Lạt</a></h3><p>Tour ghép khoảng 200.000–450.000 đ/người, đón 4:00–4:30 đi Cầu Đất; xe riêng khứ hồi, cắm trại săn mây, chọn tour uy tín.</p></div>
 <div><h3><a href="../san-may-da-lat/index.html">Săn mây Đà Lạt</a></h3><p>Đi đâu, mấy giờ, mặc gì – tự đi hay đi tour.</p></div>
