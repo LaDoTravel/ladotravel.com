@@ -236,7 +236,7 @@ CỤM B – ĐI LẠI, SÂN BAY (trụ: di-da-lat-bang-gi – bài có sẵn, th
 - [x] taxi-da-lat – "taxi đà lạt" (phụ: liên khương, đi sân bay, giá rẻ, 24h, đi nha trang, grab, xanh sm) (13/12/2026) – số tổng đài lấy từ ≥2 nguồn trùng khớp (chưa kiểm Google Maps); Thắng Lợi, Hòa Bình, Phương Trang, Vina Gold mỗi nguồn một số nên chưa đưa vào: vòng Chrome nên kiểm trên Google Maps
 - [x] xe-khach-sai-gon-da-lat – "xe khách sài gòn đà lạt" (phụ: phương trang, có nhà vệ sinh, cho mang thú cưng, giường nằm, limousine, bến nào, chuyến đêm) (13/12/2026) – số tổng đài lấy từ ≥2 nguồn trùng khớp (chưa kiểm Google Maps); Điền Linh, Long Vân, Trọng Minh, Kumho… mỗi nguồn một số nên chưa đưa vào: vòng Chrome nên kiểm trên Google Maps
 - [x] xe-khach-nha-trang-da-lat – "xe khách nha trang đà lạt" (phụ: giá, phương trang, mấy tiếng, chuyến sớm nhất, limousine đón tận nơi, bến nào, đèo Khánh Lê mùa mưa, thú cưng) (19/12/2026) – số tổng đài lấy từ ≥2 nguồn trùng khớp (chưa kiểm Google Maps); Lạc Hồng, Sinh Tourist, Hạnh Cafe… mỗi nguồn một số nên chưa đưa vào: vòng Chrome nên kiểm trên Google Maps
-- [ ] xe-buyt-da-lat – xe buýt nội thành, buýt sân bay
+- [x] xe-buyt-da-lat – "xe buýt đà lạt" (phụ: nội thành, giá vé, giờ chạy, bến ở đâu, đi Langbiang, sân bay Liên Khương, xe buýt 2 tầng, có tiện không) (19/12/2026) – không có danh bạ: chưa tìm được số điện thoại nhà khai thác/bến xe buýt đã kiểm chứng; giá xe buýt 2 tầng, tuyến 47/36 và tuyến Lê Thị Hồng Gấm – sân bay chưa xác nhận: vòng Chrome nên kiểm trên Google Maps (“bến xe buýt Đà Lạt”, “City Sightseeing Đà Lạt”)
 
 CỤM C – TOUR (trụ: tour-da-lat-1-ngay)
 - [x] tour-da-lat-1-ngay – "tour đà lạt 1 ngày" (12/12/2026)
