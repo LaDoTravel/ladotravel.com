@@ -136,13 +136,13 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 24. [x] Khu du lịch thác Bobla (Di Linh) – /blog/thac-bobla-di-linh/ (đăng 12/12/2026; xã Di Linh, Liên Đầm cũ; vé 220k gồm xe điện theo nguồn 11/2025 + 2026; giờ mở cửa nguồn mâu thuẫn → không ghi)
 25. [-] Thác Ba Giọt – bỏ (kiểm tra 19/12/2026): thác Ba Giọt được biết đến ở xã Phú Vinh, Định Quán, Đồng Nai (MIA.vn 3/2026), không thuộc Lâm Đồng
 26. [x] Đồi chè Tâm Châu (Bảo Lộc) – /blog/doi-che-tam-chau-bao-loc/ (đăng 13/12/2026; Phường 2 Bảo Lộc theo web Tâm Châu Farm, Lộc Tân cũ; vào đồi miễn phí theo bài 2024–2025; giá dịch vụ theo bảng Tết 2025, ghi tham khảo; TN 3)
-27. [ ] Vườn quốc gia Cát Tiên
+27. [-] Vườn quốc gia Cát Tiên – bỏ (kiểm tra 19/12/2026): QĐ 2058/QĐ-TTg (27/10/2026) giao toàn bộ VQG cho UBND TP Đồng Nai quản lý; HĐND Đồng Nai 11/11/2026 tán thành điều chỉnh địa giới phần Lâm Đồng về Đồng Nai (VietnamPlus) → không còn thuộc Lâm Đồng
 
 ## E. Vùng Bình Thuận cũ (nay thuộc Lâm Đồng)
 28. [x] Khu du lịch núi Tà Cú (cáp treo) – /blog/nui-ta-cu-phan-thiet/ (đăng 13/12/2026; xã Hàm Thuận Nam – thị trấn Thuận Nam cũ; combo cáp treo khứ hồi 250k/150k theo nguồn 2025–2026, ghi tham khảo; giờ chưa chính thức; SĐT nguồn mâu thuẫn → chưa thêm CONTACT; TN 4)
 29. [x] Đồi cát bay Mũi Né – /blog/doi-cat-bay-mui-ne/ (đăng 13/12/2026; phường Mũi Né; vào cửa miễn phí; giá ván/jeep/ATV nguồn 2025–2026 lệch nhau → ghi khoảng tham khảo; khoảng cách đi kèm ước lượng; TN 4)
 30. [x] Đồi cát Bàu Trắng – /blog/bau-trang-doi-cat-trang/ (đăng 19/12/2026; thôn Hồng Lâm, xã Hòa Thắng theo Báo Lâm Đồng 11/2025; vé mở cổng nguồn lệch 15–50k → ghi khoảng, chưa chính thức; jeep/ATV theo bảng giá U&Me 2026 + VNA; khoảng cách Đà Lạt chưa có số chính thức; TN 5)
-31. [ ] Hòn Rơm – Suối Tiên Mũi Né
+31. [x] Suối Tiên Mũi Né – /blog/suoi-tien-mui-ne/ (đăng 19/12/2026; đường Huỳnh Thúc Kháng, phường Mũi Né – Hàm Tiến cũ; vé nguồn lệch miễn phí/15k → ghi chưa chính thức; giờ chưa chính thức; Hòn Rơm nhắc trong "Đi kèm", không viết riêng; TN 4)
 32. [ ] Mũi Kê Gà – hải đăng Kê Gà
 33. [ ] Đặc khu Phú Quý
 34. [ ] Thác Đa Mi
