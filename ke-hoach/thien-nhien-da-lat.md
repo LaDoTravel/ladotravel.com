@@ -53,7 +53,7 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 27 | Hồ Than Thở – Delight Park | Lâm Viên | hồ, rừng thông + công viên ánh sáng | 3 | M |
 | 28 | Vườn hoa thành phố Đà Lạt | Lâm Viên | vườn hoa | 3 | M |
 | 29 | Vườn hoa Bích Câu | Lâm Viên | vườn hoa | 3 | ? |
-| 30 | Làng hoa Thái Phiên | Lâm Viên | làng hoa | 3 | ? |
+| 30 | Làng hoa Thái Phiên [x] | Lâm Viên | làng hoa | 3 | M | – [x] /blog/lang-hoa-thai-phien-da-lat/ (19/12/2026; không có vé vào làng; khoảng cách nguồn lệch 4–7 km; giờ chưa chính thức)
 | 31 | Vườn dâu Hiệp Lực – Biofresh | Lâm Viên | vườn dâu | 2 | M |
 | 32 | Vườn dâu Hàn Quốc C&J (khu hồ Than Thở) | Lâm Viên | vườn dâu | 2 | ? |
 | 33 | Cao Nguyên Hoa (đầu đèo Tà Nung, rừng thông hơn 100 ha, gốc si cổ thụ) | Cam Ly | rừng thông, hoa | 4 | M, 4,5★ (4.330), vé 150k/250k theo review |
@@ -117,6 +117,7 @@ Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 15. [x] Vườn cẩm tú cầu Trại Mát (Xuân Thọ cũ, nay phường Xuân Trường – Đà Lạt) – /blog/vuon-cam-tu-cau-trai-mat-da-lat/ (đăng 12/12/2026; vé 15–20k theo trang du lịch 2025, ghi tham khảo; The Florest đã có bài riêng)
 16. [x] Vườn dâu tây Đà Lạt (bài tổng hợp) – đã có bài từ trước /blog/vuon-dau-tay-da-lat/ (ghi nhận 12/12/2026)
 17. [x] Khu du lịch Lá Phong (vườn phong) – /blog/khu-du-lich-la-phong-da-lat/ (đăng 12/12/2026; 45 Đặng Thái Thân, phường Xuân Hương; vé nguồn 2026 mâu thuẫn 50–80k → ghi khoảng tham khảo; TN 3)
+18. [x] Làng hoa Thái Phiên – /blog/lang-hoa-thai-phien-da-lat/ (đăng 19/12/2026; phường Lâm Viên theo Báo Lâm Đồng 12/2026; không có vé vào làng; khoảng cách nguồn lệch 4–7 km; TN 3). Còn lại ở Đà Lạt chưa viết: vườn hoa Bích Câu, vườn hoa Minh Tâm, hồ Đankia (thác Ankroet chưa rõ còn đón khách)
 Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
 Lạc Tiên Giới, Happy Hill, Đồi Vô Ảnh, Langbiang Land, Zoodoo, Puppy Farm, Quế Garden, Đường hầm điêu khắc,
 Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bài khác.
@@ -133,7 +134,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 22. [x] Khu du lịch thác Đambri (Bảo Lộc) – /blog/thac-dambri-bao-loc/
 23. [x] Khu du lịch sinh thái rừng Madagui – /blog/khu-du-lich-rung-madagui/ (đăng 12/12/2026; xã Đạ Huoai theo web chính thức; TN 4)
 24. [x] Khu du lịch thác Bobla (Di Linh) – /blog/thac-bobla-di-linh/ (đăng 12/12/2026; xã Di Linh, Liên Đầm cũ; vé 220k gồm xe điện theo nguồn 11/2025 + 2026; giờ mở cửa nguồn mâu thuẫn → không ghi)
-25. [ ] Khu du lịch thác Ba Giọt (Bảo Lộc)
+25. [-] Thác Ba Giọt – bỏ (kiểm tra 19/12/2026): thác Ba Giọt được biết đến ở xã Phú Vinh, Định Quán, Đồng Nai (MIA.vn 3/2026), không thuộc Lâm Đồng
 26. [x] Đồi chè Tâm Châu (Bảo Lộc) – /blog/doi-che-tam-chau-bao-loc/ (đăng 13/12/2026; Phường 2 Bảo Lộc theo web Tâm Châu Farm, Lộc Tân cũ; vào đồi miễn phí theo bài 2024–2025; giá dịch vụ theo bảng Tết 2025, ghi tham khảo; TN 3)
 27. [ ] Vườn quốc gia Cát Tiên
 

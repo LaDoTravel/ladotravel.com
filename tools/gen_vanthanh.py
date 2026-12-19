@@ -54,7 +54,7 @@ FAQ = [
  ('Làng hoa Vạn Thành có mất vé không?','Đi dạo đường làng thì không mất vé. Một số vườn làm khu chụp ảnh riêng có thu phí, giá mỗi nơi khác nhau; hãy hỏi tại cổng vườn. Nhà kính sản xuất của người dân không mở cho khách.'),
  ('Làng hoa Vạn Thành trồng hoa gì?','Nổi tiếng nhất là hoa hồng, ngoài ra có cúc, đồng tiền, ly, cẩm chướng. Phần lớn được trồng trong nhà kính theo hướng công nghệ cao.'),
  ('Tháng mấy đi làng hoa Vạn Thành đẹp?','Đẹp nhất từ tháng 10 đến Tết: trời khô, dã quỳ nở và làng vào vụ hoa Tết. Nên đi buổi sáng khoảng 8:00–9:00.'),
- ('Làng hoa Vạn Thành và làng hoa Thái Phiên khác nhau thế nào?','Vạn Thành ở phía tây thành phố, quy mô lớn nhất, mạnh về hoa hồng. Thái Phiên ở phía bắc (phường Lâm Viên), là làng hoa lâu đời. Cả hai đều là làng sản xuất, nên tham quan nhẹ nhàng, tôn trọng nhà vườn.'),
+ ('Làng hoa Vạn Thành và làng hoa Thái Phiên khác nhau thế nào?','Vạn Thành ở phía tây thành phố, quy mô lớn nhất, mạnh về hoa hồng. Thái Phiên ở phía đông bắc (phường Lâm Viên), là làng hoa lâu đời. Cả hai đều là làng sản xuất, nên tham quan nhẹ nhàng, tôn trọng nhà vườn.'),
 ]
 READ = [('cao-nguyen-hoa-da-lat','Cao Nguyên Hoa Đà Lạt'),('the-florest-hoa-trong-rung-da-lat','The Florest – Hoa Trong Rừng'),('deo-ta-nung-da-lat','Đèo Tà Nung Đà Lạt'),
         ('festival-hoa-da-lat-2026','Festival Hoa Đà Lạt 2026'),('vuon-dau-tay-da-lat','Vườn dâu tây Đà Lạt'),('da-lat-tet-2027','Đà Lạt Tết 2027')]
