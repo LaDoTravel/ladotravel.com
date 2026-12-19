@@ -66,6 +66,7 @@ BODY = '''
 <tr><td>Nhược điểm</td><td>Lịch cố định, hay ghé điểm bán hàng, khu check-in</td><td>Phải tự lên lịch, chạy dốc, đèo, sương mù</td></tr>
 <tr><td>Nên chọn khi</td><td>Đi ngắn ngày, có người lớn tuổi, không có bằng lái</td><td>Có bằng lái, thích thiên nhiên, đi 2–3 ngày trở lên</td></tr>
 </tbody></table></div>
+<p>Đi nhiều ngày: so sánh giá, lịch trình ở bài <a href="../tour-da-lat-3-ngay-2-dem/index.html">tour Đà Lạt 3 ngày 2 đêm</a>.</p>
 <p>Muốn tự đi, xem <a href="../thue-xe-may-da-lat/index.html">thuê xe máy Đà Lạt</a> và <a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">lịch trình 3 ngày 2 đêm</a>.</p>
 <h2 id="t8">Đơn vị tour, xe riêng ở Đà Lạt</h2>
 ''' + '<p>Ngoài các trang đặt tour trực tuyến, bạn có thể liên hệ trực tiếp các đơn vị địa phương dưới đây để hỏi lịch trình và giá.</p>' + table(TOUR) + '''
