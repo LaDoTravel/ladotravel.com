@@ -144,11 +144,11 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 30. [x] Đồi cát Bàu Trắng – /blog/bau-trang-doi-cat-trang/ (đăng 19/12/2026; thôn Hồng Lâm, xã Hòa Thắng theo Báo Lâm Đồng 11/2025; vé mở cổng nguồn lệch 15–50k → ghi khoảng, chưa chính thức; jeep/ATV theo bảng giá U&Me 2026 + VNA; khoảng cách Đà Lạt chưa có số chính thức; TN 5)
 31. [x] Suối Tiên Mũi Né – /blog/suoi-tien-mui-ne/ (đăng 19/12/2026; đường Huỳnh Thúc Kháng, phường Mũi Né – Hàm Tiến cũ; vé nguồn lệch miễn phí/15k → ghi chưa chính thức; giờ chưa chính thức; Hòn Rơm nhắc trong "Đi kèm", không viết riêng; TN 4)
 32. [x] Mũi Kê Gà – hải đăng Kê Gà – /blog/hai-dang-ke-ga/ (đăng 19/12/2026; xã Tân Thành; ca nô dừng 17/7, chạy lại 8/2026 theo Dân trí; vé hải đăng nguồn lệch miễn phí/10k/15–35k, ca nô 50k theo MoMo → ghi chưa chính thức; tháp 42,8 m theo Dân trí; khoảng cách Tà Cú–Kê Gà chưa có số chính thức; TN 4)
-33. [ ] Đặc khu Phú Quý
-34. [ ] Thác Đa Mi
+33. [x] Đặc khu Phú Quý – đã có bài /blog/dao-phu-quy/ (ghi nhận 20/12/2026)
+34. [x] Hồ Đa Mi – hồ Hàm Thuận (thay cho "Thác Đa Mi") – /blog/ho-da-mi/ (đăng 20/12/2026; xã La Dạ theo NQ 1671 – Đa Mi + La Dạ cũ; không có vé chung, báo chí 2024–2026 không nêu giá → không ghi số; cách Phan Thiết 60 km theo 2 nguồn; khoảng cách Đà Lạt/Bảo Lộc chưa chính thức; nhắc tin khu du lịch không phép 2023; TN 4)
 
 ## F. Vùng Đắk Nông cũ – KIỂM TRA KỸ trước khi viết
-35. [ ] Hồ Tà Đùng
+35. [x] Hồ Tà Đùng – đã có bài /blog/ho-ta-dung/ (ghi nhận 20/12/2026)
 36. [ ] Cụm thác Dray Sáp – Gia Long (bờ Lâm Đồng; Dray Nur thuộc Đắk Lắk, không tính)
 37. [ ] Thác Liêng Nung
 38. [ ] Thác Đắk G'Lun
