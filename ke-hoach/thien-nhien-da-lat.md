@@ -34,7 +34,7 @@ TT: M = Google ghi đang mở (11/12/2026); ? = chưa kiểm tra được; Đ = 
 | 8 | Đồi Thiên Phúc Đức | Lang Biang | đồi, săn mây (miễn phí) | 5 | M | – [x] /blog/doi-thien-phuc-duc-da-lat/ (12/12/2026; Google 4,3★/1.510)
 | 9 | Đỉnh Pinhatt | Xuân Hương (theo Google Maps; trước ghi nhầm Lang Biang) | núi, trekking | 5 | lối chính bị rào (2026) | – [x] /blog/dinh-pinhatt-da-lat/ (12/12/2026; lối chính bị rào → khuyên đi tour)
 | 10 | Mộng Đào Nguyên [x] | Lang Biang | mai anh đào, đồi | 4 | M |
-| 11 | Hồ Tuyệt Tình Cốc | Lang Biang | hồ trong mỏ đá cũ | 4 | ? |
+| 11 | Hồ Tuyệt Tình Cốc | Lang Biang | hồ trong mỏ đá cũ | 4 | Đ – KHÔNG viết (kiểm tra 19/12/2026: mỏ đá cũ, không phải khu du lịch có quản lý; đóng cửa, chưa có tin mở lại chính thức theo Mia.vn; không hướng dẫn đi "chui") |
 | 12 | Vườn thú Zoodoo | Lang Biang | vườn thú | 2 | M |
 | 13 | Langbiang Land | Lang Biang | vui chơi | 1 | M |
 | 14 | Bảo tàng Sinh học | Lang Biang | trưng bày sinh học | 2 | M |
@@ -117,7 +117,7 @@ Nhóm 3 – hoa và nông trại (khách Hàn, Ấn thích):
 15. [x] Vườn cẩm tú cầu Trại Mát (Xuân Thọ cũ, nay phường Xuân Trường – Đà Lạt) – /blog/vuon-cam-tu-cau-trai-mat-da-lat/ (đăng 12/12/2026; vé 15–20k theo trang du lịch 2025, ghi tham khảo; The Florest đã có bài riêng)
 16. [x] Vườn dâu tây Đà Lạt (bài tổng hợp) – đã có bài từ trước /blog/vuon-dau-tay-da-lat/ (ghi nhận 12/12/2026)
 17. [x] Khu du lịch Lá Phong (vườn phong) – /blog/khu-du-lich-la-phong-da-lat/ (đăng 12/12/2026; 45 Đặng Thái Thân, phường Xuân Hương; vé nguồn 2026 mâu thuẫn 50–80k → ghi khoảng tham khảo; TN 3)
-18. [x] Làng hoa Thái Phiên – /blog/lang-hoa-thai-phien-da-lat/ (đăng 19/12/2026; phường Lâm Viên theo Báo Lâm Đồng 12/2026; không có vé vào làng; khoảng cách nguồn lệch 4–7 km; TN 3). Còn lại ở Đà Lạt chưa viết: vườn hoa Bích Câu, vườn hoa Minh Tâm, hồ Đankia (thác Ankroet chưa rõ còn đón khách)
+18. [x] Làng hoa Thái Phiên – /blog/lang-hoa-thai-phien-da-lat/ (đăng 19/12/2026; phường Lâm Viên theo Báo Lâm Đồng 12/2026; không có vé vào làng; khoảng cách nguồn lệch 4–7 km; TN 3). Còn lại ở Đà Lạt chưa viết (19/12: tìm chưa ra nguồn 2025–2026 về vé/giờ cho Bích Câu, Minh Tâm; Ankroet chưa rõ đón khách): vườn hoa Bích Câu, vườn hoa Minh Tâm, hồ Đankia (thác Ankroet chưa rõ còn đón khách)
 Để sau / không viết bài riêng (chủ yếu tiểu cảnh nhân tạo): Mongo Land, Thung lũng Các Vị Thần, YAM,
 Lạc Tiên Giới, Happy Hill, Đồi Vô Ảnh, Langbiang Land, Zoodoo, Puppy Farm, Quế Garden, Đường hầm điêu khắc,
 Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bài khác.
@@ -141,7 +141,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 ## E. Vùng Bình Thuận cũ (nay thuộc Lâm Đồng)
 28. [x] Khu du lịch núi Tà Cú (cáp treo) – /blog/nui-ta-cu-phan-thiet/ (đăng 13/12/2026; xã Hàm Thuận Nam – thị trấn Thuận Nam cũ; combo cáp treo khứ hồi 250k/150k theo nguồn 2025–2026, ghi tham khảo; giờ chưa chính thức; SĐT nguồn mâu thuẫn → chưa thêm CONTACT; TN 4)
 29. [x] Đồi cát bay Mũi Né – /blog/doi-cat-bay-mui-ne/ (đăng 13/12/2026; phường Mũi Né; vào cửa miễn phí; giá ván/jeep/ATV nguồn 2025–2026 lệch nhau → ghi khoảng tham khảo; khoảng cách đi kèm ước lượng; TN 4)
-30. [ ] Đồi cát Bàu Trắng
+30. [x] Đồi cát Bàu Trắng – /blog/bau-trang-doi-cat-trang/ (đăng 19/12/2026; thôn Hồng Lâm, xã Hòa Thắng theo Báo Lâm Đồng 11/2025; vé mở cổng nguồn lệch 15–50k → ghi khoảng, chưa chính thức; jeep/ATV theo bảng giá U&Me 2026 + VNA; khoảng cách Đà Lạt chưa có số chính thức; TN 5)
 31. [ ] Hòn Rơm – Suối Tiên Mũi Né
 32. [ ] Mũi Kê Gà – hải đăng Kê Gà
 33. [ ] Đặc khu Phú Quý
