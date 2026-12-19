@@ -40,7 +40,7 @@ BODY = '''
 
 <h2 id="t4">Tour ngoại thành, thác và săn mây</h2>
 <ul><li><strong>Tour thác:</strong> thường ghép <a href="../thac-da-lat/index.html">Datanla, Prenn, Pongour</a> với làng hoa, đồi chè, chùa Linh Ẩn, trại nuôi dế, cà phê chồn.</li>
-<li><strong>Tour săn mây:</strong> xuất phát lúc trời còn tối, đến đồi săn mây, thường có đoạn đi xe jeep; đẹp nhất mùa khô (khoảng tháng 11–4). Đọc trước <a href="../san-may-da-lat/index.html">kinh nghiệm săn mây Đà Lạt</a>.</li>
+<li><strong>Tour săn mây:</strong> xuất phát lúc trời còn tối, đến đồi săn mây, thường có đoạn đi xe jeep; đẹp nhất mùa khô (khoảng tháng 11–4). Đọc trước <a href="../san-may-da-lat/index.html">kinh nghiệm săn mây Đà Lạt</a>. Giá, lịch trình và cách chọn tour: <a href="../tour-san-may-da-lat/index.html">tour săn mây Đà Lạt</a>.</li>
 <li><strong>Tour Langbiang:</strong> nhiều tour <em>không gồm</em> vé xe jeep lên đỉnh Radar (một tour ghi khoảng 120.000 đồng/khách) – hỏi trước. Xem <a href="../nui-langbiang-da-lat/index.html">núi Langbiang</a>.</li></ul>
 <p><strong>⚠️ Cẩn thận với tour có thác Voi:</strong> nhiều trang bán tour (kể cả trang quốc tế) vẫn ghi “Elephant Waterfall / thác Voi” trong lịch trình, nhưng theo báo Văn Hóa (7/2026) khu danh thắng này <strong>đã ngừng hoạt động từ năm 2021</strong>. Hỏi rõ đơn vị tour sẽ thay bằng điểm nào trước khi trả tiền.</p>
 

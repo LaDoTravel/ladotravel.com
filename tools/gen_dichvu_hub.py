@@ -32,6 +32,7 @@ BODY = '''
 <h2 id="t3">Tour Đà Lạt</h2>
 <div class="go">
 <div><h3><a href="../tour-da-lat-1-ngay/index.html">Tour Đà Lạt 1 ngày</a></h3><p>City tour ghép khoảng 890.000 đ/người, tour riêng, tour thác, săn mây – lịch trình mẫu, giá trẻ em, điều kiện hủy.</p></div>
+<div><h3><a href="../tour-san-may-da-lat/index.html">Tour săn mây Đà Lạt</a></h3><p>Tour ghép khoảng 200.000–450.000 đ/người, đón 4:00–4:30 đi Cầu Đất; xe riêng khứ hồi, cắm trại săn mây, chọn tour uy tín.</p></div>
 <div><h3><a href="../san-may-da-lat/index.html">Săn mây Đà Lạt</a></h3><p>Đi đâu, mấy giờ, mặc gì – tự đi hay đi tour.</p></div>
 </div>
 <h2 id="t4">Đi lại, đến Đà Lạt</h2>

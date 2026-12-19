@@ -241,7 +241,7 @@ CỤM B – ĐI LẠI, SÂN BAY (trụ: di-da-lat-bang-gi – bài có sẵn, th
 
 CỤM C – TOUR (trụ: tour-da-lat-1-ngay)
 - [x] tour-da-lat-1-ngay – "tour đà lạt 1 ngày" (12/12/2026)
-- [ ] tour-san-may-da-lat – "tour săn mây đà lạt" (phụ: 1 ngày, giá rẻ, uy tín, trong ngày, review, cắm trại săn mây)
+- [x] tour-san-may-da-lat – "tour săn mây đà lạt" (phụ: 1 ngày, giá rẻ, uy tín, trong ngày, review, cắm trại săn mây) (19/12/2026) – giá lấy từ trang 5 đơn vị (11–12/2026); danh bạ dùng 3 đơn vị TOUR đã có (chỉ Lá Phong ghi tour săn mây): vòng Chrome nên tìm thêm đơn vị “tour săn mây Đà Lạt” trên Google Maps; vé khu săn mây Cầu Đất các nguồn mâu thuẫn (30.000–150.000 đ)
 - [ ] tour-da-lat-3-ngay-2-dem – "tour đà lạt 3 ngày 2 đêm" (phụ: từ tp hcm, so với tự túc – link lich-trinh-da-lat-3-ngay-2-dem)
 - [ ] tour-da-lat-2-ngay-1-dem – "tour đà lạt 2 ngày 1 đêm"
 - [ ] tour-da-lat-4-ngay-3-dem – "tour đà lạt 4 ngày 3 đêm" (+ tự túc)
