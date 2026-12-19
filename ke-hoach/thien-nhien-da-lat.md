@@ -143,7 +143,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 29. [x] Đồi cát bay Mũi Né – /blog/doi-cat-bay-mui-ne/ (đăng 13/12/2026; phường Mũi Né; vào cửa miễn phí; giá ván/jeep/ATV nguồn 2025–2026 lệch nhau → ghi khoảng tham khảo; khoảng cách đi kèm ước lượng; TN 4)
 30. [x] Đồi cát Bàu Trắng – /blog/bau-trang-doi-cat-trang/ (đăng 19/12/2026; thôn Hồng Lâm, xã Hòa Thắng theo Báo Lâm Đồng 11/2025; vé mở cổng nguồn lệch 15–50k → ghi khoảng, chưa chính thức; jeep/ATV theo bảng giá U&Me 2026 + VNA; khoảng cách Đà Lạt chưa có số chính thức; TN 5)
 31. [x] Suối Tiên Mũi Né – /blog/suoi-tien-mui-ne/ (đăng 19/12/2026; đường Huỳnh Thúc Kháng, phường Mũi Né – Hàm Tiến cũ; vé nguồn lệch miễn phí/15k → ghi chưa chính thức; giờ chưa chính thức; Hòn Rơm nhắc trong "Đi kèm", không viết riêng; TN 4)
-32. [ ] Mũi Kê Gà – hải đăng Kê Gà
+32. [x] Mũi Kê Gà – hải đăng Kê Gà – /blog/hai-dang-ke-ga/ (đăng 19/12/2026; xã Tân Thành; ca nô dừng 17/7, chạy lại 8/2026 theo Dân trí; vé hải đăng nguồn lệch miễn phí/10k/15–35k, ca nô 50k theo MoMo → ghi chưa chính thức; tháp 42,8 m theo Dân trí; khoảng cách Tà Cú–Kê Gà chưa có số chính thức; TN 4)
 33. [ ] Đặc khu Phú Quý
 34. [ ] Thác Đa Mi
 

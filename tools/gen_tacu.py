@@ -63,7 +63,7 @@ BODY = '''
 <h2 id="t8">Đi kèm gần đó</h2><ul>
 <li><strong>Trung tâm Phan Thiết</strong> – khoảng 30 km về phía đông bắc; xem <a href="../phan-thiet-thuoc-tinh-nao/index.html">Phan Thiết thuộc tỉnh nào sau sáp nhập</a>.</li>
 <li><strong>Mũi Né</strong> – đồi cát, làng chài, lướt ván diều; cách trung tâm Phan Thiết khoảng 20 km nữa. Xem <a href="../mui-ne-co-gi-choi/index.html">Mũi Né có gì chơi</a>.</li>
-<li><strong>Hải đăng Kê Gà</strong> – ngọn hải đăng cổ trên mũi đá ven biển ở xã Tân Thành (giáp xã Hàm Thuận Nam), cách trung tâm Phan Thiết khoảng 30 km về phía nam.</li>
+<li><strong>Hải đăng Kê Gà</strong> – ngọn hải đăng cổ trên mũi đá ven biển ở xã Tân Thành (giáp xã Hàm Thuận Nam), cách trung tâm Phan Thiết khoảng 30 km về phía nam. Xem <a href="../hai-dang-ke-ga/index.html">hải đăng Kê Gà</a>.</li>
 <li><strong>Đà Lạt – Mũi Né trong một chuyến</strong>: <a href="../lich-trinh-da-lat-mui-ne-5-ngay/index.html">lịch trình 5 ngày</a> gom núi, rừng thông và biển.</li>
 </ul>
 '''
