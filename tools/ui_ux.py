@@ -166,9 +166,11 @@ if(main&&head){
   var tt=document.createElement('b');tt.textContent=((toc.querySelector('.toc-t,b')||{}).textContent||'').replace(/\\s*\\(\\d+\\)$/,'');side.appendChild(tt);
   var links=[];toc.querySelectorAll('a').forEach(function(a){var c=a.cloneNode(true);side.appendChild(c);links.push(c)});document.body.appendChild(side);
   var secs=links.map(function(a){return document.getElementById(decodeURIComponent(a.hash.slice(1)))});
-  function sp(){side.classList.toggle('on',toc.getBoundingClientRect().bottom<0);var cur=0;
+  var foot=document.querySelector('footer');
+  function sp(){var ft=foot?foot.getBoundingClientRect().top:innerHeight*2,room=Math.min(innerHeight-130,ft-96-24);
+   side.style.maxHeight=Math.max(room,0)+'px';side.classList.toggle('on',toc.getBoundingClientRect().bottom<0&&room>140);var cur=0;
    secs.forEach(function(e,i){if(e&&e.getBoundingClientRect().top<220)cur=i});links.forEach(function(a,i){a.classList.toggle('act',i===cur)})}
-  addEventListener('scroll',sp,{passive:true});sp();}
+  addEventListener('scroll',sp,{passive:true});addEventListener('resize',sp);sp();}
 }
 /* video Shorts xem ngay trong bài */
 document.querySelectorAll('main a[href*="youtube.com/shorts/"]').forEach(function(a){
@@ -249,7 +251,7 @@ def run():
             if GA_ID:
                 s = s.replace('</footer>', ga_block(lg) + '</footer>', 1)
                 about, purl, plab = PRV[lg]
-                s = s.replace(about, about + '<!-- prv --> · <a href="%s">%s</a><!-- /prv -->' % (purl, plab), 1)
+                s = s.replace(about, about + '<!-- prv --><a href="%s">%s</a><!-- /prv -->' % (purl, plab), 1)
             if re.search(r'/blog/[a-z0-9-]+/index\.html$', p.replace(os.sep, '/')) and '<main class="prose"' in s and 'class="ahead' in s:
                 s = s.replace('</main>', TRUST[lg] + '</main>', 1)
             s = s.replace('<link rel="apple-touch-icon" href="/logo.png">', '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
