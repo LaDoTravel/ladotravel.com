@@ -109,7 +109,7 @@ def contact_html(slug, lang):
 # Lưu ý đi rừng / bãi cỏ (vùng Lạc Dương cũ và các điểm có đi rừng)
 FOREST_SLUGS = {'nui-langbiang-da-lat', 'vuon-quoc-gia-bidoup-nui-ba', 'lang-cu-lan-da-lat', 'thung-lung-vang-ho-suoi-vang',
                 'mong-dao-nguyen-da-lat', 'doi-thien-phuc-duc-da-lat', 'doi-da-phu-da-lat', 'doi-du-sinh-da-lat', 'khu-du-lich-rung-madagui',
-                'du-lich-sinh-thai-ben-vung-lam-dong', 'thac-pongour', 'deo-ta-nung-da-lat'}
+                'du-lich-sinh-thai-ben-vung-lam-dong', 'thac-pongour', 'deo-ta-nung-da-lat', 'tour-mao-hiem-da-lat'}
 FOREST = {
     'vi': ('🌿 <b>Đi rừng, bãi cỏ – chuẩn bị một chút là yên tâm:</b> mùa mưa (khoảng tháng 5 – 10), lối mòn trong rừng và ven suối có thể có <b>vắt</b>; '
            'bãi cỏ, bìa rừng có côn trùng đốt như <b>ruồi vàng</b>, muỗi (hay đốt lúc sáng sớm và chiều muộn). Mặc quần dài, tất cao kéo trùm ống quần, giày kín, '

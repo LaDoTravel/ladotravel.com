@@ -95,3 +95,12 @@ def table(rows, addr_label='Khu vực / địa chỉ', note=True):
                    'Hãy gọi hỏi giá, tiền cọc và xem xe/đồ trước khi thuê. '
                    'Nếu thông tin chưa đúng hoặc đơn vị muốn cập nhật, anh chị nhắn <a href="https://www.facebook.com/ladotravel" rel="noopener" target="_blank">Fanpage LaDo Travel</a>.</p>')
     return '\n'.join(out)
+
+# Tour mạo hiểm (canyoning, trekking, SUP/kayak) – dữ liệu Google Maps qua Wanderlog (xem 11–12/2026), giá trên trang đơn vị / Vinpearl.
+MAO_HIEM = [
+    ('Highland Sport Travel – Adventure Tours Dalat', 'Canyoning, trekking Langbiang – Bidoup, SUP/kayak hồ Tuyền Lâm, cắm trại', 'Lâm Viên – Đà Lạt', '+84 965 331 182', '5,0', '3.348'),
+    ('Highland Adventure Travel – Da Lat Canyoning Tour', 'Canyoning thác Datanla, có gói kèm máng trượt', 'Xuân Hương – Đà Lạt', '+84 972 536 361', '5,0', '2.316'),
+    ('Da Lat Canyoning – Viet Action Tours', 'Canyoning, xe đạp địa hình (bán theo gói kết hợp)', 'Cam Ly – Đà Lạt', '+84 918 924 302', '4,8', '213'),
+    ('Dalat Adventure Tours', 'Tour phiêu lưu, trekking, xe đạp', 'Lâm Viên – Đà Lạt', '+84 984 837 128', '4,9', '157'),
+    ('Canyoning Dalat Tours', 'Canyoning thác Datanla', 'Lâm Viên – Đà Lạt', '+84 989 666 567', '4,6', '36'),
+]

@@ -229,7 +229,7 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 ## DỊCH VỤ: thuê xe, tour, thuê đồ – SƠ ĐỒ CỤM BÀI SEO (cập nhật 12/12/2026)
 Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
 
-NHỊP VIẾT: vòng viết bài tiếng Việt (giờ lẻ) xen kẽ 1 bài thiên nhiên – 1 bài trong mục này, làm theo thứ tự bên dưới.
+NHỊP VIẾT: vòng viết bài tiếng Việt (giờ lẻ) xen kẽ 1 bài thiên nhiên – 1 bài trong mục này, làm theo thứ tự bên dưới. (20/12: trước đây bài cùng ngày bị xếp sai thứ tự trên trang chủ nên 2 vòng liền viết bài thiên nhiên; đã sửa tools/build_hub.py – bài cùng ngày đăng sau lên trước. Nếu nghi ngờ, xem git log.)
 
 QUY TẮC SEO CHO MỤC NÀY (bắt buộc):
 1. MỖI BÀI = MỘT Ý ĐỊNH TÌM KIẾM. Từ khóa chính nằm trong slug, title (đầu câu + "2026"), H1, câu đầu đoạn mở và ít nhất 1 tiêu đề H2. Không viết 2 bài cùng nhắm một từ khóa (nếu trùng thì bổ sung vào bài có sẵn).
@@ -263,7 +263,7 @@ CỤM C – TOUR (trụ: tour-da-lat-1-ngay)
 - [x] tour-da-lat-3-ngay-2-dem – "tour đà lạt 3 ngày 2 đêm" (phụ: từ tp hcm, so với tự túc – link lich-trinh-da-lat-3-ngay-2-dem) (19/12/2026) – giá lấy từ trang 6 đơn vị (12/2026); danh bạ dùng 3 đơn vị TOUR địa phương đã có (chưa kiểm Google Maps các công ty tour 3N2Đ ở TP.HCM): vòng Chrome nên tìm “tour Đà Lạt 3 ngày 2 đêm” trên Google Maps và thêm vào danh bạ
 - [x] tour-da-lat-2-ngay-1-dem – "tour đà lạt 2 ngày 1 đêm" (phụ: giá rẻ, từ tp hcm, từ nha trang, đi những đâu, trẻ em) (20/12/2026) – giá lấy từ trang 5 đơn vị (12/2026); danh bạ dùng 3 đơn vị TOUR địa phương đã có: vòng Chrome nên tìm “tour Đà Lạt 2 ngày 1 đêm” trên Google Maps và thêm vào danh bạ; trang Intour Nha Trang ghi điểm đón Sài Gòn mâu thuẫn với lịch trình – nên kiểm lại
 - [x] tour-da-lat-4-ngay-3-dem – "tour đà lạt 4 ngày 3 đêm" (phụ: giá, từ tp hcm, từ hà nội, đi những đâu, trẻ em, chưa gồm gì, tour hay tự túc) (20/12/2026) – giá lấy từ trang 6 đơn vị (12/2026; trang vietnambooking chặn đọc tự động); danh bạ dùng 3 đơn vị TOUR địa phương đã có: vòng Chrome nên tìm “tour Đà Lạt 4 ngày 3 đêm” trên Google Maps và thêm vào danh bạ; trang ilaca và Latour Đà Lạt có chỗ ghi mâu thuẫn (điểm đón, “3 ngày 2 đêm”) – nên kiểm lại
-- [ ] tour-mao-hiem-da-lat – canyoning Datanla, trekking, kayak: giá, an toàn
+- [x] tour-mao-hiem-da-lat – "tour mạo hiểm đà lạt" (phụ: canyoning đà lạt giá, vượt thác datanla có nguy hiểm không, trẻ em mấy tuổi, không biết bơi, mùa nào, mặc gì, trekking đi đâu) (20/12/2026) – giá từ trang Highland Sport Travel, Vinpearl, Vietnam Booking Center, Civitatis (12/2026); danh bạ 5 đơn vị lấy số liệu Google qua Wanderlog (chưa mở Google Maps trực tiếp): vòng Chrome nên kiểm lại; đã sửa giá canyoning sai trong bài thac-da-lat (vi + en)
 
 CỤM D – THUÊ ĐỒ, CHỤP ẢNH (trụ: thue-do-chup-anh-da-lat)
 - [x] thue-do-chup-anh-da-lat – "thuê đồ đà lạt" / "tiệm thuê đồ đà lạt" / "thuê váy đà lạt" (12/12/2026) – nên thêm mục "thuê đồ nam"

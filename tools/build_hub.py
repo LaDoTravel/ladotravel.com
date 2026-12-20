@@ -38,7 +38,9 @@ def articles():
         loc = 'da-lat' if ('Đà Lạt' in t or 'da-lat' in href) else 'lam-dong'
         out.append({'slug': href, 't': t, 'd': d, 'c': html.unescape(cat), 'g': group_of(html.unescape(cat)),
                     'loc': loc, 'date': lm.get(href, '')[:10]})
-    out.sort(key=lambda a: a['date'], reverse=True)
+    # cùng ngày: bài thêm vào sitemap sau (mới hơn) lên trước
+    pos = {m.group(1): k for k, m in enumerate(re.finditer(r'<loc>https://ladotravel\.com/blog/([^/<]+)/</loc>', sm))}
+    out.sort(key=lambda a: (a['date'], pos.get(a['slug'], -1)), reverse=True)
     return out
 
 
