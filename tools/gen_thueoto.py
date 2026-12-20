@@ -36,7 +36,7 @@ BODY = '''
 <tr><td>Đà Lạt – Mũi Né (1 chiều)</td><td>Khoảng 2.100.000–2.300.000 đồng</td><td>Hỏi giá</td></tr>
 <tr><td>Đà Lạt – TP.HCM (1 chiều)</td><td>Khoảng 3.700.000–4.200.000 đồng</td><td>Khoảng 4.500.000–4.800.000 đồng</td></tr>
 </tbody></table></div>
-<p>Các mức trên theo một bảng giá tham khảo cập nhật tháng 5/2026, <strong>chưa gồm 10% VAT</strong>. Xe 45 chỗ cho đoàn đông city tour trọn ngày khoảng 3,7–4,6 triệu đồng. Nhiều nhà xe cũng có xe 4 chỗ, giá thấp hơn xe 7 chỗ.</p>
+<p>Các mức trên theo một bảng giá tham khảo cập nhật tháng 5/2026, <strong>chưa gồm 10% VAT</strong>. Xe 45 chỗ cho đoàn đông city tour trọn ngày khoảng 3,7–4,6 triệu đồng. Bảng giá đầy đủ xe 16, 29, 45 chỗ: <a href="../thue-xe-16-cho-da-lat/index.html">thuê xe 16 chỗ Đà Lạt</a>. Nhiều nhà xe cũng có xe 4 chỗ, giá thấp hơn xe 7 chỗ.</p>
 
 <h2 id="t4">Phụ phí hay gặp</h2>
 <ul><li><strong>Quá giờ:</strong> city tour thường tính đến khoảng 17 giờ; quá giờ khoảng 100.000 đồng/giờ với xe nhỏ, 200.000 đồng/giờ với xe lớn.</li>

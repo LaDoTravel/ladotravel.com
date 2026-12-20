@@ -291,7 +291,7 @@ CỤM D – THUÊ ĐỒ, CHỤP ẢNH (trụ: thue-do-chup-anh-da-lat)
 
 CHỦ ĐỀ DỊCH VỤ MỚI (đề xuất 20/12/2026 – kiểm tra không trùng bài có sẵn trước khi viết)
 - [x] tour-da-lat-nua-ngay – "tour đà lạt nửa ngày" (phụ: giá, buổi sáng đi đâu, buổi chiều đi đâu, tour buổi tối, xe riêng nửa ngày, gồm vé chưa, tour hay tự đi, trẻ em) (21/12/2026) – giá từ Lâm Đồng Tours (7 và 10/2026), iVIVU (11/2026), Klook, GetYourGuide, Viator, Traveloka, Expedia, Mui Ne Explorer; danh sách: 2 công ty tour (số từ trang chính thức, chưa kiểm Google Maps) + bảng TOUR xe riêng đã có: vòng Chrome nên tìm “tour Đà Lạt nửa ngày” trên Google Maps và thêm số sao; chưa có chi tiết lịch trình tour chiều 499.000 đ của Lâm Đồng Tours
-- [ ] thue-xe-16-cho-da-lat – "thuê xe 16 chỗ đà lạt" / 29, 45 chỗ cho đoàn (cụm A; bài thuê ô tô mới chỉ có 1 dòng giá 16 chỗ)
+- [x] thue-xe-16-cho-da-lat – "thuê xe 16 chỗ đà lạt" (phụ: giá, đón sân bay, đi nha trang, 29 chỗ, 45 chỗ, bao nhiêu người, tự lái cần bằng gì, xe 45 chỗ vào trung tâm, đặt trước) (21/12/2026) – giá từ bảng giá Lâm Đồng Tours, Hoa Đà Lạt Travel (hai trang ghi giá 16 chỗ giống hệt, không ghi ngày), New Life Travel (11/2026), Go365; quy định xe >29 chỗ từ Báo Lâm Đồng 24/7/2026; danh sách: 2 đơn vị (số từ trang chính thức, chưa kiểm Google Maps) + Sang A Còng (Google Maps): vòng Chrome nên tìm “thuê xe 16 chỗ / 29 chỗ Đà Lạt” trên Google Maps và thêm nhà xe nhiều đánh giá vào danh bạ
 - [ ] tour-da-lat-tu-nha-trang – "tour đà lạt từ nha trang" (cụm C; kiểm trùng với tour 1 ngày / 2N1Đ trước)
 
 ## Ý TƯỞNG HỌC TỪ WEB DU LỊCH LỚN (13/12/2026)
