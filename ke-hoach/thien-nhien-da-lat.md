@@ -147,6 +147,9 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 33. [x] Đặc khu Phú Quý – đã có bài /blog/dao-phu-quy/ (ghi nhận 20/12/2026)
 34. [x] Hồ Đa Mi – hồ Hàm Thuận (thay cho "Thác Đa Mi") – /blog/ho-da-mi/ (đăng 20/12/2026; xã La Dạ theo NQ 1671 – Đa Mi + La Dạ cũ; không có vé chung, báo chí 2024–2026 không nêu giá → không ghi số; cách Phan Thiết 60 km theo 2 nguồn; khoảng cách Đà Lạt/Bảo Lộc chưa chính thức; nhắc tin khu du lịch không phép 2023; TN 4)
 34b. [x] Bãi đá bảy màu Cổ Thạch (bãi đá Cà Dược) – /blog/bai-da-bay-mau-co-thach/ (đăng 20/12/2026; xã Liên Hương theo Báo Lâm Đồng 4/2026 + VOV 7/2026 – Bình Thạnh, Tuy Phong cũ; không nguồn nào nêu vé → ghi chưa chính thức; mùa rêu sau Tết–tháng 4 theo Vietnam Tourism; cách Phan Thiết 100 km; Gành Son/Mũi Né khoảng cách ước lượng; TN 5. Ghi chú: danh sách Đà Lạt gần cạn – Bích Câu, Minh Tâm chưa có nguồn)
+34c. [x] Cù Lao Câu (Hòn Cau) – /blog/cu-lao-cau-hon-cau/ (đăng 20/12/2026; xã Liên Hương – Phước Thể cũ theo VinWonders + bảng hành chính mới; Mia ghi Vĩnh Hảo → ghi chú; cách bờ 10 km, khu bảo tồn 12.500 ha theo Nhân Dân 5/2026; tàu 250k khứ hồi tham khảo; phí vào đảo chưa chính thức; khoảng cách Đà Lạt chưa chính thức; TN 5)
+34d. [-] Thác Bà (Tánh Linh) – bỏ (kiểm tra 20/12/2026): Báo Lâm Đồng 12/2026: KDL sinh thái thác Bà gần 10 năm hoạt động không phép trong khu bảo tồn Núi Ông, sở ngành thống nhất phương án chấm dứt hoạt động
+- Ghi chú 20/12/2026: thác Cam Ly đã có mục trong /blog/thac-da-lat/ (Báo Lâm Đồng 9/4/2026: còn đón khách nhưng nước ô nhiễm, có mùi) → không viết riêng; Rừng Hoa Đà Lạt (hoa khô) và hồ Vô Cực (trong KDL Đà Lạt Star) không phải thiên nhiên → không viết
 
 ## F. Vùng Đắk Nông cũ – KIỂM TRA KỸ trước khi viết
 35. [x] Hồ Tà Đùng – đã có bài /blog/ho-ta-dung/ (ghi nhận 20/12/2026)
