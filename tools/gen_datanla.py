@@ -73,7 +73,7 @@ BODY = '''
 <li><strong>Thiền viện Trúc Lâm</strong> – khoảng 1,7 – 2,6 km (các nguồn ghi lệch nhau). Xem <a href="../cap-treo-da-lat-thien-vien-truc-lam/index.html">cáp treo Đà Lạt – Thiền viện Trúc Lâm</a>.</li>
 <li><strong>Hồ Tuyền Lâm</strong> – khoảng 2,2 – 4,2 km tùy điểm đến bên hồ; hợp ghép buổi sáng. Xem <a href="../ho-tuyen-lam-da-lat/index.html">hồ Tuyền Lâm</a>.</li>
 <li><strong>Ga cáp treo Đồi Robin</strong> – khoảng 2,8 km (theo Merperle); đi cáp treo sang Thiền viện Trúc Lâm.</li>
-<li><strong>Thác Prenn</strong> – xa hơn về phía nam trên cùng đèo Prenn, cách trung tâm khoảng 10–15 km; xem so sánh trong <a href="../thac-da-lat/index.html">thác Đà Lạt</a>.</li>
+<li><strong>Thác Prenn</strong> – xa hơn về phía nam trên cùng đèo Prenn, cách trung tâm khoảng 10–15 km; xem <a href="../thac-prenn-da-lat/index.html">thác Prenn</a>.</li>
 </ul>
 '''.replace('{MAP}', MAP)
 FAQ = [
