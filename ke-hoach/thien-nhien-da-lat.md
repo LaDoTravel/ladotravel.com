@@ -273,7 +273,7 @@ CỤM C – TOUR (trụ: tour-da-lat-1-ngay)
 
 CỤM D – THUÊ ĐỒ, CHỤP ẢNH (trụ: thue-do-chup-anh-da-lat)
 - [x] thue-do-chup-anh-da-lat – "thuê đồ đà lạt" / "tiệm thuê đồ đà lạt" / "thuê váy đà lạt" (12/12/2026) – nên thêm mục "thuê đồ nam"
-- [ ] chup-anh-ngoai-canh-da-lat – "chụp ảnh đà lạt ngoại cảnh" (phụ: thợ chụp ảnh đà lạt, giá rẻ, đẹp): giá gói chụp, studio, điểm chụp
+- [x] chup-anh-ngoai-canh-da-lat – "chụp ảnh ngoại cảnh đà lạt" (phụ: thợ chụp ảnh đà lạt, giá rẻ, đẹp ở đâu, gồm gì, giờ đẹp, đặt trước) (20/12/2026) – giá từ bảng giá công khai GreenEco, TopHomestay (không ghi ngày), Ngoại Cảnh Đà Lạt, studios.vn, GetYourGuide; danh sách 3 đơn vị (2 lấy số từ trang chính thức, chưa kiểm Google Maps; Pampam theo Google Maps): vòng Chrome nên tìm “chụp ảnh ngoại cảnh Đà Lạt” trên Google Maps, thêm studio nhiều đánh giá vào danh bạ
 - [ ] thue-do-di-da-lat-o-tphcm – "thuê đồ đi đà lạt ở tphcm" (thuê trước khi đi – chỉ viết nếu kiểm chứng được tiệm)
 - [ ] thue-leu-cam-trai-da-lat – thuê lều, đồ cắm trại + nơi được phép cắm trại (Nghị định 146/2026 về môi trường rừng)
 - [ ] chup-anh-cuoi-da-lat – "chụp ảnh cưới đà lạt": giá gói, mùa đẹp, điểm chụp (cạnh tranh cao, viết sau)

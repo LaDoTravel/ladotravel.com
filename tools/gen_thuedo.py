@@ -12,7 +12,7 @@ LEDE = ('Không muốn xách cả vali váy áo lên Đà Lạt? Thành phố c�
 TOC = [('t1','Tóm tắt nhanh'),('t2','Thuê được những gì?'),('t3','Giá thuê tham khảo'),('t4','Cách thuê và đặt cọc'),
        ('t5','Gợi ý đồ theo điểm chụp'),('t6','Mẹo để có ảnh đẹp'),('t7','Danh sách tiệm thuê đồ'),('t8','Thuê máy ảnh'),('hoi-dap','Hỏi đáp')]
 BODY = '''
-<h2 id="t1">Tóm tắt nhanh</h2><p class="tip">🧭 Thuộc cụm <a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – so sánh mọi loại xe</a>. 📞 Cần liên hệ ngay? Xem <a href="#t7">danh sách 14 tiệm thuê đồ</a> và <a href="#t8">chỗ thuê máy ảnh</a> kèm số điện thoại, Zalo.</p>
+<h2 id="t1">Tóm tắt nhanh</h2><p class="tip">🧭 Thuộc cụm <a href="../thue-xe-da-lat/index.html">Thuê xe Đà Lạt – so sánh mọi loại xe</a>. 📸 Muốn thuê thợ chụp: <a href="../chup-anh-ngoai-canh-da-lat/index.html">chụp ảnh ngoại cảnh Đà Lạt – giá gói, studio</a>. 📞 Cần liên hệ ngay? Xem <a href="#t7">danh sách 14 tiệm thuê đồ</a> và <a href="#t8">chỗ thuê máy ảnh</a> kèm số điện thoại, Zalo.</p>
 <div class="tblwrap"><table><thead><tr><th>Mục</th><th>Thông tin (tham khảo)</th></tr></thead><tbody>
 <tr><td>Đồ du lịch, váy maxi, váy thời trang</td><td>Khoảng 50.000–120.000 đồng/ngày, có tiệm kèm 1 phụ kiện</td></tr>
 <tr><td>Đồ cổ trang, Việt phục</td><td>Khoảng 100.000–200.000 đồng/bộ ở các quán, studio chụp theo chủ đề</td></tr>
