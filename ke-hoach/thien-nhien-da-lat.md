@@ -152,7 +152,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 35. [x] Hồ Tà Đùng – đã có bài /blog/ho-ta-dung/ (ghi nhận 20/12/2026)
 36. [ ] Cụm thác Dray Sáp – Gia Long (bờ Lâm Đồng; Dray Nur thuộc Đắk Lắk, không tính) – HOÃN (kiểm tra 20/12/2026): chỉ có nguồn 2022–2025 ghi địa chỉ huyện cũ, giá vé lệch 40k/80k, không có tin 2026 về đơn vị quản lý/còn đón khách → chờ nguồn mới
 37. [-] Thác Liêng Nung – bỏ (kiểm tra 20/12/2026): Báo Lâm Đồng 16/12/2025: dự án khu du lịch một phần xuống cấp, bỏ hoang, cảnh đẹp "vẫn ở dạng tiềm năng" (phường Đông Gia Nghĩa) → không phải điểm đang hoạt động
-38. [ ] Thác Đắk G'Lun
+38. [x] Thác Đắk G'Lun (KDL Đắk G'Lung) – /blog/thac-dak-glun/ (đăng 20/12/2026; thôn Quảng Tâm, xã Tuy Đức theo website dakglung.vn; còn hoạt động theo tin 4/2026 + tour khởi hành 12/2026–3/2027; vé nguồn lệch miễn phí/40k → chưa chính thức; độ cao 58 m (Báo Lâm Đồng) vs 68 m (website); cách Gia Nghĩa 55 km; khoảng cách Đà Lạt chưa chính thức; thêm CONTACT 0261 6299 888; TN 4. Ghi chú: danh sách Đà Lạt đã cạn – vòng sau nên tìm thêm điểm Đà Lạt mới (vd. kiểm lại Bích Câu, Minh Tâm) để giữ tỉ lệ 70%)
 39. [-] Hang động núi lửa Krông Nô – bỏ (kiểm tra 20/12/2026): sau vụ du khách tử vong 3/2025, cấm tự ý tham quan, không mở tour (Tuổi Trẻ, Đại Đoàn Kết) → không hướng dẫn
 
 ## KHÔNG viết (đã đóng hoặc không ổn)

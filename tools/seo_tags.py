@@ -66,6 +66,7 @@ MAPQ = {
 # Không thêm nút chỉ đường cho điểm đang cấm/rào (vd. dinh-pinhatt-da-lat).
 # Liên hệ chính thức (Google Maps, xem 13/12/2026): slug -> [(tên, điện thoại, website)]
 CONTACT = {
+    'thac-dak-glun': [("KDL thác Đắk G'Lung", '+842616299888', 'https://dakglung.vn/')],
     'thac-da-lat': [('KDL thác Datanla', '+84981166068', 'https://dalattourist.com.vn/'), ('KDL thác Prenn', '+84949753587', '')],
     'nui-langbiang-da-lat': [('KDL Lang Biang', '+842633839456', 'https://dalattourist.com.vn/')],
     'thung-lung-vang-ho-suoi-vang': [('Thung Lũng Vàng', '+84975152174', 'http://thunglungvang.vn/')],
