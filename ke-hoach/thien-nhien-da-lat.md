@@ -136,6 +136,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 24. [x] Khu du lịch thác Bobla (Di Linh) – /blog/thac-bobla-di-linh/ (đăng 12/12/2026; xã Di Linh, Liên Đầm cũ; vé 220k gồm xe điện theo nguồn 11/2025 + 2026; giờ mở cửa nguồn mâu thuẫn → không ghi)
 25. [-] Thác Ba Giọt – bỏ (kiểm tra 19/12/2026): thác Ba Giọt được biết đến ở xã Phú Vinh, Định Quán, Đồng Nai (MIA.vn 3/2026), không thuộc Lâm Đồng
 26. [x] Đồi chè Tâm Châu (Bảo Lộc) – /blog/doi-che-tam-chau-bao-loc/ (đăng 13/12/2026; Phường 2 Bảo Lộc theo web Tâm Châu Farm, Lộc Tân cũ; vào đồi miễn phí theo bài 2024–2025; giá dịch vụ theo bảng Tết 2025, ghi tham khảo; TN 3)
+27b. [x] Thác Tam Hợp (sau chùa Di Đà) – /blog/thac-tam-hop-bao-loc/ (đăng 20/12/2026; Phường 2 Bảo Lộc – thôn 6 xã Lộc Tân, Bảo Lâm cũ theo MIA + Báo Lâm Đồng 2025 + NQ 1671 khoản 105; thác 70 m theo VinWonders/VnExpress/MIA; vé ghi miễn phí nhưng chưa chính thức; giờ chưa chính thức; cách Bảo Lộc nguồn lệch 23–35 km; TN 4. Ghi chú: tìm lại điểm Đà Lạt 20/12 – Ankroet chỉ là khu thủy điện, Hang Cọp vẫn đóng chính thức (localvietnam 5/2026), Bích Câu/Minh Tâm/vườn lavender Tuyền Lâm/Hoa Sơn Điền Trang không có nguồn 2025–2026 → danh sách Đà Lạt đã cạn thật; cần anh gợi ý điểm Đà Lạt mới)
 27. [-] Vườn quốc gia Cát Tiên – bỏ (kiểm tra 19/12/2026): QĐ 2058/QĐ-TTg (27/10/2026) giao toàn bộ VQG cho UBND TP Đồng Nai quản lý; HĐND Đồng Nai 11/11/2026 tán thành điều chỉnh địa giới phần Lâm Đồng về Đồng Nai (VietnamPlus) → không còn thuộc Lâm Đồng
 
 ## E. Vùng Bình Thuận cũ (nay thuộc Lâm Đồng)
