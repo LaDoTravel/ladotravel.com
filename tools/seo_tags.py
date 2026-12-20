@@ -66,7 +66,6 @@ MAPQ = {
 # Không thêm nút chỉ đường cho điểm đang cấm/rào (vd. dinh-pinhatt-da-lat).
 # Liên hệ chính thức (Google Maps, xem 13/12/2026): slug -> [(tên, điện thoại, website)]
 CONTACT = {
-    'me-linh-coffee-garden-da-lat': [('Mê Linh Coffee Garden', '+84919619888', 'https://melinhcoffeegarden.com/')],
     'thac-dak-glun': [("KDL thác Đắk G'Lung", '+842616299888', 'https://dakglung.vn/')],
     'thac-prenn-da-lat': [('KDL thác Prenn', '+84949753587', '')],
     'thac-datanla-da-lat': [('KDL thác Datanla', '+84981166068', 'https://dalattourist.com.vn/')],
