@@ -44,7 +44,7 @@ BODY = '''
 <tr><td>Nhóm bạn, gia đình</td><td>Khoảng 360.000–800.000 đ/người tùy gói</td></tr>
 <tr><td>Bình minh, hoàng hôn</td><td>Có nơi khoảng 2.500.000 đ/gói</td></tr>
 <tr><td>Cả ngày (nhiều điểm, nhiều bộ đồ)</td><td>Khoảng 3.000.000–3.500.000 đ</td></tr>
-<tr><td>Ảnh cưới ngoại cảnh</td><td>Khoảng 10,9–25,9 triệu đ/gói (xem bài riêng sau)</td></tr>
+<tr><td>Ảnh cưới ngoại cảnh</td><td>Khoảng 10,9–25,9 triệu đ/gói (xem <a href="../chup-anh-cuoi-da-lat/index.html">chụp ảnh cưới Đà Lạt</a>)</td></tr>
 <tr><td>Thường chưa gồm</td><td>Vé vào cổng điểm chụp, xe đi lại, đồ thuê thêm (có nơi 200.000 đ/bộ), thêm điểm chụp, chỉnh thêm ảnh</td></tr>
 <tr><td>Giờ đẹp</td><td>Khoảng 6:00–9:00 sáng và 15:00–17:00 chiều; mùa khô tháng 11 – tháng 4 ít mưa</td></tr>
 <tr><td>Tìm studio gần bạn</td><td><a href="''' + MAP + '''" target="_blank" rel="noopener">📍 Tìm “chụp ảnh ngoại cảnh Đà Lạt” trên Google Maps</a></td></tr>
