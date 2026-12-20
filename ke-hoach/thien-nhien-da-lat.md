@@ -289,7 +289,7 @@ CỤM D – THUÊ ĐỒ, CHỤP ẢNH (trụ: thue-do-chup-anh-da-lat)
 - [x] chup-anh-cuoi-da-lat – "chụp ảnh cưới đà lạt" (phụ: bao nhiêu tiền, giá rẻ, trọn gói gồm gì, mùa nào đẹp, ở đâu đẹp, mấy ngày, studio Đà Lạt hay TP.HCM) (20/12/2026) – giá từ bảng giá công khai Ngoại Cảnh Đà Lạt, High Studio (6/2025), September Studios, Toplist/Mytour; danh sách 6 studio (2 số từ trang chính thức, 4 số trùng ≥2 trang tổng hợp), chưa kiểm Google Maps: vòng Chrome nên kiểm trên Google Maps (“chụp ảnh cưới Đà Lạt”) và thêm số sao. CỤM D đã viết hết.
 
 CHỦ ĐỀ DỊCH VỤ MỚI (đề xuất 20/12/2026 – kiểm tra không trùng bài có sẵn trước khi viết)
-- [ ] tour-da-lat-nua-ngay – "tour đà lạt nửa ngày" (cụm C; city tour buổi sáng/chiều, tour đêm)
+- [x] tour-da-lat-nua-ngay – "tour đà lạt nửa ngày" (phụ: giá, buổi sáng đi đâu, buổi chiều đi đâu, tour buổi tối, xe riêng nửa ngày, gồm vé chưa, tour hay tự đi, trẻ em) (21/12/2026) – giá từ Lâm Đồng Tours (7 và 10/2026), iVIVU (11/2026), Klook, GetYourGuide, Viator, Traveloka, Expedia, Mui Ne Explorer; danh sách: 2 công ty tour (số từ trang chính thức, chưa kiểm Google Maps) + bảng TOUR xe riêng đã có: vòng Chrome nên tìm “tour Đà Lạt nửa ngày” trên Google Maps và thêm số sao; chưa có chi tiết lịch trình tour chiều 499.000 đ của Lâm Đồng Tours
 - [ ] thue-xe-16-cho-da-lat – "thuê xe 16 chỗ đà lạt" / 29, 45 chỗ cho đoàn (cụm A; bài thuê ô tô mới chỉ có 1 dòng giá 16 chỗ)
 - [ ] tour-da-lat-tu-nha-trang – "tour đà lạt từ nha trang" (cụm C; kiểm trùng với tour 1 ngày / 2N1Đ trước)
 
