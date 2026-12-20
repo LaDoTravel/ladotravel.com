@@ -181,7 +181,8 @@ Mỗi vòng Chrome đăng tối đa 1 bài giới thiệu một bài web chưa c
 
 ## Tài khoản trên Chrome (kiểm tra 20/12/2026)
 - Facebook Tuan Le Anh quản lý Trang LaDo Travel. Google mặc định là hoadalatdlfw (HDL); tài khoản có quyền YouTube/Search Console LaDo là tuangreencloud = tài khoản thứ 2 → dùng /u/1/ hoặc ?authuser=1.
-- TikTok và Pinterest trên Chrome đang là tài khoản HDL → vòng Chrome bỏ qua, không đăng nội dung LaDo lên đó.
+- Pinterest: đã đăng nhập LaDo Travel (@ladotravel) từ 20/12/2026 – vòng Chrome ghim được.
+- TikTok: tài khoản LaDo (email tuangreencloud) bị TikTok cấm 20/12/2026, anh Tuấn tự khiếu nại → vòng Chrome bỏ qua TikTok cho đến khi ghi ở đây là đã mở lại.
 
 ## Facebook Reels đã đăng (trang LaDo Travel – facebook.com/ladotravel/reels/)
 Mỗi vòng Chrome đăng 1 Reel từ video Shorts đã có (tệp ở site/media/), theo thứ tự danh sách "Video Shorts đã đăng". Đăng xong thì thêm dòng vào đây.
