@@ -26,3 +26,5 @@ Tự chạy cuối ui_ux.run(): ảnh chia sẻ og.png riêng cho từng bài (v
 - Nút "📍 Chỉ đường Google Maps": thêm slug + tên tìm vào MAPQ trong tools/seo_tags.py (bài mới có link Google Maps trong bài thì không cần).
 
 - Khung "📞 Liên hệ trực tiếp" (hotline, website chính thức từ Google Maps): thêm vào CONTACT trong tools/seo_tags.py; chỉ ghi website chính thức (không ghi link bán vé, Shopee).
+
+- Lưu ý (20/12/2026): KHÔNG chạy lại tools/gen_thuedo.py (bài trụ đã có bản en/ko – chạy lại sẽ mất thẻ hreflang en/ko và đổi ngày). Muốn thêm link bài con vào bài trụ thì sửa thẳng site/blog/thue-do-chup-anh-da-lat/index.html (và cả gen_thuedo.py cho đồng bộ). Sau khi chạy lại gen_dichvu_hub.py thì chạy python3 tools/ui_ux.py.
