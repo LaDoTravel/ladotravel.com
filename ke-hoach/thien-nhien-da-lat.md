@@ -174,6 +174,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 - Thác Dray Nur: thuộc Đắk Lắk.
 
 ## Video Shorts đã đăng (YouTube + TikTok)
+**ĐÃ BỎ từ 21/12/2026 (anh Tuấn dặn, tiết kiệm token vì web chưa có người dùng): không làm video mới, không đăng YouTube Shorts, Facebook Reels, TikTok. Pinterest chỉ ghim video có sẵn.**
 - Đồi Đa Phú – https://youtube.com/shorts/1MxqR8ucSqA (12/12/2026)
 - Hồ Tuyền Lâm – https://youtube.com/shorts/FzICPm4yIrk (12/12/2026)
 - Đèo Tà Nung – https://youtube.com/shorts/b9VFvVsMlwI (12/12/2026)
