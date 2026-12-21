@@ -109,7 +109,7 @@ def contact_html(slug, lang):
 
 
 # Lưu ý đi rừng / bãi cỏ (vùng Lạc Dương cũ và các điểm có đi rừng)
-FOREST_SLUGS = {'nui-langbiang-da-lat', 'vuon-quoc-gia-bidoup-nui-ba', 'lang-cu-lan-da-lat', 'thung-lung-vang-ho-suoi-vang',
+FOREST_SLUGS = {'nui-langbiang-da-lat', 'nui-dai-binh-bao-loc', 'vuon-quoc-gia-bidoup-nui-ba', 'lang-cu-lan-da-lat', 'thung-lung-vang-ho-suoi-vang',
                 'mong-dao-nguyen-da-lat', 'doi-thien-phuc-duc-da-lat', 'doi-da-phu-da-lat', 'doi-du-sinh-da-lat', 'khu-du-lich-rung-madagui',
                 'du-lich-sinh-thai-ben-vung-lam-dong', 'thac-pongour', 'deo-ta-nung-da-lat', 'tour-mao-hiem-da-lat'}
 FOREST = {
