@@ -70,6 +70,7 @@ BODY = '''
 <p>Thích vận động: <a href="../tour-mao-hiem-da-lat/index.html">tour mạo hiểm Đà Lạt – canyoning vượt thác Datanla, trekking, chèo SUP, kayak</a>.</p>
 <p>Mê ăn uống: <a href="../food-tour-da-lat/index.html">food tour Đà Lạt – tour ẩm thực đêm đi bộ, đi xe máy, tự đi ăn 1 ngày</a>.</p>
 <p>Chỉ có một buổi: <a href="../tour-da-lat-nua-ngay/index.html">tour Đà Lạt nửa ngày – tour sáng, chiều, tour đêm, xe riêng 4 tiếng</a>.</p>
+<p>Đang ở Nha Trang: <a href="../tour-da-lat-tu-nha-trang/index.html">tour Đà Lạt từ Nha Trang – tour 1 ngày, 2 ngày 1 đêm, 3 ngày 2 đêm, giờ đón, giá trẻ em</a>.</p>
 <p>Muốn tự đi, xem <a href="../thue-xe-may-da-lat/index.html">thuê xe máy Đà Lạt</a> và <a href="../lich-trinh-da-lat-3-ngay-2-dem/index.html">lịch trình 3 ngày 2 đêm</a>.</p>
 <h2 id="t8">Đơn vị tour, xe riêng ở Đà Lạt</h2>
 ''' + '<p>Ngoài các trang đặt tour trực tuyến, bạn có thể liên hệ trực tiếp các đơn vị địa phương dưới đây để hỏi lịch trình và giá.</p>' + table(TOUR) + '''
