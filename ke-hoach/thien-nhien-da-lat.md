@@ -203,6 +203,7 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - Đồi Thiên Phúc Đức – 12/12/2026
 - Làng Cù Lần – 12/12/2026
 - Hồ Xuân Hương – 12/12/2026
+- Đồi Đa Phú – 21/12/2026
 
 ## Bản tiếng Anh / tiếng Hàn (dịch từ bài tiếng Việt đã kiểm chứng – dùng tools/build_lang.py, mẫu tools/gen_en_thac.py, tools/gen_ko_thac.py)
 - [x] thac-da-lat – en + ko (12/12/2026)
