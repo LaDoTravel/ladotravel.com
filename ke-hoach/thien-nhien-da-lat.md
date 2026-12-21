@@ -188,6 +188,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 ## Facebook bài viết đã đăng (trang LaDo Travel)
 Mỗi vòng Chrome đăng tối đa 1 bài giới thiệu một bài web chưa chia sẻ; thêm dòng sau khi đăng.
 - tour-da-lat-2-ngay-1-dem – 20/12/2026
+- nui-dai-binh-bao-loc – 21/12/2026
 
 ## Tài khoản trên Chrome (kiểm tra 20/12/2026)
 - Facebook Tuan Le Anh quản lý Trang LaDo Travel. Google mặc định là hoadalatdlfw (HDL); tài khoản có quyền YouTube/Search Console LaDo là tuangreencloud = tài khoản thứ 2 → dùng /u/1/ hoặc ?authuser=1.
@@ -321,3 +322,6 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 - Liên hệ: khu du lịch có số điện thoại / website chính thức trên Google Maps → thêm vào CONTACT trong tools/seo_tags.py (hiện khung "📞 Liên hệ trực tiếp" dưới đoạn mở đầu, cả vi/en/ko). Không ghi link bán vé bên thứ ba, Shopee.
 
 - Khung an toàn tự động (tools/seo_tags.py): FOREST (vắt, ruồi vàng, vệ sinh, cắm trại), FIRE (mùa khô rừng thông, đốt thực bì có kiểm soát, gọi 114), DRIVE (đèo dốc). Bài mới có rừng thông / đi rừng / thuê xe thì thêm slug vào FOREST_SLUGS, FIRE_SLUGS, DRIVE_SLUGS.
+
+## Đã xin lập chỉ mục (Search Console)
+- /blog/nui-dai-binh-bao-loc/ – 21/12/2026 (ho-da-mi đã nằm trên Google)
