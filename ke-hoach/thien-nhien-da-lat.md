@@ -190,6 +190,7 @@ Bảo tàng Sinh học, thác Cam Ly (3,2 sao). Có thể nhắc gộp trong bà
 Mỗi vòng Chrome đăng tối đa 1 bài giới thiệu một bài web chưa chia sẻ; thêm dòng sau khi đăng.
 - tour-da-lat-2-ngay-1-dem – 20/12/2026
 - nui-dai-binh-bao-loc – 21/12/2026
+- tour-da-lat-3-ngay-2-dem – 22/12/2026
 
 ## Tài khoản trên Chrome (kiểm tra 20/12/2026)
 - Facebook Tuan Le Anh quản lý Trang LaDo Travel. Google mặc định là hoadalatdlfw (HDL); tài khoản có quyền YouTube/Search Console LaDo là tuangreencloud = tài khoản thứ 2 → dùng /u/1/ hoặc ?authuser=1.
@@ -206,6 +207,7 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - Làng Cù Lần – 12/12/2026
 - Hồ Xuân Hương – 12/12/2026
 - Đồi Đa Phú – 21/12/2026
+- Hồ Tuyền Lâm – 22/12/2026
 
 ## Bản tiếng Anh / tiếng Hàn (dịch từ bài tiếng Việt đã kiểm chứng – dùng tools/build_lang.py, mẫu tools/gen_en_thac.py, tools/gen_ko_thac.py)
 - [x] thac-da-lat – en + ko (12/12/2026)
@@ -326,4 +328,6 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 - Khung an toàn tự động (tools/seo_tags.py): FOREST (vắt, ruồi vàng, vệ sinh, cắm trại), FIRE (mùa khô rừng thông, đốt thực bì có kiểm soát, gọi 114), DRIVE (đèo dốc). Bài mới có rừng thông / đi rừng / thuê xe thì thêm slug vào FOREST_SLUGS, FIRE_SLUGS, DRIVE_SLUGS.
 
 ## Đã xin lập chỉ mục (Search Console)
+**Số thứ tự tài khoản Google hay đổi (22/12/2026: tuangreencloud ở /u/0/, còn /u/1/ là muabanten).** Mở /u/1/ mà báo không có quyền thì thử /u/0/ rồi /u/2/; đúng là khi thấy ladotravel.com và avatar chữ T.
 - /blog/nui-dai-binh-bao-loc/ – 21/12/2026 (ho-da-mi đã nằm trên Google)
+- /en/blog/thac-pongour/, /ko/blog/thac-pongour/ – 22/12/2026 (tour-da-lat-3-ngay-2-dem đã nằm trên Google)
