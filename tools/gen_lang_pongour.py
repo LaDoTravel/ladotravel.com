@@ -26,7 +26,6 @@ en_body = f'''<h2 id="t1">Quick facts</h2><div class="tblwrap"><table><thead><tr
 <tr><td>Status</td><td>National scenic site, recognised in 2000</td></tr>
 <tr><td>Festival</td><td>Every year on the full moon of the first lunar month</td></tr>
 </tbody></table></div>
-<p class="mapbtn"><a href="{MAPS}" target="_blank" rel="noopener">📍 Directions on Google Maps</a></p>
 <p>Pongour is a natural waterfall with no big park or man-made decorations around it. LaDo Travel rates it <strong>5/5 for nature</strong>. The trade-off is distance: it is further than Datanla and Prenn, so plan at least half a day.</p>
 
 <h2 id="t2">What makes Pongour Falls special?</h2><ul>
@@ -129,7 +128,6 @@ ko_body = f'''<h2 id="t1">한눈에 보기</h2><div class="tblwrap"><table><thea
 <tr><td>지정</td><td>국가 명승지, 2000년 지정</td></tr>
 <tr><td>축제</td><td>매년 음력 1월 보름</td></tr>
 </tbody></table></div>
-<p class="mapbtn"><a href="{MAPS}" target="_blank" rel="noopener">📍 구글 지도 길찾기</a></p>
 <p>퐁구르는 자연 그대로의 폭포로, 주변에 큰 공원이나 인공 조형물이 없습니다. LaDo Travel은 이곳을 <strong>자연 5/5</strong>로 평가합니다. 대신 다딴라·쁘렌보다 멀어서 최소 반나절은 잡아야 합니다.</p>
 
 <h2 id="t2">퐁구르 폭포의 매력</h2><ul>
