@@ -335,3 +335,4 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 **Số thứ tự tài khoản Google hay đổi (22/12/2026: tuangreencloud ở /u/0/, còn /u/1/ là muabanten).** Mở /u/1/ mà báo không có quyền thì thử /u/0/ rồi /u/2/; đúng là khi thấy ladotravel.com và avatar chữ T.
 - /blog/nui-dai-binh-bao-loc/ – 21/12/2026 (ho-da-mi đã nằm trên Google)
 - /en/blog/thac-pongour/, /ko/blog/thac-pongour/ – 22/12/2026 (tour-da-lat-3-ngay-2-dem đã nằm trên Google)
+- 23/12/2026: đã nằm trên Google, không cần xin: /blog/tour-da-lat-tu-tphcm/, /en/ và /ko/blog/tour-da-lat-3-ngay-2-dem/ (tuangreencloud hôm nay ở /u/1/)
