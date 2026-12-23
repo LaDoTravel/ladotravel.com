@@ -191,6 +191,7 @@ Mỗi vòng Chrome đăng tối đa 1 bài giới thiệu một bài web chưa c
 - tour-da-lat-2-ngay-1-dem – 20/12/2026
 - nui-dai-binh-bao-loc – 21/12/2026
 - tour-da-lat-3-ngay-2-dem – 22/12/2026
+- tour-da-lat-tu-tphcm – 23/12/2026
 
 ## Tài khoản trên Chrome (kiểm tra 20/12/2026)
 - Facebook Tuan Le Anh quản lý Trang LaDo Travel. Google mặc định là hoadalatdlfw (HDL); tài khoản có quyền YouTube/Search Console LaDo là tuangreencloud = tài khoản thứ 2 → dùng /u/1/ hoặc ?authuser=1.
@@ -208,6 +209,9 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - Hồ Xuân Hương – 12/12/2026
 - Đồi Đa Phú – 21/12/2026
 - Hồ Tuyền Lâm – 22/12/2026
+- Đèo Tà Nung – 23/12/2026
+- Đã có trên trang Pinterest từ trước (kiểm tra 23/12/2026), KHÔNG ghim lại: Đồi Du Sinh, Cao Nguyên Hoa, The Florest, Pinhatt, và mọi video ở trên (Đa Phú, Tuyền Lâm, Tà Nung đang bị ghim trùng).
+- Chưa thấy ghim dạng video: thac-da-lat.mp4, da-lat-co-gi-choi.mp4. Trước khi ghim, xem pinterest.com/ladotravel/_created/ để chắc chưa có. Ghim hết 2 video này thì bỏ bước Pinterest.
 
 ## Bản tiếng Anh / tiếng Hàn (dịch từ bài tiếng Việt đã kiểm chứng – dùng tools/build_lang.py, mẫu tools/gen_en_thac.py, tools/gen_ko_thac.py)
 - [x] thac-da-lat – en + ko (12/12/2026)
