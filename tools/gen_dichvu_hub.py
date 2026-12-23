@@ -43,6 +43,7 @@ BODY = '''
 <div><h3><a href="../food-tour-da-lat/index.html">Food tour Đà Lạt</a></h3><p>Tour ẩm thực đêm đi bộ khoảng 25–36 USD/người (≈650.000–940.000 đ), xe máy khoảng 32 USD, gói cả ngày từ 400.000 đ; món ăn, tự đi food tour 1 ngày, ăn chay.</p></div>
 <div><h3><a href="../tour-da-lat-nua-ngay/index.html">Tour Đà Lạt nửa ngày</a></h3><p>Tour ghép buổi sáng Datanla – Đường hầm đất sét – Crazy House khoảng 450.000–482.000 đ, buổi chiều Mongo Land khoảng 499.000–535.000 đ, tối cồng chiêng 300.000 đ, xe riêng 4 tiếng; vé chưa gồm, tour hay tự đi.</p></div>
 <div><h3><a href="../tour-da-lat-tu-nha-trang/index.html">Tour Đà Lạt từ Nha Trang</a></h3><p>Tour ghép 1 ngày khoảng 950.000–1.150.000 đ, 2 ngày 1 đêm khoảng 1.100.000–2.200.000 đ, 3 ngày 2 đêm khoảng 2.950.000 đ; giờ đón, lịch trình, đèo Khánh Lê, giá trẻ em, tour hay tự đi.</p></div>
+<div><h3><a href="../tour-da-lat-tu-tphcm/index.html">Tour Đà Lạt từ TP.HCM</a></h3><p>Tour ghép 3 ngày 2 đêm xe ban ngày khoảng 2.390.000–3.990.000 đ, 3 ngày 3 đêm xe giường nằm khoảng 2.290.000–3.430.000 đ, 4 ngày 3 đêm, tour bay; điểm đón Sài Gòn, giá trẻ em, tour hay tự đi.</p></div>
 <div><h3><a href="../tour-san-may-da-lat/index.html">Tour săn mây Đà Lạt</a></h3><p>Tour ghép khoảng 200.000–450.000 đ/người, đón 4:00–4:30 đi Cầu Đất; xe riêng khứ hồi, cắm trại săn mây, chọn tour uy tín.</p></div>
 <div><h3><a href="../san-may-da-lat/index.html">Săn mây Đà Lạt</a></h3><p>Đi đâu, mấy giờ, mặc gì – tự đi hay đi tour.</p></div>
 </div>
