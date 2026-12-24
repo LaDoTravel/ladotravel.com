@@ -6,6 +6,24 @@ Trước khi viết mỗi bài: kiểm tra lại trên Google (bảng thông tin
 Giá vé, giờ mở cửa: chỉ ghi khi có nguồn 2025–2026, luôn ghi "tham khảo". Viết xong đánh dấu [x] kèm đường dẫn.
 Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bài Đà Lạt xen 1 bài ngoài Đà Lạt.
 
+## CỤM "DU LỊCH LÂM ĐỒNG" – ƯU TIÊN SỐ 1 (anh Tuấn chốt 24/12/2026)
+Mục tiêu: đưa web lên Google với từ khóa "du lịch lâm đồng". TRANG CHỦ giữ từ khóa chính "du lịch Lâm Đồng" – KHÔNG viết bài khác nhắm đúng cụm này để khỏi tự cạnh tranh.
+Mỗi bài trong cụm: một từ khóa riêng, link về trang chủ với chữ "du lịch Lâm Đồng" (1 lần, tự nhiên), link về bài trụ /blog/dia-diem-du-lich-lam-dong/, và thêm link bài mới vào bài trụ (sửa cả site/blog/dia-diem-du-lich-lam-dong/index.html, không chạy lại gen vì sẽ mất thẻ en/ko sau này).
+Viết theo thứ tự, vòng ngày LẺ lấy bài đầu tiên chưa [x]:
+- [x] Địa điểm du lịch Lâm Đồng (bài trụ, 30 điểm) – /blog/dia-diem-du-lich-lam-dong/ (24/12/2026)
+- [ ] du lịch Lâm Đồng tự túc – chi phí theo số ngày, đặt gì trước, đi lại, mẫu ngân sách (giá phải có nguồn)
+- [ ] chùa Linh Quy Pháp Ấn (cổng trời Bảo Lộc) – bài một địa điểm
+- [ ] du lịch Bảo Lộc 2 ngày 1 đêm – lịch trình từng buổi (khác bài "Bảo Lộc có gì chơi")
+- [ ] du lịch Lâm Đồng sau sáp nhập – 5 vùng, tên phường xã mới của các điểm du lịch, cách đặt xe/tìm bản đồ theo tên mới
+- [ ] lịch trình Lâm Đồng 7 ngày – Bảo Lộc, Đà Lạt, Mũi Né (rừng – hoa – biển)
+- [ ] hang động núi lửa Đắk Nông (Chư B'lúk, Krông Nô) – kiểm tra kỹ còn mở, cách đăng ký tham quan
+- [ ] thác Đray Sáp – Gia Long (Đắk Nông cũ) – kiểm tra còn mở
+- [ ] Vườn quốc gia Cát Tiên phía Lâm Đồng (Cát Lộc) – kiểm tra có đón khách
+- [ ] du lịch Phan Thiết 3 ngày 2 đêm – lịch trình
+- [ ] ẩm thực, đặc sản Lâm Đồng theo 5 vùng
+- [ ] tour du lịch Lâm Đồng – loại tour, giá có nguồn
+Hết danh sách thì quay lại lịch xen kẽ thiên nhiên / dịch vụ như cũ.
+
 ## Đã có bài
 - [x] Khu du lịch Langbiang – /blog/nui-langbiang-da-lat/
 - [x] Thác Datanla, Prenn, Pongour – /blog/thac-da-lat/
@@ -255,7 +273,7 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - [x] cao-nguyen-hoa-da-lat – en + ko (21/12/2026)
 - [x] thac-pongour – en + ko (22/12/2026) – bản en/ko có thêm mục "Nearby" (chỉ dùng số liệu đã có trên site); bài tiếng Việt chưa có mục "Đi kèm gần đó", vòng sau nên bổ sung
 - [x] da-lat-tet-2027 – en + ko (24/12/2026)
-- Ưu tiên tiếp (khách nước ngoài hay tìm): (trống – gợi ý vòng sau: nui-langbiang-da-lat và cho-dem-da-lat chỉ thiếu bản ko; hoặc mai-anh-dao đã có; bài chưa có en: da-lat-thang-2, da-lat-thang-1, samten-hills-da-lat, me-linh-coffee-garden-da-lat)
+- Ưu tiên tiếp (khách nước ngoài hay tìm): dia-diem-du-lich-lam-dong (bài trụ, dịch trước), sau đó ( – gợi ý vòng sau: nui-langbiang-da-lat và cho-dem-da-lat chỉ thiếu bản ko; hoặc mai-anh-dao đã có; bài chưa có en: da-lat-thang-2, da-lat-thang-1, samten-hills-da-lat, me-linh-coffee-garden-da-lat)
 
 ## DỊCH VỤ: thuê xe, tour, thuê đồ – SƠ ĐỒ CỤM BÀI SEO (cập nhật 12/12/2026)
 Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
