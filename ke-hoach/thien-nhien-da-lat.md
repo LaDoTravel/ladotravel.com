@@ -11,7 +11,7 @@ Mục tiêu: đưa web lên Google với từ khóa "du lịch lâm đồng". TR
 Mỗi bài trong cụm: một từ khóa riêng, link về trang chủ với chữ "du lịch Lâm Đồng" (1 lần, tự nhiên), link về bài trụ /blog/dia-diem-du-lich-lam-dong/, và thêm link bài mới vào bài trụ (sửa cả site/blog/dia-diem-du-lich-lam-dong/index.html, không chạy lại gen vì sẽ mất thẻ en/ko sau này).
 Viết theo thứ tự, vòng ngày LẺ lấy bài đầu tiên chưa [x]:
 - [x] Địa điểm du lịch Lâm Đồng (bài trụ, 30 điểm) – /blog/dia-diem-du-lich-lam-dong/ (24/12/2026)
-- [ ] du lịch Lâm Đồng tự túc – chi phí theo số ngày, đặt gì trước, đi lại, mẫu ngân sách (giá phải có nguồn)
+- [x] du lịch Lâm Đồng tự túc – /blog/du-lich-lam-dong-tu-tuc/ (25/12/2026; 3 mẫu ngân sách; giá phòng Mũi Né bình dân chưa có nguồn cụ thể → ghi là giả định)
 - [ ] chùa Linh Quy Pháp Ấn (cổng trời Bảo Lộc) – bài một địa điểm
 - [ ] du lịch Bảo Lộc 2 ngày 1 đêm – lịch trình từng buổi (khác bài "Bảo Lộc có gì chơi")
 - [ ] du lịch Lâm Đồng sau sáp nhập – 5 vùng, tên phường xã mới của các điểm du lịch, cách đặt xe/tìm bản đồ theo tên mới
