@@ -275,7 +275,8 @@ Mỗi vòng Chrome ghim 1–2 video Shorts chưa có trong danh sách này (pint
 - [x] cao-nguyen-hoa-da-lat – en + ko (21/12/2026)
 - [x] thac-pongour – en + ko (22/12/2026) – bản en/ko có thêm mục "Nearby" (chỉ dùng số liệu đã có trên site); bài tiếng Việt chưa có mục "Đi kèm gần đó", vòng sau nên bổ sung
 - [x] da-lat-tet-2027 – en + ko (24/12/2026)
-- Ưu tiên tiếp (khách nước ngoài hay tìm): dia-diem-du-lich-lam-dong (bài trụ, dịch trước), sau đó ( – gợi ý vòng sau: nui-langbiang-da-lat và cho-dem-da-lat chỉ thiếu bản ko; hoặc mai-anh-dao đã có; bài chưa có en: da-lat-thang-2, da-lat-thang-1, samten-hills-da-lat, me-linh-coffee-garden-da-lat)
+- [x] dia-diem-du-lich-lam-dong – en + ko (26/12/2026) – bài trụ; link tới bài chưa có bản dịch trỏ về bản tiếng Việt kèm ghi chú "(Vietnamese)"/"(베트남어)"
+- Ưu tiên tiếp (khách nước ngoài hay tìm): du-lich-lam-dong-tu-tuc (bài cụm Lâm Đồng), sau đó ( – gợi ý vòng sau: nui-langbiang-da-lat và cho-dem-da-lat chỉ thiếu bản ko; hoặc mai-anh-dao đã có; bài chưa có en: da-lat-thang-2, da-lat-thang-1, samten-hills-da-lat, me-linh-coffee-garden-da-lat)
 
 ## DỊCH VỤ: thuê xe, tour, thuê đồ – SƠ ĐỒ CỤM BÀI SEO (cập nhật 12/12/2026)
 Anh Tuấn dặn (12/12): CHƯA làm hoa hồng – mỗi bài có mục DANH SÁCH đơn vị để khách liên hệ trực tiếp (tên, địa chỉ/khu vực, điện thoại + Zalo, số sao Google Maps), dữ liệu trong tools/danhba_dalat.py, hàm table(). Chỉ lấy đơn vị có trên Google Maps, nhiều đánh giá tốt, kiểm tra trên Google Maps (Chrome, tọa độ Đà Lạt @11.9404,108.4383) – không bịa số điện thoại. Giá ghi khoảng + nguồn.
