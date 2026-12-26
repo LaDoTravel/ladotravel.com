@@ -358,3 +358,4 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 - /blog/nui-dai-binh-bao-loc/ – 21/12/2026 (ho-da-mi đã nằm trên Google)
 - /en/blog/thac-pongour/, /ko/blog/thac-pongour/ – 22/12/2026 (tour-da-lat-3-ngay-2-dem đã nằm trên Google)
 - 23/12/2026: đã nằm trên Google, không cần xin: /blog/tour-da-lat-tu-tphcm/, /en/ và /ko/blog/tour-da-lat-3-ngay-2-dem/ (tuangreencloud hôm nay ở /u/1/)
+- /en/blog/dia-diem-du-lich-lam-dong/, /ko/blog/dia-diem-du-lich-lam-dong/ – xin 26/12/2026 (đã nằm trên Google: dia-diem-du-lich-lam-dong, du-lich-lam-dong-tu-tuc, /en/ và /ko/blog/da-lat-tet-2027/)
