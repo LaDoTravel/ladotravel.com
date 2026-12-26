@@ -212,6 +212,7 @@ Mỗi vòng Chrome đăng tối đa 1 bài giới thiệu một bài web chưa c
 - tour-da-lat-tu-tphcm – 23/12/2026
 - da-lat-tet-2027 – 24/12/2026
 - du-lich-lam-dong-tu-tuc – 25/12/2026
+- dia-diem-du-lich-lam-dong – 26/12/2026
 
 ## Tài khoản trên Chrome (kiểm tra 20/12/2026)
 - Facebook Tuan Le Anh quản lý Trang LaDo Travel. Google mặc định là hoadalatdlfw (HDL); tài khoản có quyền YouTube/Search Console LaDo là tuangreencloud = tài khoản thứ 2 → dùng /u/1/ hoặc ?authuser=1.
