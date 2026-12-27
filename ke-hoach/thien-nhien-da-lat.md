@@ -12,7 +12,7 @@ Mỗi bài trong cụm: một từ khóa riêng, link về trang chủ với ch�
 Viết theo thứ tự, vòng ngày LẺ lấy bài đầu tiên chưa [x]:
 - [x] Địa điểm du lịch Lâm Đồng (bài trụ, 30 điểm) – /blog/dia-diem-du-lich-lam-dong/ (24/12/2026)
 - [x] du lịch Lâm Đồng tự túc – /blog/du-lich-lam-dong-tu-tuc/ (25/12/2026; 3 mẫu ngân sách; giá phòng Mũi Né bình dân chưa có nguồn cụ thể → ghi là giả định)
-- [ ] chùa Linh Quy Pháp Ấn (cổng trời Bảo Lộc) – bài một địa điểm
+- [x] chùa Linh Quy Pháp Ấn – /blog/chua-linh-quy-phap-an-bao-loc/ (27/12/2026; xã Bảo Lâm 3 = Lộc Thành + Lộc Nam theo NQ 1671 khoản 30; không bán vé theo Vinpearl; giờ mở cửa chưa chính thức; cách Bảo Lộc 20–25 km nguồn lệch; TN 4)
 - [ ] du lịch Bảo Lộc 2 ngày 1 đêm – lịch trình từng buổi (khác bài "Bảo Lộc có gì chơi")
 - [ ] du lịch Lâm Đồng sau sáp nhập – 5 vùng, tên phường xã mới của các điểm du lịch, cách đặt xe/tìm bản đồ theo tên mới
 - [ ] lịch trình Lâm Đồng 7 ngày – Bảo Lộc, Đà Lạt, Mũi Né (rừng – hoa – biển)
