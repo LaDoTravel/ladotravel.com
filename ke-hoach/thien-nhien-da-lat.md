@@ -363,6 +363,7 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 - /en/blog/thac-pongour/, /ko/blog/thac-pongour/ – 22/12/2026 (tour-da-lat-3-ngay-2-dem đã nằm trên Google)
 - 23/12/2026: đã nằm trên Google, không cần xin: /blog/tour-da-lat-tu-tphcm/, /en/ và /ko/blog/tour-da-lat-3-ngay-2-dem/ (tuangreencloud hôm nay ở /u/1/)
 - /en/blog/dia-diem-du-lich-lam-dong/, /ko/blog/dia-diem-du-lich-lam-dong/ – xin 26/12/2026 (đã nằm trên Google: dia-diem-du-lich-lam-dong, du-lich-lam-dong-tu-tuc, /en/ và /ko/blog/da-lat-tet-2027/)
+- /blog/don-nam-moi-2027-da-lat/ – xin đọc lại 30/12/2026 sau khi cập nhật (tuangreencloud là tài khoản mặc định, dùng link không có /u/)
 
 ## THEO DÕI: lượt hiển thị Google tụt từ 21/12/2026
 - Số liệu Search Console (xem 30/12/2026): 19/12 733, 20/12 986 hiển thị/23 nhấp; 21/12 còn 44; 22–28/12 khoảng 15–41/ngày. Vị trí trung bình không đổi (~10). Không có hình phạt thủ công, không lỗi bảo mật, 237 trang vẫn được lập chỉ mục.
