@@ -2,6 +2,9 @@
 Lấy danh sách bài từ mục #blog của trang chủ en/ko. Chạy lại được; build_lang.make() tự gọi.
 Cũng gắn ô tìm kiếm ở hero trang chủ en/ko, đổi menu "Articles" và nút "Show all" trỏ tới trang này.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import links  # link nội bộ sạch (xem tools/links.py)
 import os, re, json, html, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_hub import HUB_CSS, HUB_JS

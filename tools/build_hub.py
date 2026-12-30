@@ -2,6 +2,9 @@
 từ danh sách bài ở mục #blog của trang chủ + ngày lastmod trong sitemap.
 Chạy: python3 tools/build_hub.py   (builder.publish() tự gọi sau mỗi bài mới)
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import links  # link nội bộ sạch (xem tools/links.py)
 import os, re, json, html
 
 ROOT = os.environ.get('LADO_SITE', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site'))

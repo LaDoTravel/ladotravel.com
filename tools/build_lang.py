@@ -3,6 +3,9 @@ Dùng: from build_lang import make; make('en', slug, date, title, h1, desc, lede
 - Khung trang lấy từ một bài cùng ngôn ngữ đã có (TEMPLATE).
 - Cập nhật: bài tiếng Việt (hreflang + nút ngôn ngữ), sitemap, danh sách bài ở trang chủ en/ko.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import links  # link nội bộ sạch (xem tools/links.py)
 import os, re, json, html
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')

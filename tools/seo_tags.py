@@ -8,6 +8,9 @@
   gắn vào og:image, twitter:image và "image" của schema.
 Chạy nhiều lần không sao (idempotent).
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import links  # link nội bộ sạch (xem tools/links.py)
 import glob
 import hashlib
 import html

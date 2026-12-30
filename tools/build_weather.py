@@ -1,5 +1,8 @@
 """Trang /thoi-tiet-da-lat/: thời tiết Đà Lạt hiện tại, 24 giờ tới, 14 ngày tới (Open-Meteo, gọi từ trình duyệt).
 Khung ở trang chủ (.wx) trỏ tới trang này. Chạy lại an toàn."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import links  # link nội bộ sạch (xem tools/links.py)
 import os, re, json, html
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site')

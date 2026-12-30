@@ -4,6 +4,9 @@
 3. Nút "lên đầu trang" sau khi cuộn quá 1,5 màn hình.
 4. Video Shorts xem ngay trong bài: ảnh bìa + nút phát, bấm mới tải YouTube (không làm chậm trang).
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import links  # link nội bộ sạch (xem tools/links.py)
 import json
 import os, re
 

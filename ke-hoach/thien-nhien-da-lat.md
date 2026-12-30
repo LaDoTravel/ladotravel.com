@@ -213,6 +213,7 @@ Mỗi vòng Chrome đăng tối đa 1 bài giới thiệu một bài web chưa c
 - da-lat-tet-2027 – 24/12/2026
 - du-lich-lam-dong-tu-tuc – 25/12/2026
 - dia-diem-du-lich-lam-dong – 26/12/2026
+- don-nam-moi-2027-da-lat – 30/12/2026
 
 ## Tài khoản trên Chrome (kiểm tra 20/12/2026)
 - Facebook Tuan Le Anh quản lý Trang LaDo Travel. Google mặc định là hoadalatdlfw (HDL); tài khoản có quyền YouTube/Search Console LaDo là tuangreencloud = tài khoản thứ 2 → dùng /u/1/ hoặc ?authuser=1.
@@ -362,3 +363,9 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 - /en/blog/thac-pongour/, /ko/blog/thac-pongour/ – 22/12/2026 (tour-da-lat-3-ngay-2-dem đã nằm trên Google)
 - 23/12/2026: đã nằm trên Google, không cần xin: /blog/tour-da-lat-tu-tphcm/, /en/ và /ko/blog/tour-da-lat-3-ngay-2-dem/ (tuangreencloud hôm nay ở /u/1/)
 - /en/blog/dia-diem-du-lich-lam-dong/, /ko/blog/dia-diem-du-lich-lam-dong/ – xin 26/12/2026 (đã nằm trên Google: dia-diem-du-lich-lam-dong, du-lich-lam-dong-tu-tuc, /en/ và /ko/blog/da-lat-tet-2027/)
+
+## THEO DÕI: lượt hiển thị Google tụt từ 21/12/2026
+- Số liệu Search Console (xem 30/12/2026): 19/12 733, 20/12 986 hiển thị/23 nhấp; 21/12 còn 44; 22–28/12 khoảng 15–41/ngày. Vị trí trung bình không đổi (~10). Không có hình phạt thủ công, không lỗi bảo mật, 237 trang vẫn được lập chỉ mục.
+- Nhận định (suy đoán, Google không báo lý do): Google giảm hiển thị cả web mới sau khi đánh giá lại. Trùng lúc web đăng khoảng 1 bài/giờ (18–21/12).
+- Đã sửa 30/12/2026: toàn bộ link nội bộ bỏ đuôi index.html (tools/links.py tự làm sạch). Trước đó Search Console báo 199 trang chuyển hướng và bài don-nam-moi-2027 bị xếp hạng ở cả 2 địa chỉ.
+- KHÔNG quay lại đăng dày. Xem lại số liệu khoảng 13/1/2027.

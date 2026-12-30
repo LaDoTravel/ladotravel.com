@@ -28,3 +28,7 @@ Tự chạy cuối ui_ux.run(): ảnh chia sẻ og.png riêng cho từng bài (v
 - Khung "📞 Liên hệ trực tiếp" (hotline, website chính thức từ Google Maps): thêm vào CONTACT trong tools/seo_tags.py; chỉ ghi website chính thức (không ghi link bán vé, Shopee).
 
 - Lưu ý (20/12/2026): KHÔNG chạy lại tools/gen_thuedo.py (bài trụ đã có bản en/ko – chạy lại sẽ mất thẻ hreflang en/ko và đổi ngày). Muốn thêm link bài con vào bài trụ thì sửa thẳng site/blog/thue-do-chup-anh-da-lat/index.html (và cả gen_thuedo.py cho đồng bộ). Sau khi chạy lại gen_dichvu_hub.py thì chạy python3 tools/ui_ux.py.
+
+## Link nội bộ (từ 30/12/2026)
+Trên web, link nội bộ KHÔNG có đuôi index.html: `href="../abc/"`. `tools/links.py` tự lo: công cụ nào chạy cũng tạm đổi về dạng cũ rồi làm sạch khi thoát.
+Sửa HTML bằng tay thì viết dạng sạch; tìm chuỗi trong tệp HTML cũng phải tìm dạng sạch. Trước khi commit chạy `python3 tools/links.py`.
