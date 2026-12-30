@@ -6,6 +6,24 @@ Trước khi viết mỗi bài: kiểm tra lại trên Google (bảng thông tin
 Giá vé, giờ mở cửa: chỉ ghi khi có nguồn 2025–2026, luôn ghi "tham khảo". Viết xong đánh dấu [x] kèm đường dẫn.
 Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bài Đà Lạt xen 1 bài ngoài Đà Lạt.
 
+## NÂNG CẤP BÀI CŨ: 31/12/2026 – 13/1/2027 (anh Tuấn đồng ý 30/12/2026)
+Trong 2 tuần này KHÔNG viết bài mới, KHÔNG dịch bài mới. Mỗi ngày nâng cấp đúng 1 bài: lấy bài đầu tiên chưa [x] dưới đây. Từ 14/1/2027 quay lại cách làm cũ (cụm "DU LỊCH LÂM ĐỒNG" bên dưới).
+Lý do: lượt hiển thị Google tụt từ 21/12 (xem mục THEO DÕI cuối tệp). Thứ tự: bài có khách/đúng mùa và còn ngắn trước.
+- [ ] da-lat-thang-1 (657 chữ, 497 hiển thị trong 13–20/12)
+- [ ] mai-anh-dao-da-lat (946 chữ, nhiều nhấp nhất: 16) – cập nhật tình hình hoa thật
+- [ ] da-lat-tet-2027 (mùng 1 là 6/2/2027)
+- [ ] da-lat-thang-nao-dep-nhat
+- [ ] vuon-dau-tay-da-lat
+- [ ] cho-dem-da-lat
+- [ ] lich-trinh-da-lat-3-ngay-2-dem – trùng ý với lich-trinh-da-lat: xem có nên gộp
+- [ ] da-lat-co-gi-choi
+- [ ] an-gi-o-da-lat
+- [ ] mui-ne-co-gi-choi – xem gộp mui-ne-thuoc-tinh-nao, phan-thiet-thuoc-tinh-nao
+- [ ] bao-loc-co-gi-choi – xem gộp bao-loc-thuoc-tinh-nao
+- [ ] ho-ta-dung – xem gộp gia-nghia-thuoc-tinh-nao
+- [ ] dao-phu-quy
+- [ ] dac-san-da-lat-lam-qua
+
 ## CỤM "DU LỊCH LÂM ĐỒNG" – ƯU TIÊN SỐ 1 (anh Tuấn chốt 24/12/2026)
 Mục tiêu: đưa web lên Google với từ khóa "du lịch lâm đồng". TRANG CHỦ giữ từ khóa chính "du lịch Lâm Đồng" – KHÔNG viết bài khác nhắm đúng cụm này để khỏi tự cạnh tranh.
 Mỗi bài trong cụm: một từ khóa riêng, link về trang chủ với chữ "du lịch Lâm Đồng" (1 lần, tự nhiên), link về bài trụ /blog/dia-diem-du-lich-lam-dong/, và thêm link bài mới vào bài trụ (sửa cả site/blog/dia-diem-du-lich-lam-dong/index.html, không chạy lại gen vì sẽ mất thẻ en/ko sau này).
