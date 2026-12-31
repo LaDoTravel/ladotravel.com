@@ -9,7 +9,7 @@ Tỷ lệ: ~70% Đà Lạt, ~30% phần còn lại của tỉnh. Mỗi 2–3 bà
 ## NÂNG CẤP BÀI CŨ: 31/12/2026 – 13/1/2027 (anh Tuấn đồng ý 30/12/2026)
 Trong 2 tuần này KHÔNG viết bài mới, KHÔNG dịch bài mới. Mỗi ngày nâng cấp đúng 1 bài: lấy bài đầu tiên chưa [x] dưới đây. Từ 14/1/2027 quay lại cách làm cũ (cụm "DU LỊCH LÂM ĐỒNG" bên dưới).
 Lý do: lượt hiển thị Google tụt từ 21/12 (xem mục THEO DÕI cuối tệp). Thứ tự: bài có khách/đúng mùa và còn ngắn trước.
-- [ ] da-lat-thang-1 (657 chữ, 497 hiển thị trong 13–20/12)
+- [x] da-lat-thang-1 (31/12/2026: thêm "Trả lời nhanh", bảng thời tiết có nguồn (TB 22,3/11,3°C, mưa 14 mm), bảng mặc gì theo giờ, bảng hoa theo mùa 2025–26, lịch đông tháng 1/2027 + lịch nghỉ Tết 2027, mục Lưu ý thực tế, FAQ 5 câu; en/ko không đổi số liệu nên giữ nguyên)
 - [ ] mai-anh-dao-da-lat (946 chữ, nhiều nhấp nhất: 16) – cập nhật tình hình hoa thật
 - [ ] da-lat-tet-2027 (mùng 1 là 6/2/2027)
 - [ ] da-lat-thang-nao-dep-nhat
