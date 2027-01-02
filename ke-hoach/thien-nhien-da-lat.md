@@ -11,7 +11,7 @@ Trong 2 tuần này KHÔNG viết bài mới, KHÔNG dịch bài mới. Mỗi ng
 Lý do: lượt hiển thị Google tụt từ 21/12 (xem mục THEO DÕI cuối tệp). Thứ tự: bài có khách/đúng mùa và còn ngắn trước.
 - [x] da-lat-thang-1 (31/12/2026: thêm "Trả lời nhanh", bảng thời tiết có nguồn (TB 22,3/11,3°C, mưa 14 mm), bảng mặc gì theo giờ, bảng hoa theo mùa 2025–26, lịch đông tháng 1/2027 + lịch nghỉ Tết 2027, mục Lưu ý thực tế, FAQ 5 câu; en/ko không đổi số liệu nên giữ nguyên)
 - [x] mai-anh-dao-da-lat (1/1/2027: thêm "Trả lời nhanh", bảng diễn biến mùa 2025–26 theo khu (VnExpress 2/2026), tin nở trái mùa 10/2026, lễ hội 2026 16/1–5/2, lễ hội 2027 chưa công bố tính đến 1/1/2027, bảng 8 điểm ngắm + thời điểm nở, bảng "nên đi tuần nào 2027", lưu ý thực tế, FAQ 5 câu; en/ko giữ nguyên vì số liệu 2026 không đổi)
-- [ ] da-lat-tet-2027 (mùng 1 là 6/2/2027)
+- [x] da-lat-tet-2027 (2/1/2027: thêm "Trả lời nhanh", học sinh Lâm Đồng nghỉ 1–10/2, bảng nên đi ngày nào (đông nhất mùng 2–4 theo Tết 2026), số liệu Tết 2026 910.000 lượt/công suất 85–95% (Báo Lâm Đồng 2/2026), phòng dịp Tết Dương lịch 2027 (Dân Trí 1/1/2027), bảng vé xe +40%/+60% (Tiền Phong 12/2026) và máy bay, thời tiết tháng 2 có nguồn, lưu ý thực tế; bỏ mục Tết Dương lịch đã qua; FAQ 7 câu; en/ko giữ "khoảng 1 triệu lượt" – vẫn có báo ghi "gần 1 triệu" nên không sửa)
 - [ ] da-lat-thang-nao-dep-nhat
 - [ ] vuon-dau-tay-da-lat
 - [ ] cho-dem-da-lat
