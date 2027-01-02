@@ -382,9 +382,11 @@ Web là cẩm nang du lịch tự viết (trang cá nhân), KHÔNG phải trang 
 - 23/12/2026: đã nằm trên Google, không cần xin: /blog/tour-da-lat-tu-tphcm/, /en/ và /ko/blog/tour-da-lat-3-ngay-2-dem/ (tuangreencloud hôm nay ở /u/1/)
 - /en/blog/dia-diem-du-lich-lam-dong/, /ko/blog/dia-diem-du-lich-lam-dong/ – xin 26/12/2026 (đã nằm trên Google: dia-diem-du-lich-lam-dong, du-lich-lam-dong-tu-tuc, /en/ và /ko/blog/da-lat-tet-2027/)
 - /blog/don-nam-moi-2027-da-lat/ – xin đọc lại 30/12/2026 sau khi cập nhật (tuangreencloud là tài khoản mặc định, dùng link không có /u/)
+- /blog/mai-anh-dao-da-lat/, /blog/da-lat-tet-2027/, /blog/da-lat-thang-1/ – xin đọc lại 2/1/2027 sau khi nâng cấp (cả 3 đang nằm trên Google)
 
 ## THEO DÕI: lượt hiển thị Google tụt từ 21/12/2026
 - Số liệu Search Console (xem 30/12/2026): 19/12 733, 20/12 986 hiển thị/23 nhấp; 21/12 còn 44; 22–28/12 khoảng 15–41/ngày. Vị trí trung bình không đổi (~10). Không có hình phạt thủ công, không lỗi bảo mật, 237 trang vẫn được lập chỉ mục.
 - Nhận định (suy đoán, Google không báo lý do): Google giảm hiển thị cả web mới sau khi đánh giá lại. Trùng lúc web đăng khoảng 1 bài/giờ (18–21/12).
 - Đã sửa 30/12/2026: toàn bộ link nội bộ bỏ đuôi index.html (tools/links.py tự làm sạch). Trước đó Search Console báo 199 trang chuyển hướng và bài don-nam-moi-2027 bị xếp hạng ở cả 2 địa chỉ.
+- Xem lại 2/1/2027: 29/12 31 hiển thị/1 nhấp, 30/12 17/2, 31/12 29/1, 1/1 22/1 – chưa hồi phục, chưa tụt thêm.
 - KHÔNG quay lại đăng dày. Xem lại số liệu khoảng 13/1/2027.
